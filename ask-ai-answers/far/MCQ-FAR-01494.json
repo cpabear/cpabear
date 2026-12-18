@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01494",
+  "hash": "4819b71459f6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. When a company debits insurance premiums to prepaid insurance, the year-end adjusting entry moves the coverage that expired during the year from the asset to expense.\n\n**$11,800.** This counts four months of the renewed policy, September through December, instead of five: $7,000 + ($14,400 × 4/12) = $7,000 + $4,800. Coverage began on August 1, so August is the first month of the renewed policy, and five months expired by December 31.\n\n**$13,000.** This is the answer. All $7,000 of beginning prepaid insurance covered January through July of Year 2 and expired by July 31. The renewed policy cost $14,400 for 12 months ($1,200 a month), and five months expired from August through December ($14,400 × 5/12 = $6,000), for $7,000 + $6,000 = $13,000 in all.\n\n**$14,400.** This is the cash Panda paid on August 1, Year 2. Under accrual accounting, insurance expense reflects the coverage used during Year 2, not the cash paid during the year. It ignores the $7,000 of beginning prepaid insurance and expenses seven months of coverage that belong to Year 3.\n\n**$15,400.** This adds the seven unexpired months of the renewed policy ($14,400 × 7/12 = $8,400) instead of the five expired months ($6,000): $7,000 + $8,400. Coverage for January through July of Year 3 is still an asset at December 31, Year 2.\n\nThe $500,000 coverage limit does not affect the expense.\n\n```journal\nDec 31, Year 2\nDr. Insurance expense[x] 13,000\n    Cr. Prepaid insurance[a] 13,000\n```",
+      "followups": [
+        "What is prepaid insurance at December 31, Year 2?",
+        "What if Panda had debited insurance expense on August 1?",
+        "How would omitting this adjustment affect Year 2 income?"
+      ],
+      "model": "antigravity",
+      "written": "2026-12-12"
+    },
+    {
+      "id": "MCQ-FAR-01494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a deferred expense across two consecutive insurance policies. Cash is paid before coverage is used, so the payment creates a prepaid asset, and the year-end adjustment moves the expired portion to expense.\n\nThe rule: when a company debits premiums to prepaid insurance, Year 2 insurance expense equals the coverage that expired during Year 2, whether it came from a prior policy's beginning prepaid balance or from a policy paid during the year. Any coverage extending into the next year stays in prepaid insurance on the balance sheet.\n\nApplied to Panda Industries: the $7,000 balance in prepaid insurance on January 1, Year 2, covered January through July, so all $7,000 expired in Year 2. The August 1 renewal cost $14,400 for 12 months ($1,200 a month). From August 1 to December 31, five months expired ($1,200 × 5 = $6,000), leaving seven months ($8,400) in prepaid insurance for Year 3. Year 2 insurance expense is $7,000 + $6,000 = $13,000, and the adjusting entry debits insurance expense and credits prepaid insurance for $13,000.\n\nSee [Deferred Expense](/far/accounting-basics/adjusting-journal-entries#deferred-expense).",
+      "followups": [
+        "How do I check my work using ending prepaid insurance?",
+        "Why doesn't the $500,000 coverage limit matter?",
+        "What is the difference between a deferral and an accrual?"
+      ],
+      "model": "antigravity",
+      "written": "2026-12-12"
+    },
+    {
+      "id": "MCQ-FAR-01494.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the beginning prepaid balance.** The $7,000 in prepaid insurance on January 1 covered January 1 through July 31, Year 2, so all $7,000 expired during Year 2.\n2. **Find the monthly cost of the renewal.** $14,400 ÷ 12 months = $1,200 a month. Ignore the $500,000 coverage limit.\n3. **Count the months of the renewal used in Year 2.** August 1 through December 31 is five months (August, September, October, November, December).\n4. **Compute Year 2 expense from the renewal.** $1,200 × 5 = $6,000.\n5. **Add both policies' Year 2 expense.** $7,000 + $6,000 = $13,000.\n6. **Verify with the ending balance.** Unadjusted prepaid insurance is $7,000 + $14,400 = $21,400. Seven months remain for Year 3 ($1,200 × 7 = $8,400), and $21,400 - $8,400 = $13,000.\n\nInsurance expense for Year 2 is $13,000.",
+      "followups": [
+        "What journal entry records the August 1 renewal?",
+        "How does ending prepaid insurance appear on the balance sheet?",
+        "What if the policy had been for 24 months instead?"
+      ],
+      "model": "antigravity",
+      "written": "2026-12-12"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01494.mcq-explain-choices": 1,
+    "MCQ-FAR-01494.mcq-concept": 1,
+    "MCQ-FAR-01494.mcq-steps": 1
+  }
+}

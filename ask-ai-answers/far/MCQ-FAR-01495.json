@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01495",
+  "hash": "4a282e44e7af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is total assets understated by $20,000 and Year 1 net income understated by $20,000. Because Bear debited maintenance expense when it paid, the year-end adjustment must move the unused coverage back to an asset.\n\n**Overstated by $10,000; overstated by $10,000.** This is the effect of omitting the adjustment when a prepayment is first debited to prepaid maintenance. Under that recording, four expired months ($30,000 × 4/12 = $10,000) would stay in the asset and out of expense, overstating both assets and net income by $10,000. Bear debited maintenance expense instead, so the omission runs the other way and misstates the eight unused months.\n\n**Overstated by $20,000; overstated by $20,000.** This gets the amount right, eight unused months ($30,000 × 8/12 = $20,000), but reverses the direction. Omitting a deferral adjustment overstates assets and net income only when the initial entry went to a prepaid asset. Because Bear charged the full $30,000 to expense, leaving out the adjustment leaves expense too high and assets too low.\n\n**Understated by $10,000; understated by $10,000.** This gets the direction right but uses the four months Bear already used in Year 1 ($30,000 × 4/12 = $10,000). That $10,000 belongs in Year 1 maintenance expense; the omitted adjustment is the $20,000 for the eight months of coverage remaining in Year 2.\n\n**Understated by $20,000; understated by $20,000.** This is the answer. Four of the 12 months ($10,000) expired from September through December, so eight months ($20,000) are still unused at December 31, Year 1. Without the adjusting entry, prepaid maintenance is $20,000 too low and maintenance expense is $20,000 too high, leaving both total assets and Year 1 net income understated by $20,000.\n\nThe vendor's December price increase to $36,000 does not change the $30,000 Bear paid.\n\n```journal\nDec 31, Year 1\nDr. Prepaid maintenance[a] 20,000\n    Cr. Maintenance expense[x] 20,000\n```",
+      "followups": [
+        "How would this error affect Year 2 net income?",
+        "What if Bear had debited prepaid maintenance on September 1?",
+        "Why doesn't the vendor's new $36,000 price matter?"
+      ],
+      "model": "antigravity",
+      "written": "2026-12-12"
+    },
+    {
+      "id": "MCQ-FAR-01495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the initial recording of a prepayment changes the direction of the year-end adjustment and the effect of omitting it.\n\nThe idea: every adjusting entry touches one balance sheet account and one income statement account, so omitting one misstates both statements. When a company pays in advance, it can either debit a prepaid asset first or debit expense first. Both paths reach the same adjusted balances at year-end, but the adjusting entry runs in opposite directions.\n\nThe rule: if a prepayment is debited to a prepaid asset, the adjustment moves the used portion to expense, and omitting it overstates assets and overstates net income. If a prepayment is debited straight to expense, the adjustment moves the unused portion back to a prepaid asset, and omitting it understates assets and understates net income.\n\nApplied to Bear Co.: the 12-month contract cost $30,000 ($2,500 a month), and Bear debited maintenance expense on September 1. By December 31, Year 1, four months ($10,000) have been used and eight months ($20,000) remain for Year 2. The missing adjustment is:\n\n```journal\nDec 31, Year 1\nDr. Prepaid maintenance[a] 20,000\n    Cr. Maintenance expense[x] 20,000\n```\n\nLeaving it out leaves prepaid maintenance (and total assets) $20,000 too low and maintenance expense $20,000 too high, which understates Year 1 net income by $20,000.\n\nSee [Why Adjusting Entries Matter](/far/accounting-basics/adjusting-journal-entries#why-adjusting-entries-matter).",
+      "followups": [
+        "Is omitting this entry a counterbalancing error?",
+        "How does this compare to crediting an advance to revenue?",
+        "Do both initial recording methods give the same adjusted balances?"
+      ],
+      "model": "antigravity",
+      "written": "2026-12-12"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01495.mcq-explain-choices": 1,
+    "MCQ-FAR-01495.mcq-concept": 1
+  }
+}
