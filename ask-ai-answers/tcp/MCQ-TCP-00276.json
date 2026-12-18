@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00276",
-  "hash": "08a05d87922b",
+  "hash": "0284bf7b8da2",
   "answers": [
     {
-      "id": "MCQ-TCP-00276.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00276.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $340,000. In the first step, each member's separate taxable income leaves out the items the group computes on its totals: capital and §1231 gains and losses, charitable contributions, the DRD, and NOL deductions. The dividend itself is ordinary gross income and stays in: $300,000 + $40,000 = $340,000.\n\n**$300,000.** This leaves out the dividend. Only the DRD waits for the group computation; the $40,000 dividend from Polar is gross income and belongs in separate taxable income.\n\n**$314,000.** This subtracts the 65% DRD: 65% × $40,000 = $26,000, and $340,000 - $26,000 = $314,000. The rate is right, since Cub Supply owns 25% of Polar, but the DRD is a consolidated item, claimed in step 3 on group totals.\n\n**$328,000.** This deducts the $12,000 of contributions: $340,000 - $12,000 = $328,000. The members' contributions are added together and deducted on group totals, against the group's 1% floor and 10% cap.\n\n**$340,000.** This is the answer: operating income plus the dividend.\n\nNone of the choices includes the $15,000 §1231 gain, and rightly so. It waits for step 3, where it is netted with the other members' §1231 items.",
       "followups": [
@@ -12,10 +12,10 @@
         "Are NOL deductions also left for step 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00276.mcq-concept.v1",
+      "id": "MCQ-TCP-00276.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the first step of the consolidated computation: separate taxable income.\n\nThe idea: CTI is built in layers. First add up the members, then clean out what happened inside the group, then compute the items with group-wide limits once, on the totals. So the first layer leaves out every item that group netting or a group limit will handle later, and nothing is limited member by member.\n\nThe four steps:\n\n1. Compute each member's separate taxable income under the normal corporate rules, but without capital gains and losses, §1231 gains and losses, charitable contributions, the DRD, and NOL deductions.\n2. Adjust for intercompany transactions.\n3. Compute the consolidated items on group totals.\n4. Apply the 21% rate to CTI and claim credits.\n\n| Cub Supply's item | Amount | In step 1? |\n|---|---:|---|\n| Operating income | $300,000 | In |\n| Dividend from Polar | 40,000 | In: it is gross income |\n| §1231 gain on land | 15,000 | Out: netted in step 3 |\n| Charitable contributions | 12,000 | Out: deducted in step 3 |\n| 65% DRD on the Polar dividend | 26,000 | Out: claimed in step 3 |\n\nSeparate taxable income is $300,000 + $40,000 = $340,000. The point to hold onto is that the dividend and its DRD part company: the dividend is income in step 1, and the deduction for it waits for step 3. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
       "followups": [
@@ -24,10 +24,10 @@
         "How is the DRD's taxable income limit measured for a group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00276.mcq-steps.v1",
+      "id": "MCQ-TCP-00276.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **List Cub Supply's items.** Operating income $300,000; Polar dividend $40,000; §1231 gain $15,000; charitable contributions $12,000.\n2. **Remove the consolidated items.** The §1231 gain and the contributions wait for step 3. So does the DRD.\n3. **Keep the dividend.** The $40,000 is ordinary gross income, so it stays in separate taxable income even though its DRD waits.\n4. **Add what remains.** $300,000 + $40,000 = $340,000.\n5. **Note what comes later.** In step 3, the group nets the $15,000 with the other members' §1231 items, adds the $12,000 to the group's contributions, and claims the 65% DRD on the Polar dividend, 65% × $40,000 = $26,000, with its taxable income limit measured on CTI.\n\nThe answer is $340,000.\n\nOn the exam, learn the step 3 list cold: capital, §1231, charitable, DRD, NOL. Everything else goes in step 1.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the dividend came from Bear Co. instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00276.mcq-explain-choices": 1,
-    "MCQ-TCP-00276.mcq-concept": 1,
-    "MCQ-TCP-00276.mcq-steps": 1
+    "MCQ-TCP-00276.mcq-explain-choices": 2,
+    "MCQ-TCP-00276.mcq-concept": 2,
+    "MCQ-TCP-00276.mcq-steps": 2
   }
 }

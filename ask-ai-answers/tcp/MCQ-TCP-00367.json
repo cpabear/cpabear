@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00367",
-  "hash": "d1971906a85d",
+  "hash": "a56264a71736",
   "answers": [
     {
-      "id": "MCQ-TCP-00367.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00367.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $70,000 of ordinary income. Two rules work together: §704(c) decides how much of the gain goes to Alex, and §724 decides its character.\n\n**$40,000 of ordinary income.** This splits Kodiak's whole gain equally: ($120,000 - $40,000) / 2 = $40,000. Under §704(c), the $100,000 - $40,000 = $60,000 of gain built in when Alex contributed the lots goes to him first. Only the $20,000 of appreciation while Kodiak held them is shared equally.\n\n**$70,000 of capital gain.** This gets the amount right but takes the character from Kodiak's purpose. Kodiak holds the lots as an investment, but they were inventory in Alex's hands, since he is a real estate dealer who held them for sale to customers. Under §724, gain on contributed inventory sold within 5 years of the contribution is ordinary.\n\n**$70,000 of ordinary income.** This is the answer. Alex is allocated the $60,000 built-in gain plus half of the later $20,000, $10,000, for $70,000. The sale came three years after the contribution, within the 5-year window, so all of it is ordinary income.\n\n**$80,000 of ordinary income.** This gives Alex the whole gain. Section 704(c) assigns him only the gain that existed at contribution. The $20,000 that arose while Kodiak held the lots belongs to both partners, so Blake is allocated $10,000 of it.\n\nBlake's $10,000 is ordinary too. Section 724 fixes the character of the property's gain for the partnership, so it reaches every partner's share, not only the contributor's.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Alex had held the lots as an investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00367.mcq-concept.v1",
+      "id": "MCQ-TCP-00367.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the rules that keep a contributed property's built-in gain, and its character, with the contributing partner.\n\nA partner who contributes appreciated property should not be able to shift the gain that arose before the contribution to the other partners, or turn ordinary income into capital gain by moving the property into a partnership that holds it differently. Two rules prevent both:\n\n| Rule | What it does | Alex's lots |\n|---|---|---|\n| **§704(c)** | Allocates the built-in gain at contribution to the contributing partner when the partnership sells | $60,000 to Alex |\n| **§724** | Contributed inventory stays ordinary income property for 5 years | Sold after 3 years, so ordinary |\n\nGain arising after the contribution is shared under the partnership agreement, here equally.\n\n| Kodiak's gain on the lots | Alex | Blake | Total |\n|---|---:|---:|---:|\n| Built-in gain at contribution ($100,000 - $40,000) | $60,000 | $0 | $60,000 |\n| Appreciation while Kodiak held them ($120,000 - $100,000) | 10,000 | 10,000 | 20,000 |\n| Total | $70,000 | $10,000 | $80,000 |\n\nBecause the lots were inventory in Alex's hands and Kodiak sold them within 5 years, all $80,000 is ordinary income, so Alex reports $70,000 of ordinary income. See [Built-In Gain on Contributed Property](/tcp/entity-tax-compliance/partnerships#built-in-gain-on-contributed-property).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if the contributed property had a built-in loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00367.mcq-steps.v1",
+      "id": "MCQ-TCP-00367.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute Kodiak's gain.** $120,000 - $40,000 carryover basis = $80,000.\n2. **Find the built-in gain at contribution.** $100,000 FMV - $40,000 basis = $60,000, allocated to Alex under §704(c).\n3. **Find the later appreciation.** $80,000 - $60,000 = $20,000, shared equally: $10,000 each.\n4. **Total Alex's allocation.** $60,000 + $10,000 = $70,000.\n5. **Decide the character.** The lots were inventory to Alex, a dealer, and Kodiak sold them three years after the contribution, within 5 years. Under §724, the gain is ordinary, whatever Kodiak's purpose.\n\nAnswer: $70,000 of ordinary income.\n\nAnswer two separate questions: how much goes to the contributor, then what character it has. The distractors each get one of the two right.",
       "followups": [
@@ -36,12 +36,12 @@
         "When does Kodiak's investment purpose decide the character?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00367.mcq-explain-choices": 1,
-    "MCQ-TCP-00367.mcq-concept": 1,
-    "MCQ-TCP-00367.mcq-steps": 1
+    "MCQ-TCP-00367.mcq-explain-choices": 2,
+    "MCQ-TCP-00367.mcq-concept": 2,
+    "MCQ-TCP-00367.mcq-steps": 2
   }
 }

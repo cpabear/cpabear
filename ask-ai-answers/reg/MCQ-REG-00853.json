@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00853",
-  "hash": "81799bfd7616",
+  "hash": "5b4c3305d7d8",
   "answers": [
     {
-      "id": "MCQ-REG-00853.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00853.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is the college with 5,000 tuition-paying students and $600,000 of endowment per student. Starting in 2026, the §4968 tax applies to a private college with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least $500,000 per student. Only that college meets all three tests.\n\n**2,000 students and $1,000,000 per student.** The endowment test is met easily, but 2,000 students falls short of 3,000. This applies the threshold before 2026, when 500 tuition-paying students was enough.\n\n**4,000 students and $400,000 per student.** The student count is met, and the students are mostly in the U.S., but $400,000 of endowment per student is below the $500,000 threshold.\n\n**5,000 students and $600,000 per student.** This is the answer. 5,000 is at least 3,000, more than half of the students are in the U.S. (the stem's default), and $600,000 is at least $500,000. The college pays a tiered tax on its net investment income, at 1.4%, 4%, or 8%, depending on how large its endowment is per student.\n\n**8,000 students, 70% abroad, and $900,000 per student.** The size and endowment tests are met, but with 70% of its students abroad, only 30% are in the United States. More than half must be.\n\nEach wrong choice fails exactly one test, so check all three tests for every college rather than stopping at the first one it meets.",
       "followups": [
@@ -12,10 +12,10 @@
         "What other excise tax changed for exempt organizations in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00853.mcq-concept.v1",
+      "id": "MCQ-REG-00853.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests which private colleges owe the §4968 excise tax on net investment income, as the One Big Beautiful Bill Act (OBBBA) changed it starting in 2026.\n\nIn plain English, the tax is aimed at large, wealthy private colleges: big enough in tuition-paying students, mostly domestic, and rich enough per student.\n\n| Test | Requirement from 2026 |\n|---|---|\n| Size | At least 3,000 tuition-paying students (up from 500) |\n| Location | More than half of them in the United States |\n| Wealth | Endowment of at least $500,000 per student |\n\nA college that meets all three pays a tiered tax on net investment income, at 1.4%, 4%, or 8%, rising with endowment per student.\n\nApply it to the four colleges:\n\n| College | Size | Location | Wealth | Taxed? |\n|---|---|---|---|---|\n| 2,000 students, $1,000,000 per student | No | Yes | Yes | No |\n| 4,000 students, $400,000 per student | Yes | Yes | No | No |\n| 5,000 students, $600,000 per student | Yes | Yes | Yes | Yes |\n| 8,000 students, 70% abroad, $900,000 per student | Yes | No | Yes | No |\n\nOnly the college with 5,000 students and $600,000 of endowment per student passes every test, so it is the one subject to the tax. See [Excise taxes on large organizations](/reg/taxation-of-entities/tax-exempt-organizations#excise-taxes-on-large-organizations).",
       "followups": [
@@ -24,10 +24,10 @@
         "What rates apply as endowment per student rises?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00853.mcq-steps.v1",
+      "id": "MCQ-REG-00853.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Write down the three tests.** At least 3,000 tuition-paying students; more than half of them in the U.S.; at least $500,000 of endowment per student.\n2. **Check the college with 2,000 students.** 2,000 is less than 3,000. It fails the size test.\n3. **Check the college with 4,000 students.** Size and location pass, but $400,000 is less than $500,000. It fails the wealth test.\n4. **Check the college with 5,000 students.** 5,000 is at least 3,000, most students are in the U.S., and $600,000 is at least $500,000. It passes all three.\n5. **Check the college with 8,000 students.** Size and wealth pass, but 100% - 70% = 30% of its students are in the U.S., not more than half. It fails the location test.\n\nThe answer is the college with 5,000 tuition-paying students and $600,000 of endowment per student.\n\nOn the exam, OBBBA questions often plant a choice that works only under the old rule, here the 500-student threshold. Learn the 2026 number: 3,000.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if 50% of the 8,000 students were abroad?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00853.mcq-explain-choices": 1,
-    "MCQ-REG-00853.mcq-concept": 1,
-    "MCQ-REG-00853.mcq-steps": 1
+    "MCQ-REG-00853.mcq-explain-choices": 2,
+    "MCQ-REG-00853.mcq-concept": 2,
+    "MCQ-REG-00853.mcq-steps": 2
   }
 }

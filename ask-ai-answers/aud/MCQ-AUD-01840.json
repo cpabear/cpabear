@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01840",
-  "hash": "a507d61a5ac0",
+  "hash": "d580040282cc",
   "answers": [
     {
-      "id": "MCQ-AUD-01840.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01840.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is AR-C 70, because preparation is the primary objective. SSARS 27 takes statements out of AR-C 70 only when they are prepared in a consulting engagement under the AICPA's consulting standards (CS 100) and preparing them is not that engagement's primary objective. The primary objective decides the standard, not the label.\n\n**AR-C 70, because preparation is the primary objective.** This is the answer. Under the agreement, the firm's main task is to prepare Grizzly's monthly financial statements from its records. When preparing statements is the primary objective, AR-C 70 applies whatever the engagement is called, so each page needs a statement that no assurance is provided.\n\n**CS 100, because the agreement calls the service advisory.** This lets the label decide. An agreement titled \"outsourced CFO advisory services\" is still, at its core, an engagement to prepare statements, and AR-C 70 applies in that case whatever the engagement is called.\n\n**CS 100, because the firm also advises on cash flow.** Occasional comments on cash flow are a side service. They would matter only if advising were the engagement's main purpose and the statements a by-product, as when a CPA is hired to build a cash flow model and produces monthly statements along the way.\n\n**AR-C 80, because the statements go to Grizzly's bank.** A compilation applies when the accountant is engaged to compile statements and issue a compilation report. Who will use the statements does not turn a preparation engagement into a compilation.\n\nThe $4,500 monthly fee is background and does not affect the answer.",
       "followups": [
@@ -12,10 +12,10 @@
         "What must appear on each page of the monthly statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01840.mcq-concept.v1",
+      "id": "MCQ-AUD-01840.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests SSARS 27, which draws the line between a preparation engagement and a consulting engagement that happens to produce financial statements.\n\nThe idea: accountants who provide client advisory services often produce financial statements along the way. Those statements should not pull a consulting engagement into the SSARS preparation rules when they are only a by-product. But an engagement whose real job is preparing statements should not escape AR-C 70 by being called something else.\n\nThe rule: AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called.\n\nApplied to Grizzly: the agreement is labeled \"outsourced CFO advisory services,\" but its main task is preparing monthly statements from Grizzly's records. Preparing the statements is the primary objective, so AR-C 70 governs them: no report, no assurance, and a statement on each page that no assurance is provided. The occasional cash flow comments do not change the primary objective, and the bank's use of the statements does not make the engagement a compilation.\n\nSee [Statements Prepared During a Consulting Engagement (SSARS 27)](/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27).",
       "followups": [
@@ -24,11 +24,11 @@
         "Which standards govern a consulting engagement's by-product statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01840.mcq-explain-choices": 1,
-    "MCQ-AUD-01840.mcq-concept": 1
+    "MCQ-AUD-01840.mcq-explain-choices": 2,
+    "MCQ-AUD-01840.mcq-concept": 2
   }
 }

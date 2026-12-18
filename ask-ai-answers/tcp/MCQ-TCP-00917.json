@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00917",
-  "hash": "c875e733387d",
+  "hash": "aa72b201abc9",
   "answers": [
     {
-      "id": "MCQ-TCP-00917.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00917.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that until the year he turns 18, the account may invest only in low-fee U.S. stock index funds. A Trump account is a traditional IRA for a child, with tight limits on investments and withdrawals until the child reaches adulthood.\n\n**Low-fee U.S. stock index funds until 18.** This is the true statement. Until the year the child turns 18, a Trump account may hold only unleveraged funds that track a broad U.S. stock index and charge fees of 0.1% or less. After that year, the account generally follows the traditional IRA rules.\n\n**Robin may deduct her contributions.** This treats the account like a deductible traditional IRA. Contributions to a Trump account are not deductible. Robin contributes after-tax dollars, so her contributions become basis in the account, and that basis comes back tax-free when her son later withdraws.\n\n**Bear's §128 contributions do not count toward the limit.** This mixes up employer contributions with the contributions that sit outside the limit: rollovers, qualified general contributions from governments or charities, and the Treasury's $1,000 pilot deposit. Bear can contribute up to $2,500 a year that is excluded from Robin's income under §128, but that amount counts toward the $5,000 annual limit.\n\n**K-12 tuition paid tax-free before 18.** This borrows a rule from 529 plans, which can pay up to $20,000 a year of K-12 expenses tax-free. A Trump account allows no distributions at all before the year the child turns 18.\n\nOne fact in the question does not affect the answer: Robin's son was born in 2020, so he gets no $1,000 pilot deposit, which goes only to U.S.-citizen children born in 2025 through 2028.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does the Treasury's pilot deposit count toward the limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00917.mcq-concept.v1",
+      "id": "MCQ-TCP-00917.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "A Trump account is a savings account for children that OBBBA created under §530A. In plain terms, it is a traditional IRA opened for a child under 18, locked up until the child reaches adulthood, and invested only in low-cost U.S. stock index funds until then.\n\nThe rules that matter here:\n\n- **Contributions:** up to $5,000 a year per child, not deductible. Rollovers, qualified general contributions from governments or charities, and the Treasury's $1,000 pilot deposit sit outside the limit.\n- **Employer contributions:** up to $2,500 per employee a year is excluded from the employee's income under §128, and it counts toward the $5,000 limit.\n- **Investments:** until the year the child turns 18, only unleveraged funds that track a broad U.S. stock index and charge fees of 0.1% or less.\n- **Distributions:** none before the year the child turns 18; after that, generally the traditional IRA rules.\n\nApplied to Robin's son: the account can hold only low-fee U.S. stock index funds until the year he turns 18, which makes that statement the true one. Robin cannot deduct her contributions, Bear's contributions use up part of the $5,000 limit, and the account cannot pay any of his school costs before the year he turns 18. For college, a 529 plan is usually the better tool, because qualified 529 withdrawals are entirely tax-free, while Trump account withdrawals are taxable except for basis.\n\nSee [Trump Accounts](/tcp/personal-financial-planning#trump-accounts).",
       "followups": [
@@ -24,11 +24,11 @@
         "What happens to the account after the child turns 18?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00917.mcq-explain-choices": 1,
-    "MCQ-TCP-00917.mcq-concept": 1
+    "MCQ-TCP-00917.mcq-explain-choices": 2,
+    "MCQ-TCP-00917.mcq-concept": 2
   }
 }

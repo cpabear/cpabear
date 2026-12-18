@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00511",
-  "hash": "e33a946f7238",
+  "hash": "74e07582a573",
   "answers": [
     {
-      "id": "MCQ-REG-00511.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00511.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $60,000. A partner reports guaranteed payments, like the distributive share, in the partner's tax year in which the partnership's tax year ends. Grizzly's year ended September 30, 2026, falls within Morgan's 2026 year, so Morgan reports the 12 payments for that year: 12 × $5,000 = $60,000.\n\n**$45,000.** This counts only the January through September 2026 payments: 9 × $5,000. The partnership year that ends in 2026 began on October 1, 2025, so its payments for October through December 2025, 3 × $5,000 = $15,000, belong on the 2026 return too, even though Morgan received them in 2025.\n\n**$60,000.** This is the answer. All twelve payments belong to Grizzly's year ended September 30, 2026, and that year ends within Morgan's 2026 year.\n\n**$63,000.** This reports the payments received during calendar 2026: $45,000 for January through September plus 3 × $6,000 = $18,000 for October through December. Guaranteed payments follow the partnership's year, not the date the partner receives them.\n\n**$72,000.** This applies the new $6,000 rate to all 12 months: 12 × $6,000. Payments at that rate begin on October 1, 2026, which starts Grizzly's year ending September 30, 2027. Those payments go on Morgan's 2027 return.\n\nThe §444 election explains why Grizzly can use a September 30 year-end: it defers three months of income for calendar-year partners, the most a §444 election allows.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why can Grizzly use a September 30 year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00511.mcq-concept.v1",
+      "id": "MCQ-REG-00511.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the timing rule for partnership items. Partners and S corporation shareholders report their share of entity items in the owner's tax year in which the entity's tax year ends. A partnership's items for a year belong to that year as a whole, and the partner picks up the whole package when the year closes. Guaranteed payments follow the same rule, even though they are paid to the partner month by month.\n\n| Grizzly's year | Months covered | Payments | Morgan reports on |\n|---|---|---:|---|\n| Ends September 30, 2026 | Oct 2025 through Sep 2026 | 12 × $5,000 = $60,000 | 2026 return |\n| Ends September 30, 2027 | Oct 2026 through Sep 2027 | Starts at $6,000 a month | 2027 return |\n\nSo the three $5,000 payments made in late 2025 land on the 2026 return, and the three $6,000 payments made in late 2026 wait for the 2027 return.\n\nThis is the deferral a fiscal year gives calendar-year partners. A partnership generally must use the tax year of its majority partners, but a §444 election allows a fiscal year with no more than a three-month deferral, conditioned on a required payment. Grizzly's September 30 year-end uses all three months. See [Timing: Entity Year vs. Owner Year](/reg/taxation-of-individuals/pass-through-entity-reporting#timing-entity-year-vs-owner-year).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the distributive share follow the same timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00511.mcq-steps.v1",
+      "id": "MCQ-REG-00511.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find the partnership year that ends in Morgan's 2026.** Grizzly's year ends September 30, so the year ending in 2026 runs from October 1, 2025, through September 30, 2026.\n2. **List the payments for that year.** Every month of it was at $5,000; the $6,000 rate starts October 1, 2026, after it ends.\n3. **Compute.** 12 × $5,000 = $60,000.\n4. **Check what is left out.** The October through December 2026 payments, 3 × $6,000 = $18,000, belong to the year ending September 30, 2027, and go on the 2027 return.\n\nThe answer is $60,000.\n\nOn the exam, draw the partnership's year as a bar across two calendar years and find the one bar that ends inside the partner's year. Everything in that bar, and nothing else, goes on the return, whenever the cash moved.",
       "followups": [
@@ -36,12 +36,12 @@
         "Were the late-2025 payments taxed on the 2025 return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00511.mcq-explain-choices": 1,
-    "MCQ-REG-00511.mcq-concept": 1,
-    "MCQ-REG-00511.mcq-steps": 1
+    "MCQ-REG-00511.mcq-explain-choices": 2,
+    "MCQ-REG-00511.mcq-concept": 2,
+    "MCQ-REG-00511.mcq-steps": 2
   }
 }

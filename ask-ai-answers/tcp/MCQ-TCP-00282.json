@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00282",
-  "hash": "1548feaff2cb",
+  "hash": "542f96187d97",
   "answers": [
     {
-      "id": "MCQ-TCP-00282.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00282.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $880,000. Honey Supply joined without an ownership change, so the SRLY rule, not §382, limits its $400,000 NOL. The group may deduct it only against Honey Supply's own contribution to CTI, $150,000, and because the loss arose after 2017, only 80% of that: 80% × $150,000 = $120,000. CTI is $1,000,000 - $120,000 = $880,000.\n\n**$600,000.** This deducts the whole $400,000 NOL as if it were the group's own loss: $1,000,000 - $400,000. Honey Supply's NOL arose in 2024, before it joined the group for 2026, so it is a SRLY loss, usable only against Honey Supply's own income in the group.\n\n**$680,000.** This deducts 80% of the NOL: 80% × $400,000 = $320,000. The 80% limit applies to income, here Honey Supply's $150,000 contribution, not to the loss.\n\n**$850,000.** This limits the deduction to Honey Supply's $150,000 contribution but leaves out the 80% limit. For a loss arising after 2017, the 80% limit applies to that contribution too.\n\n**$880,000.** This is the answer. The $120,000 SRLY limit is well under the group's own 80% limit, 80% × $1,000,000 = $800,000, so the SRLY limit controls.\n\nThe other $400,000 - $120,000 = $280,000 of the NOL carries forward, still usable only against Honey Supply's future income in the group.",
       "followups": [
@@ -12,10 +12,10 @@
         "How much 2026 tax does the group owe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00282.mcq-concept.v1",
+      "id": "MCQ-TCP-00282.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the SRLY rule, which limits a loss that a member brings into the group.\n\nThe idea: a group cannot buy a loss corporation and use its old losses freely against the group's income. When a corporation joins without an ownership change, as when a parent that has long held a majority stake buys enough more to reach 80%, §382 does not apply, and the SRLY rule fills the gap. It lets the old loss offset only income that the loss member itself earns inside the group.\n\nThe rules:\n\n- A separate return limitation year (SRLY) loss arose in a year when the member was not part of the group.\n- The group may deduct it only to the extent of the loss member's cumulative contribution to CTI since it joined.\n- For a loss arising after 2017, the 80% limit applies to that contribution too.\n- The group's own 80% limit on CTI still applies.\n\n| | Amount |\n|---|---:|\n| Honey Supply's contribution to CTI | $150,000 |\n| SRLY limit: 80% × $150,000 | $120,000 |\n| Group's 80% limit: 80% × $1,000,000 | $800,000 |\n| Deduction (the lower) | $120,000 |\n| CTI: $1,000,000 - $120,000 | $880,000 |\n\nPanda went from 75% to 85%, a 10-point rise, so there was no ownership change, and the SRLY rule applies. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the SRLY rule reach capital loss carryovers too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00282.mcq-steps.v1",
+      "id": "MCQ-TCP-00282.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Decide which rule applies.** Panda's stake rose from 75% to 85%, only 10 points within three years, so there is no ownership change and §382 does not apply. Honey Supply's 2024 NOL arose before it joined, so it is a SRLY loss.\n2. **Find Honey Supply's contribution to CTI.** $150,000.\n3. **Apply the 80% limit to the contribution.** The loss arose after 2017: 80% × $150,000 = $120,000.\n4. **Check the group's own 80% limit.** 80% × $1,000,000 = $800,000. The SRLY limit is lower, so it controls.\n5. **Deduct.** $1,000,000 - $120,000 = $880,000.\n6. **Carry forward the rest.** $400,000 - $120,000 = $280,000, still usable only against Honey Supply's future income in the group.\n\nThe answer is $880,000.\n\nOn the exam, the 80% always applies to an income figure, never to the loss itself. Find the income the loss can offset, then take 80% of it.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the group's CTI were only $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00282.mcq-explain-choices": 1,
-    "MCQ-TCP-00282.mcq-concept": 1,
-    "MCQ-TCP-00282.mcq-steps": 1
+    "MCQ-TCP-00282.mcq-explain-choices": 2,
+    "MCQ-TCP-00282.mcq-concept": 2,
+    "MCQ-TCP-00282.mcq-steps": 2
   }
 }

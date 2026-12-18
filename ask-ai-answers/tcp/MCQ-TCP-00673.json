@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00673",
-  "hash": "8122b123c9c7",
+  "hash": "c5956e31b446",
   "answers": [
     {
-      "id": "MCQ-TCP-00673.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00673.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $100,000; $300,000. Condemned business real property may be replaced with any like-kind real property, so investment land qualifies, and only the $100,000 of the award that Kodiak did not reinvest is taxed.\n\n**$100,000; $300,000.** This is the answer. The realized gain is $800,000 - $300,000 = $500,000. The award not reinvested is $800,000 - $700,000 = $100,000, and Kodiak recognizes the lesser of the two. It defers $400,000, so the land's basis is $700,000 - $400,000 = $300,000. The 2028 purchase is within the replacement period, which ends 3 years after the close of 2026.\n\n**$100,000; $400,000.** This subtracts the $400,000 deferred gain from the $800,000 award. Basis starts from the replacement's cost, $700,000, not from the proceeds.\n\n**$100,000; $700,000.** The gain is right, but this gives the land a cost basis. The $400,000 deferred gain reduces it.\n\n**$500,000; $700,000.** This applies the similar-use test, under which vacant investment land could not replace a warehouse used in a business, so the whole gain would be taxed. That test governs fires and thefts. Condemned business or investment real property needs only a like-kind replacement, and any real property held for business or investment is like kind to the warehouse.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can Kodiak depreciate its basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00673.mcq-concept.v1",
+      "id": "MCQ-TCP-00673.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This review question tests the special replacement standard for condemned real property, then the §1033 computation.\n\nFor most involuntary conversions, the replacement must be similar or related in service or use: it has to do the job the old property did. But when the government condemns real property held for business or investment, the owner may use the broader like-kind standard from §1031 and gets 3 years instead of 2. Under that standard, a warehouse can be replaced with vacant land held for investment, even though the land does a completely different job.\n\n| | Warehouse destroyed by fire | Warehouse condemned |\n|---|---|---|\n| Replacement standard | Similar or related in service or use | Like kind |\n| Investment land qualifies? | No | Yes |\n| Replacement period | 2 years after the close of the year | 3 years after the close of the year |\n\nOnce the land qualifies, the usual §1033 rules apply:\n\n- Realized gain: $800,000 - $300,000 = $500,000.\n- Recognized gain: the lesser of $500,000 or the $100,000 not reinvested = $100,000.\n- Basis: $700,000 cost - $400,000 deferred gain = $300,000.\n\nSee [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does a sale under threat of condemnation get the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00673.mcq-steps.v1",
+      "id": "MCQ-TCP-00673.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Decide whether the land qualifies.** The warehouse was condemned business real property, so the replacement only has to be like kind. Investment land is like kind, and 2028 is before the period ends on December 31, 2029.\n2. **Find the realized gain.** $800,000 - $300,000 = $500,000.\n3. **Find the award not reinvested.** $800,000 - $700,000 = $100,000.\n4. **Find the recognized gain.** The lesser of $500,000 or $100,000 = $100,000.\n5. **Find the deferred gain.** $500,000 - $100,000 = $400,000.\n6. **Find the basis.** $700,000 - $400,000 = $300,000.\n\nAnswer: $100,000; $300,000.\n\nDecide whether the replacement qualifies before computing anything. That one judgment separates the $500,000 choice from the rest.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a warehouse for Kodiak's own use also qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00673.mcq-explain-choices": 1,
-    "MCQ-TCP-00673.mcq-concept": 1,
-    "MCQ-TCP-00673.mcq-steps": 1
+    "MCQ-TCP-00673.mcq-explain-choices": 2,
+    "MCQ-TCP-00673.mcq-concept": 2,
+    "MCQ-TCP-00673.mcq-steps": 2
   }
 }

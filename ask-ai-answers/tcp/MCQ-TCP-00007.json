@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00007",
-  "hash": "912a265d671e",
+  "hash": "4088214874a7",
   "answers": [
     {
-      "id": "MCQ-TCP-00007.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00007.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $44,000. With a §83(b) election, Jamie's ordinary income is fixed at grant, basis is the amount paid plus that income, and the capital gain holding period starts at grant.\n\n**$10,000.** This ignores the election. Without it, Jamie would report ($25 - $1) × 2,000 = $48,000 of ordinary income at vesting and take a $50,000 basis, leaving $60,000 - $50,000 = $10,000 of gain. The election moved the income to grant, so nothing is reported at vesting.\n\n**$44,000.** This is the answer. At grant, Jamie reports ($8 - $1) × 2,000 = $14,000 of ordinary income. Basis is the $2,000 paid plus the $14,000 reported, or $16,000. The sale brings 2,000 × $30 = $60,000, so the gain is $60,000 - $16,000 = $44,000, long-term because the holding period began on March 1, 2026.\n\n**$46,000.** This uses only the $14,000 of income as basis: $60,000 - $14,000 = $46,000. It leaves out the $2,000 Jamie paid for the shares.\n\n**$58,000.** This uses only the $2,000 paid as basis: $60,000 - $2,000 = $58,000. The $14,000 Jamie already reported as ordinary income is part of basis, or it would be taxed a second time.\n\nThe $25 value at vesting is there to distract. Once the election is made, vesting is not a taxable event, so that value never enters Jamie's computation. Over the whole period Jamie reports $58,000 of income: $14,000 ordinary and $44,000 long-term capital gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can an employee make a §83(b) election on RSUs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00007.mcq-concept.v1",
+      "id": "MCQ-TCP-00007.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §83(b) election for restricted stock: what it changes, and how basis works afterward.\n\nIn plain English, restricted stock is normally taxed when it vests, at its value then. The §83(b) election lets the employee pay tax at grant instead, on the low grant-date value. It is a bet that the stock will rise: the ordinary income is locked in small, and all later growth becomes capital gain.\n\nThe rules:\n\n1. **Income at grant.** The election, filed within 30 days after the transfer, makes the value at grant minus the amount paid ordinary income now. Nothing more is reported at vesting.\n2. **Basis.** The amount paid plus the ordinary income reported.\n3. **Holding period.** It starts at grant, the date the income is recognized.\n\n| Jamie's shares | No election | §83(b) election |\n|---|---:|---:|\n| Ordinary income | $48,000 at vesting | $14,000 at grant |\n| Basis | $50,000 | $16,000 |\n| Capital gain on the $60,000 sale | $10,000 | $44,000 |\n| Total income | $58,000 | $58,000 |\n\nTotal income is $58,000 either way, the $60,000 sale price less the $2,000 Jamie paid. The election converts $48,000 - $14,000 = $34,000 of ordinary income into long-term capital gain. That is why the answer is $44,000. See [Restricted Stock and Restricted Stock Units (RSUs)](/tcp/individual-compliance-and-tax-planning/#restricted-stock-and-restricted-stock-units-rsus).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if the stock had fallen to $5 by vesting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00007.mcq-steps.v1",
+      "id": "MCQ-TCP-00007.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Income at grant under the election.** ($8 - $1) × 2,000 = $14,000 of ordinary income for 2026.\n2. **Vesting in 2028.** No income, because the election already taxed the shares. Ignore the $25 value.\n3. **Basis.** $1 × 2,000 = $2,000 paid + $14,000 reported = $16,000.\n4. **Amount realized.** 2,000 × $30 = $60,000.\n5. **Gain.** $60,000 - $16,000 = $44,000.\n6. **Holding period.** It began March 1, 2026, and the sale is June 1, 2029, more than 1 year later, so the gain is long-term.\n\nAnswer: $44,000.\n\nBasis is always the cash paid plus the ordinary income reported, with or without the election. Write both pieces down before you subtract.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the shares were worth $6 when sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00007.mcq-explain-choices": 1,
-    "MCQ-TCP-00007.mcq-concept": 1,
-    "MCQ-TCP-00007.mcq-steps": 1
+    "MCQ-TCP-00007.mcq-explain-choices": 2,
+    "MCQ-TCP-00007.mcq-concept": 2,
+    "MCQ-TCP-00007.mcq-steps": 2
   }
 }

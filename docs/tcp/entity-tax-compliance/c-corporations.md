@@ -100,7 +100,7 @@ The annual §382 limitation is \$5,000,000 × 3.4% = \$170,000. In 2027, the 80%
 
 <MultipleChoice id="MCQ-TCP-00221">
 
-Panda Industries, a calendar-year corporation with one class of stock, has a \$2,000,000 NOL carryforward. Its stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. None of the buyers described below owned Panda stock before the purchases shown or is related to any other shareholder. Which of the following results in an ownership change under §382 on May 1, 2026?
+Panda Industries, a calendar-year corporation with one class of stock, has a \$2,000,000 NOL carryforward. Its stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. None of the buyers described below owned Panda stock before the purchases shown or is related to any other shareholder. Which of the following results in an ownership change on May 1, 2026, that limits Panda's use of its NOL carryforward?
 
 - [o] One investor buys 40% of the stock on June 1, 2024, and 15% on May 1, 2026
   > The investor's ownership rises from 0% to 55% within the 3-year testing period that ends May 1, 2026, an increase of more than 50 percentage points.
@@ -232,7 +232,7 @@ Other shareholders can bring the exchange within §351 by transferring property 
 
 <MultipleChoice id="MCQ-TCP-00226">
 
-Polar Inc. has 100 shares of a single class of stock outstanding, worth \$10,000 a share. Morgan owns 60 shares, and Riley owns the other 40. Morgan plans to transfer land (FMV \$200,000, adjusted basis \$80,000) to Polar for 20 new shares, and Riley is willing to transfer something to Polar so that Morgan's exchange qualifies under §351. Which of the following transfers by Riley would let Morgan defer the gain on the land?
+Polar Inc. has 100 shares of a single class of stock outstanding, worth \$10,000 a share. Morgan owns 60 shares, and Riley owns the other 40. Morgan plans to transfer land (FMV \$200,000, adjusted basis \$80,000) to Polar for 20 new shares, and Riley is willing to transfer something to Polar so that Morgan's exchange qualifies as a tax-free transfer to a controlled corporation. Which of the following transfers by Riley would let Morgan defer the gain on the land?
 
 - [o] Land worth \$50,000, for 5 new shares, at the same time
   > Riley's land is worth 12.5% of her \$400,000 of existing stock, so it is not of relatively small value. Morgan and Riley are tested together, and they own all 125 shares afterward.
@@ -450,7 +450,7 @@ Losses are limited in two situations. No loss is allowed on a distribution to a 
 
 <MultipleChoice id="MCQ-TCP-00233">
 
-Panda Industries adopts a plan of complete liquidation and distributes all of its assets to its two shareholders, who are not related to each other. Dana, who owns 60% of the stock, receives \$120,000 of cash and equipment (FMV \$60,000, adjusted basis \$100,000) that she contributed to Panda in a §351 transfer three years ago, when its value exceeded its basis. Jordan, who owns 40%, receives land (FMV \$100,000, adjusted basis \$30,000) and marketable securities that Panda bought years ago (FMV \$20,000, adjusted basis \$35,000). What net gain does Panda recognize on the distributions?
+Panda Industries adopts a plan of complete liquidation and distributes all of its assets to its two shareholders, who are not related to each other. Dana, who owns 60% of the stock, receives \$120,000 of cash and equipment (FMV \$60,000, adjusted basis \$100,000) that she contributed to Panda in a tax-free transfer three years ago, when its value exceeded its basis. Jordan, who owns 40%, receives land (FMV \$100,000, adjusted basis \$30,000) and marketable securities that Panda bought years ago (FMV \$20,000, adjusted basis \$35,000). What net gain does Panda recognize on the distributions?
 
 - \$0
   > This treats the liquidation as tax-free to the corporation. Nonrecognition applies only to distributions to an 80% corporate parent under §332 and §337; Panda's shareholders are individuals.
@@ -917,7 +917,7 @@ The VAT is not an income tax, so it is deductible, not creditable: taxable incom
 
 <MultipleChoice id="MCQ-TCP-00251">
 
-In 2026, Bear Co., a domestic C corporation, receives a \$500,000 dividend from Polar SA, a foreign corporation in which it has owned 40% of the stock for six years. The dividend is paid entirely out of Polar SA's earnings from operations outside the United States, so it qualifies for the 100% §245A deduction. Polar SA's country withholds a 10% tax, \$50,000, from the dividend. How does Bear Co. treat the \$50,000 of withholding tax on its U.S. return?
+In 2026, Bear Co., a domestic C corporation, receives a \$500,000 dividend from Polar SA, a foreign corporation in which it has owned 40% of the stock for six years. The dividend is paid entirely out of Polar SA's earnings from operations outside the United States, so it qualifies for the 100% dividends received deduction for foreign-source dividends. Polar SA's country withholds a 10% tax, \$50,000, from the dividend. How does Bear Co. treat the \$50,000 of withholding tax on its U.S. return?
 
 - [o] It neither credits nor deducts the tax
   > Section 245A(d) denies both a credit and a deduction for foreign taxes paid on a dividend that qualifies for the §245A deduction.
@@ -1010,7 +1010,7 @@ None of the loss offsets Grizzly's 2026 ordinary income. It carries back to 2023
 
 <MultipleChoice id="MCQ-TCP-00255">
 
-Jordan transfers land (adjusted basis \$100,000, FMV \$130,000) and equipment (adjusted basis \$90,000, FMV \$40,000) to Panda Industries for 90% of its only class of stock and receives nothing else. Jordan and Panda make no election under §362(e)(2)(C). What are Jordan's basis in his Panda stock and Panda's total basis in the two assets, respectively?
+Jordan transfers land (adjusted basis \$100,000, FMV \$130,000) and equipment (adjusted basis \$90,000, FMV \$40,000) to Panda Industries for 90% of its only class of stock and receives nothing else. Jordan and Panda make no election about the treatment of the built-in loss. What are Jordan's basis in his Panda stock and Panda's total basis in the two assets, respectively?
 
 - \$170,000; \$170,000
   > This reduces both bases to FMV. The loss limit reduces only the corporation's basis; the shareholder's stock keeps the full basis unless the two elect to reduce it instead.

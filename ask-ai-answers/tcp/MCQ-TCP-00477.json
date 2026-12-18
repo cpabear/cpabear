@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00477",
-  "hash": "a0d9a996a950",
+  "hash": "e78f98688fe7",
   "answers": [
     {
-      "id": "MCQ-TCP-00477.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00477.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0. For tax years beginning after 2025, §4968 reaches only private colleges and universities with at least 3,000 tuition-paying students, and Polar has 2,800.\n\n**$0.** This is the answer. Polar fails the size test, so no rate applies, however large its endowment or its net investment income.\n\n**$420,000.** This applies the single 1.4% rate of the law before 2026: 1.4% × $30,000,000 = $420,000. That law reached schools with as few as 500 tuition-paying students. OBBBA raised the threshold to 3,000 and replaced the flat rate with tiers.\n\n**$1,200,000.** This uses the 4% rate: 4% × $30,000,000 = $1,200,000. The 4% tier covers endowments of $750,000 to $2,000,000 per student, and Polar's $2,400,000 per student is above that range. In any case, Polar has too few students to be taxed.\n\n**$2,400,000.** This applies the 8% rate for endowments above $2,000,000 per student: 8% × $30,000,000 = $2,400,000. The tier is the right one for Polar's endowment, but the size test comes first, and Polar fails it.\n\nThe other facts, 2,600 of the students in the United States and $2,400,000 of endowment per student, meet the other tests. They are there to distract: the tax needs every test met, and Polar fails the first.",
       "followups": [
@@ -12,10 +12,10 @@
         "What must the share of students in the United States be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00477.mcq-concept.v1",
+      "id": "MCQ-TCP-00477.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the excise tax on the net investment income of private colleges and universities (§4968), as OBBBA changed it for tax years beginning after December 31, 2025.\n\nThe tax reaches the investment income of private schools with large endowments. OBBBA narrowed who pays, by raising the size threshold to 3,000 students, and raised the rate for the richest schools, by replacing the flat 1.4% rate with tiers.\n\nA school is taxed only if it passes every test:\n\n1. It is a private college or university.\n2. It has at least **3,000** tuition-paying students, more than half of them in the United States.\n3. Its endowment is at least $500,000 per student.\n\nThen the rate depends on the endowment per student:\n\n| Endowment per student | Rate |\n|---|---:|\n| Below $500,000 | No tax |\n| $500,000 to $750,000 | 1.4% |\n| $750,000 to $2,000,000 | 4% |\n| Above $2,000,000 | 8% |\n\nPolar's $2,400,000 per student would put it in the 8% tier, and 2,600 of its 2,800 students are in the United States. But with only 2,800 tuition-paying students, under 3,000, it fails the size test and owes nothing. The rate table never comes into play. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
       "followups": [
@@ -24,10 +24,10 @@
         "What other excise tax did OBBBA change for exempt organizations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00477.mcq-steps.v1",
+      "id": "MCQ-TCP-00477.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Check the size test first.** The tax applies only with at least 3,000 tuition-paying students. Polar has 2,800.\n2. **Stop there.** Polar fails the size test, so §4968 does not apply.\n3. **Note what the other facts would have produced.** Polar meets the other tests: 2,600 of its 2,800 students are in the United States, more than half, and its $2,400,000 endowment per student is in the 8% tier. With 3,000 or more students, the tax would be 8% × $30,000,000 = $2,400,000. That is the trap the largest choice sets.\n4. **Answer.** None of the rates apply, so the tax is $0.\n\nAnswer: $0.\n\nOn the exam, test eligibility before rates. A question that hands you a large endowment and a precise rate often turns on the student count.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does owing this tax affect Polar's exemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00477.mcq-explain-choices": 1,
-    "MCQ-TCP-00477.mcq-concept": 1,
-    "MCQ-TCP-00477.mcq-steps": 1
+    "MCQ-TCP-00477.mcq-explain-choices": 2,
+    "MCQ-TCP-00477.mcq-concept": 2,
+    "MCQ-TCP-00477.mcq-steps": 2
   }
 }

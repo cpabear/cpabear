@@ -78,7 +78,7 @@ Stock acquired before July 5, 2025, keeps the earlier rule: it must be held **mo
 
 <MultipleChoice id="MCQ-REG-00886">
 
-On September 2, 2025, Sarah buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under §1202. On October 15, 2029, she sells it for \$9,000,000. What amount of the \$8,000,000 gain must Sarah include in gross income?
+On September 2, 2025, Sarah buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under Section 1202. On October 15, 2029, she sells it for \$9,000,000. What amount of the \$8,000,000 gain must Sarah include in gross income?
 
 - \$0
   > This applies the 100% exclusion, which requires holding the stock for at least 5 years. Sarah held it for just over 4 years.
@@ -220,7 +220,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00891">
 
-On March 1, 2022, Derek buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under §1202 except, possibly, the holding period. On June 1, 2026, he sells it for \$5,000,000. What amount of the \$4,000,000 gain may Derek exclude from gross income?
+On March 1, 2022, Derek buys newly issued common stock of Cub Robotics Inc. for \$1,000,000. The stock meets every requirement for qualified small business stock under Section 1202 except, possibly, the holding period. On June 1, 2026, he sells it for \$5,000,000. What amount of the \$4,000,000 gain may Derek exclude from gross income?
 
 - [o] \$0
   > Derek acquired the stock before July 5, 2025, so he must hold it more than 5 years for any exclusion. He held it just over 4 years.

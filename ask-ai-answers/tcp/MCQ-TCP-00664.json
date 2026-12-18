@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00664",
-  "hash": "bd119866dff1",
+  "hash": "9e773e199b6b",
   "answers": [
     {
-      "id": "MCQ-TCP-00664.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00664.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the sale proceeds went to Kodiak's own bank account. In a deferred exchange, the taxpayer must never have actual or constructive receipt of the proceeds.\n\n**The office building was identified in writing on day 44.** That is timely. The rule is written identification within 45 days after the transfer, and day 44 is inside it.\n\n**The office building cost more than the warehouse sold for.** Buying up is allowed. The extra cash Kodiak paid is boot given, which adds to the new building's basis and triggers no gain. Only boot received can trigger gain.\n\n**The office building is in another state from the warehouse.** Any U.S. real property held for business or investment is like kind to any other U.S. real property. Only an exchange of U.S. real property for foreign real property is excluded.\n\n**The sale proceeds went to Kodiak's own bank account.** This is the answer. Proceeds paid into Kodiak's account have been received, so the transfer of the warehouse is a taxable sale, even if Kodiak then uses the money to buy the office building. The qualified intermediary agreement and the closing statements are the documents that show where the money went.",
       "followups": [
@@ -12,10 +12,10 @@
         "How is Kodiak taxed once the exchange fails?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00664.mcq-concept.v1",
+      "id": "MCQ-TCP-00664.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the role of the qualified intermediary in a deferred exchange, and how the documents reveal whether the exchange holds up.\n\nA deferred exchange counts as an exchange only because the taxpayer never touches the cash. A qualified intermediary (QI) takes the sale proceeds of the relinquished property, holds them, and uses them to buy the replacement. If the taxpayer has actual or constructive receipt of the proceeds, for example because they were deposited in its own bank account, the transaction is a sale followed by a purchase, and the sale is taxable.\n\nReviewing an exchange means matching each requirement to the document that proves it:\n\n| Document | What it shows | Kodiak's finding | Problem? |\n|---|---|---|---|\n| Exchange agreement, QI agreement, closing statements | The taxpayer never had access to the cash | Proceeds went to Kodiak's own account | Yes: the exchange fails |\n| 45-day identification notice | The replacement was identified on time | Written notice on day 44 | No |\n| Closing statements | Amounts paid and boot | Kodiak paid more for the new building | No: boot given |\n| Deeds | Real property was transferred and received | Buildings in two U.S. states | No |\n\nOnly the path of the money breaks the exchange. See [Documentation to Review](/tcp/property-transactions/nontaxable-disposition-of-assets#documentation-to-review).",
       "followups": [
@@ -24,12 +24,12 @@
         "What deadline applies to receiving the office building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00664.mcq-explain-choices": 1,
-    "MCQ-TCP-00664.mcq-concept": 1,
+    "MCQ-TCP-00664.mcq-explain-choices": 2,
+    "MCQ-TCP-00664.mcq-concept": 2,
     "MCQ-TCP-00664.mcq-remember": 1
   }
 }

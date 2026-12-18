@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01041",
-  "hash": "506e6f0418d1",
+  "hash": "523c8633e6eb",
   "answers": [
     {
-      "id": "MCQ-TCP-01041.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01041.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $39,400. The §645 election treats Sam's revocable trust as part of his estate for income tax purposes, so its income is reported for the estate's fiscal year with the estate's $600 exemption.\n\n**$29,400.** This counts only the $30,000 of interest paid in 2026 and then takes the estate's exemption: $30,000 - $600. It mixes the two sets of rules. With the election, the trust's income is reported for the estate's fiscal year, which runs from Sam's death through February 28, 2027, and includes all $40,000.\n\n**$29,900.** This is the result without the election. The trust would be a separate complex trust, because its trustee may accumulate income, so it would use the calendar year and deduct $100: $30,000 - $100 = $29,900. The other $10,000 would fall in its 2027 year.\n\n**$39,400.** This is the answer. The estate's first fiscal year includes all $40,000 of interest, nothing was distributed, and the estate deducts its $600 exemption: $40,000 - $600 = $39,400.\n\n**$39,900.** This uses the estate's fiscal year but a complex trust's $100 exemption. Under the election, the trust's income is reported on the estate's Form 1041 under the estate's rules, and an estate's exemption is $600.\n\n| | With the election | Without the election |\n|---|---|---|\n| Tax year | Estate's fiscal year, to February 28, 2027 | Calendar year 2026 |\n| Interest included | $40,000 | $30,000 |\n| Exemption | $600 | $100 |\n| Taxable income | $39,400 | $29,900 |",
       "followups": [
@@ -12,10 +12,10 @@
         "What if an estate tax return were required?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01041.mcq-concept.v1",
+      "id": "MCQ-TCP-01041.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the §645 election, which lets a revocable trust be taxed like the decedent's estate after the grantor dies.\n\nAfter a grantor's death, a revocable trust often does the work a probate estate would otherwise do. But the tax law treats estates more generously than trusts: an estate may choose a fiscal year and deducts a $600 exemption, while a trust must use the calendar year and deducts $300 or $100. Section 645 lets the trustee and the executor elect to treat a qualified revocable trust, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes. The election is made on Form 8855 by the due date, including extensions, of the estate's first income tax return, and it cannot be revoked. When no estate tax return is required, it lasts until the day before the second anniversary of the death.\n\nSam's trust qualifies, and the election is made, so its income goes on the estate's Form 1041. The estate's fiscal year ending February 28, 2027, picks up all $40,000 of interest, and with nothing distributed, taxable income is $40,000 - $600 = $39,400.\n\nThe chapter's section on [The §645 Election](/tcp/entity-tax-compliance/trusts#the-645-election) works through an example with the same dates.",
       "followups": [
@@ -24,10 +24,10 @@
         "Can a trust without the election choose a fiscal year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01041.mcq-steps.v1",
+      "id": "MCQ-TCP-01041.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Decide which rules apply.** The trust was a grantor trust because Sam could revoke it, and the §645 election was made, so it is treated as part of his estate: the estate's fiscal year and the $600 exemption.\n2. **Find the period.** The fiscal year runs from Sam's death on March 1, 2026, through February 28, 2027.\n3. **Total the income in that period.** All $40,000 of interest; the $30,000 paid in 2026 is part of it, not the whole.\n4. **Subtract distributions.** None were made, so there is no distribution deduction.\n5. **Subtract the exemption.** $40,000 - $600 = $39,400.\n\nTaxable income is $39,400. On the exam, settle whether the election was made before anything else: it decides both the tax year and the exemption.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the trust file its own Form 1041 under the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01041.mcq-explain-choices": 1,
-    "MCQ-TCP-01041.mcq-concept": 1,
-    "MCQ-TCP-01041.mcq-steps": 1
+    "MCQ-TCP-01041.mcq-explain-choices": 2,
+    "MCQ-TCP-01041.mcq-concept": 2,
+    "MCQ-TCP-01041.mcq-steps": 2
   }
 }

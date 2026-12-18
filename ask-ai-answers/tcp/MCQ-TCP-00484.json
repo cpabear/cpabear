@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00484",
-  "hash": "91349f009cb3",
+  "hash": "e02500c5a664",
   "answers": [
     {
-      "id": "MCQ-TCP-00484.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00484.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"A weekly car wash run by paid staff to fund scholarships.\" It is a trade or business, regularly carried on, not substantially related to education, and no exclusion applies.\n\n**A weekly car wash run by paid staff to fund scholarships.** This is the answer. Every element is present, and paying the profits into scholarships does not make the activity related. Relatedness depends on the activity itself, not on how its profits are spent.\n\n**A weekly car wash staffed entirely by unpaid volunteers.** A business in which substantially all of the work is done by volunteers is excluded from unrelated business income, even if it is regular and unrelated.\n\n**A car wash held by paid staff on one weekend each year.** This fails the second element. An activity held one weekend a year lacks the frequency and continuity of a commercial car wash, so it is not regularly carried on.\n\n**Rent from leasing its parking lot to a car wash operator.** Rent from real property is excluded passive income. The museum has no debt, so the lot is not debt-financed, and nothing suggests the rent depends on the operator's income or profits.\n\nBecause the stem says none of the activities is related to education, the question turns on the other two elements and the exclusions.",
       "followups": [
@@ -12,10 +12,10 @@
         "How is the paid car wash's UBTI computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00484.mcq-concept.v1",
+      "id": "MCQ-TCP-00484.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the full test for unrelated business income: the three elements, and then the exclusions.\n\nIncome is unrelated business income only if it comes from a trade or business, regularly carried on, that is not substantially related to the exempt purpose, and no exclusion applies. The point is to tax an exempt organization only where it competes with taxable businesses on their own terms. Even then, the Code excludes certain activities entirely, such as a business in which substantially all the work is done by volunteers, and most passive income, such as rent from real property.\n\n| Activity | What decides it | Unrelated business income? |\n|---|---|---|\n| Weekly car wash, paid staff | A business, regular, unrelated, with no exclusion | Yes |\n| Weekly car wash, volunteers | The volunteer exclusion | No |\n| Paid car wash one weekend a year | Not regularly carried on | No |\n| Parking lot lease | Excluded rent from real property | No |\n\nThe stem says none of the activities is related to education, and spending the profits on scholarships does not change that. So the question turns on regularity and the exclusions, and the paid weekly car wash is the only activity that clears every hurdle. See [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
       "followups": [
@@ -24,12 +24,12 @@
         "Would a thrift shop selling donated goods be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00484.mcq-explain-choices": 1,
-    "MCQ-TCP-00484.mcq-concept": 1,
+    "MCQ-TCP-00484.mcq-explain-choices": 2,
+    "MCQ-TCP-00484.mcq-concept": 2,
     "MCQ-TCP-00484.mcq-remember": 1
   }
 }

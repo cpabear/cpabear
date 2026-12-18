@@ -330,7 +330,7 @@ Priya is a CPA licensed in State A who is not a member of the AICPA. She represe
 
 - The AICPA: expulsion from membership in the AICPA
   > The AICPA's discipline reaches only its members, and Priya is not one. It could not touch her license in any case.
-- The SEC: revocation of her CPA license under its Rule 102(e)
+- The SEC: revocation of her CPA license for improper professional conduct
   > Rule 102(e) lets the SEC suspend or bar an accountant from practicing before the SEC. Only the board that issued a license can revoke it.
 - [o] The IRS Office of Professional Responsibility: disbarment
   > Giving false information to the IRS is disreputable conduct under Circular 230, and OPR may censure, suspend, or disbar anyone who practices before the IRS.

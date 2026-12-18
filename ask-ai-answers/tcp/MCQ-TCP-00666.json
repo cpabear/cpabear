@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00666",
-  "hash": "981cf38c712d",
+  "hash": "dafa1f55ede7",
   "answers": [
     {
-      "id": "MCQ-TCP-00666.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00666.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $60,000; $260,000. A sale to the state after written notice of a coming condemnation is treated as a condemnation, so Kodiak can defer gain under §1033 to the extent it reinvested the proceeds.\n\n**$0; $200,000.** This defers the whole $240,000 gain and takes it off the replacement's cost: $440,000 - $240,000 = $200,000. Kodiak reinvested only $440,000 of the $500,000 it received, so the $60,000 not reinvested must be recognized.\n\n**$60,000; $260,000.** This is the answer. The realized gain is $500,000 - $260,000 = $240,000. The proceeds not reinvested are $500,000 - $440,000 = $60,000, and Kodiak recognizes the lesser of the two. It defers $240,000 - $60,000 = $180,000, so the replacement's basis is $440,000 - $180,000 = $260,000.\n\n**$60,000; $440,000.** The gain is right, but this gives the warehouse a cost basis. The $180,000 deferred gain reduces it.\n\n**$240,000; $440,000.** This treats the sale as a voluntary, taxable sale. Kodiak sold only after written notice that the state would condemn the warehouse, which is a sale under threat of condemnation, and §1033 treats it as a condemnation.\n\nEighteen months is well within the 3-year period for condemned business real property, and a warehouse replacing a warehouse meets either replacement standard.",
       "followups": [
@@ -12,10 +12,10 @@
         "What is Kodiak's deadline to buy the replacement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00666.mcq-concept.v1",
+      "id": "MCQ-TCP-00666.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the sale under threat of condemnation.\n\nAn owner who sells to the government after learning that its property is about to be taken has not really chosen to sell. Waiting for the formal condemnation would change nothing but the paperwork. So §1033 treats a sale under threat of condemnation as a condemnation. The threat must be real: the owner must have been notified, or have reasonable grounds to believe condemnation is imminent. A rumor is not enough.\n\nBecause Kodiak's warehouse is business real property, the condemnation rules for real property apply: the replacement only has to be like kind, and the replacement period is 3 years after the close of the year the gain is realized.\n\n| Kodiak | Amount |\n|---|---:|\n| Sale price received from the state | $500,000 |\n| Adjusted basis | (260,000) |\n| Realized gain | $240,000 |\n| Proceeds not reinvested: $500,000 - $440,000 | $60,000 |\n| Recognized gain: the lesser of the two | $60,000 |\n| Deferred gain | $180,000 |\n| Basis: $440,000 - $180,000 | $260,000 |\n\nSo the answer is $60,000; $260,000. See [Example 9: Sale Under Threat of Condemnation](/tcp/property-transactions/nontaxable-disposition-of-assets#example-9-sale-under-threat-of-condemnation).",
       "followups": [
@@ -24,10 +24,10 @@
         "How would a fire change Kodiak's options?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00666.mcq-steps.v1",
+      "id": "MCQ-TCP-00666.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify the sale.** Kodiak sold to the state after written notice of condemnation: a sale under threat of condemnation, so §1033 applies. Business real property gets the like-kind standard and 3 years.\n2. **Find the realized gain.** $500,000 - $260,000 = $240,000.\n3. **Find the proceeds not reinvested.** $500,000 - $440,000 = $60,000.\n4. **Find the recognized gain.** The lesser of $240,000 or $60,000 = $60,000.\n5. **Find the deferred gain.** $240,000 - $60,000 = $180,000.\n6. **Find the basis.** $440,000 - $180,000 = $260,000.\n\nAnswer: $60,000; $260,000.\n\nWhenever some gain is deferred, the replacement's basis cannot equal its cost. That rules out two choices at a glance.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Kodiak had waited 4 years to replace it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00666.mcq-explain-choices": 1,
-    "MCQ-TCP-00666.mcq-concept": 1,
-    "MCQ-TCP-00666.mcq-steps": 1
+    "MCQ-TCP-00666.mcq-explain-choices": 2,
+    "MCQ-TCP-00666.mcq-concept": 2,
+    "MCQ-TCP-00666.mcq-steps": 2
   }
 }

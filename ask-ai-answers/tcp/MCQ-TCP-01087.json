@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01087",
-  "hash": "faa22754fb0f",
+  "hash": "b06b6dde56bc",
   "answers": [
     {
-      "id": "MCQ-TCP-01087.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01087.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is selling the business land. A corporation's capital loss carryforward offsets only capital gains, and a net §1231 gain counts as long-term capital gain, so only a transaction that produces capital gain or net §1231 gain can use it.\n\n**Selling inventory.** Gross profit on inventory is ordinary income. Inventory is neither a capital asset nor §1231 property, so the carryforward cannot offset this income, however large it is.\n\n**Selling a truck held 8 months.** Depreciable business property is §1231 property only when held more than 1 year. The truck was held 8 months, so the $5,000 gain is ordinary income.\n\n**Selling equipment for less than its cost.** When the price is above basis but below the original cost, the whole gain is depreciation taken earlier. Section 1245 recaptures it as ordinary income, so no §1231 gain is left for the carryforward to absorb.\n\n**Selling business land held 9 years.** This is the answer. Land used in the business and held more than 1 year is §1231 property. With no §1231 losses in the past 5 years, the lookback recaptures nothing, so the $70,000 net §1231 gain is long-term capital gain. The carryforward offsets all of it, saving 21% × $70,000 = $14,700.\n\nA closing note: the other $50,000 of the 2021 carryforward still expires after 2026 unless Kodiak realizes more capital gain before year-end, for example by selling appreciated stock and buying it back right away.",
       "followups": [
@@ -12,10 +12,10 @@
         "How many years back can a corporation carry a capital loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01087.mcq-concept.v1",
+      "id": "MCQ-TCP-01087.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests what a corporation's capital loss carryforward can offset. The idea is simple but strict: a corporation's capital losses offset only capital gains, never ordinary income, and an unused carryforward expires after 5 years. Planning means arranging capital gains before that happens.\n\nThe rule has a useful extension. A net §1231 gain, from selling business property held more than 1 year, is treated as long-term capital gain, after the 5-year lookback recaptures any net §1231 losses of the prior 5 years as ordinary income. So selling appreciated business property can absorb a capital loss too.\n\nApplied to Kodiak: inventory profit is ordinary income. A truck held 8 months is not §1231 property, because it was not held more than 1 year, so its gain is ordinary. Equipment sold for less than its cost produces only §1245 depreciation recapture, which is ordinary. The business land, held 9 years, produces a $70,000 §1231 gain, and with no §1231 losses in the prior 5 years, all of it is long-term capital gain that the carryforward offsets.\n\nSee [Capital Loss Carryovers](/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers).",
       "followups": [
@@ -24,11 +24,11 @@
         "How is a new corporate capital loss carried back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01087.mcq-explain-choices": 1,
-    "MCQ-TCP-01087.mcq-concept": 1
+    "MCQ-TCP-01087.mcq-explain-choices": 2,
+    "MCQ-TCP-01087.mcq-concept": 2
   }
 }

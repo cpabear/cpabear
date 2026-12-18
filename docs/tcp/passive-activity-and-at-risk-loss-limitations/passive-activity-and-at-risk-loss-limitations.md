@@ -76,7 +76,7 @@ Casey's basis is \$30,000 + \$10,000 + \$25,000 = \$65,000, so the whole \$60,00
 
 <MultipleChoice id="MCQ-TCP-00119">
 
-In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,000 of cash. Kodiak allocated Riley a \$55,000 ordinary loss for 2026, and Riley's share of Kodiak's liabilities was \$20,000 of nonrecourse debt that is not qualified nonrecourse financing. Of the loss, \$40,000 cleared the at-risk limit and \$15,000 was suspended under §465. For 2027, Kodiak allocates Riley \$10,000 of ordinary income and distributes \$4,000 of cash to Riley, and Riley's share of the nonrecourse debt does not change. What amount of the suspended loss clears the at-risk limit in 2027?
+In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,000 of cash. Kodiak allocated Riley a \$55,000 ordinary loss for 2026, and Riley's share of Kodiak's liabilities was \$20,000 of nonrecourse debt that is not qualified nonrecourse financing. Of the loss, \$40,000 cleared the at-risk limit and \$15,000 was suspended. For 2027, Kodiak allocates Riley \$10,000 of ordinary income and distributes \$4,000 of cash to Riley, and Riley's share of the nonrecourse debt does not change. What amount of the suspended loss clears the at-risk limit in 2027?
 
 - [o] \$6,000
   > Riley's amount at risk was zero at the end of 2026. The \$10,000 of income raises it and the \$4,000 distribution lowers it, leaving \$6,000 at the end of 2027.

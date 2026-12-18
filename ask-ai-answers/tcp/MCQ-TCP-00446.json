@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00446",
-  "hash": "5fba0a3baf18",
+  "hash": "e7186a5a656d",
   "answers": [
     {
-      "id": "MCQ-TCP-00446.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00446.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the trust's income can be reported for a fiscal year. The §645 election treats Sam's revocable trust as part of his estate for income tax purposes, and an estate, unlike a trust, may choose a fiscal year.\n\n**The trust's assets take a basis equal to their value at Sam's death.** This is true, but it is not a result of the election. Because Sam could revoke the trust, its assets are included in his gross estate, and their basis steps up under §1014 to their value at his death whether or not the executor and the trustee elect.\n\n**The trust's assets are removed from Sam's gross estate.** The election is an income tax rule and does nothing for the estate tax. Assets in a trust the decedent could revoke stay in the gross estate, election or not. A revocable trust avoids probate, not estate tax.\n\n**The trust's income can be reported for a fiscal year.** This is the answer. Treated as part of the estate, the trust reports its income on the estate's Form 1041 under the estate's rules: a fiscal year, which can end as late as February 28, 2027, and the estate's $600 exemption instead of a trust's $300 or $100. Without the election, the trust must use the calendar year and file its own Form 1041 for the period from Sam's death through December 31, 2026.\n\n**The trust's income is taxed on Sam's final Form 1040.** Sam's final return reports income only up to his death. While he lived, the trust was a grantor trust and its income was taxed to him. At his death it became irrevocable, and its income from then on goes on a Form 1041: the estate's with the election, or the trust's own without it.\n\nThe fact that Sam's estate needs no estate tax return does not change the answer. It sets how long the election lasts: until February 29, 2028, the day before the second anniversary of his death.",
       "followups": [
@@ -12,10 +12,10 @@
         "What happens to the trust when the election period ends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00446.mcq-concept.v2",
+      "id": "MCQ-TCP-00446.mcq-concept.v3",
       "preset": "mcq-concept",
       "text": "This question tests what the §645 election does, and what it does not do.\n\nIn plain English, after the grantor dies, a revocable trust often does the job a probate estate would otherwise do: it collects income, pays bills, and eventually distributes the property. The income tax law treats estates more generously than trusts, so §645 lets the trustee and the executor elect to treat a **qualified revocable trust**, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes.\n\n| | Trust with the §645 election | Trust without it |\n|---|---|---|\n| Return | The estate's Form 1041 | Its own Form 1041 |\n| Tax year | The estate's fiscal year | Calendar year |\n| Exemption | $600 | $300 or $100 |\n\nThe election is made on Form 8855 by the due date, including extensions, of the estate's first income tax return, and it cannot be revoked. When no estate tax return is required, it lasts until the day before the second anniversary of the death, or until the trust and the estate have distributed everything, if sooner. Then the trust is taxed as a separate trust again.\n\nWhat the election does not touch is the estate tax. The trust's assets are in Sam's gross estate because he could revoke the trust, and that inclusion, with the step-up in basis to value at death that comes with it, happens with or without the election.\n\nSam died March 1, 2026, so with the election the trust's income can be reported for a fiscal year ending as late as February 28, 2027. That is why the answer is that the trust's income can be reported for a fiscal year. See [The §645 Election](/tcp/entity-tax-compliance/trusts#the-645-election).",
       "followups": [
@@ -24,12 +24,12 @@
         "Does the trust become simple or complex after Sam's death?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00446.mcq-explain-choices": 2,
-    "MCQ-TCP-00446.mcq-concept": 2,
+    "MCQ-TCP-00446.mcq-explain-choices": 3,
+    "MCQ-TCP-00446.mcq-concept": 3,
     "MCQ-TCP-00446.mcq-remember": 2
   }
 }

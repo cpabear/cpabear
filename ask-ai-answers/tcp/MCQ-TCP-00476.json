@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00476",
-  "hash": "32bbdbb26402",
+  "hash": "c27051548dc3",
   "answers": [
     {
-      "id": "MCQ-TCP-00476.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00476.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $95,000. The excess benefit is $560,000 - $260,000 = $300,000. The executive director owes 25% of it, $75,000, and the board chair owes 10% of it, limited to $20,000.\n\n**$95,000.** This is the answer: $75,000 + $20,000 = $95,000. The board chair's 10% × $300,000 = $30,000 is limited to $20,000 per transaction.\n\n**$105,000.** This taxes the board chair at the full 10% of $300,000, or $30,000, for $75,000 + $30,000 = $105,000. The tax on an organization manager who knowingly approved the transaction is limited to $20,000 per transaction.\n\n**$160,000.** This applies the 25% rate to all $560,000 of pay, $140,000, and adds the board chair's $20,000. The taxes reach only the excess benefit, the pay above what comparable organizations pay. The first $260,000 is reasonable pay for the position.\n\n**$695,000.** This adds the additional tax of 200% × $300,000 = $600,000 to the $95,000. That tax applies only if the excess benefit is not corrected within the taxable period, so it is not an initial tax.\n\nGrizzly itself pays no §4958 tax and keeps its exemption. Intermediate sanctions fall on the insiders.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does §4958 apply to private foundations too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00476.mcq-concept.v1",
+      "id": "MCQ-TCP-00476.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests intermediate sanctions under §4958. Revoking a charity's exemption would punish the people it serves for something an insider did, so for an excess benefit the Code taxes the insiders instead.\n\nAn **excess benefit transaction** occurs when a public charity (or a §501(c)(4) social welfare organization) gives a disqualified person, such as an officer, director, or other insider with substantial influence, an economic benefit worth more than what the organization receives in return. For pay, the excess benefit is the amount above what comparable organizations pay for the same position.\n\n| Tax | On whom | Rate |\n|---|---|---|\n| Initial tax | The disqualified person | 25% of the excess benefit |\n| Additional tax, if not corrected within the taxable period | The disqualified person | 200% of the excess benefit |\n| Manager tax | An organization manager who knowingly approved it | 10% of the excess benefit, up to $20,000 per transaction |\n\nHere the excess benefit is $560,000 - $260,000 = $300,000. The executive director's initial tax is 25% × $300,000 = $75,000. The board chair approved the pay knowing it was an excess benefit transaction, so the chair owes 10% × $300,000 = $30,000, limited to $20,000. The initial taxes total $95,000. The 200% tax comes later, and only if the excess is not corrected. See [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
       "followups": [
@@ -24,10 +24,10 @@
         "How is self-dealing at a private foundation taxed differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00476.mcq-steps.v1",
+      "id": "MCQ-TCP-00476.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Measure the excess benefit.** Pay $560,000 - comparable pay $260,000 = $300,000.\n2. **Tax the executive director.** Initial tax: 25% × $300,000 = $75,000.\n3. **Tax the board chair.** The chair knowingly approved the excess benefit: 10% × $300,000 = $30,000.\n4. **Apply the manager limit.** The manager tax is limited to $20,000 per transaction, so the chair owes $20,000.\n5. **Add the initial taxes.** $75,000 + $20,000 = $95,000.\n6. **Leave out the additional tax.** The 200% tax ($600,000) applies only if the excess is not corrected within the taxable period, so it is not an initial tax.\n\nAnswer: $95,000.\n\nOn the exam, start every §4958 computation from the excess, not the whole payment. Subtract comparable pay first, then apply the rates.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does Grizzly owe the §4960 tax on this pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00476.mcq-explain-choices": 1,
-    "MCQ-TCP-00476.mcq-concept": 1,
-    "MCQ-TCP-00476.mcq-steps": 1
+    "MCQ-TCP-00476.mcq-explain-choices": 2,
+    "MCQ-TCP-00476.mcq-concept": 2,
+    "MCQ-TCP-00476.mcq-steps": 2
   }
 }

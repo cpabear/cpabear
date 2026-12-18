@@ -198,7 +198,7 @@ Kodiak Partners' partners and their tax years are shown below. Each partner's sh
 | Sloth Security Inc. | 4% | September 30 |
 | 46 individuals, 1% each | 46% | December 31 |
 
-Kodiak has no business purpose for a different year and makes no §444 election. Which tax year must Kodiak use, and under which test?
+Kodiak has no business purpose for a different year and makes no election to use a different fiscal year. Which tax year must Kodiak use, and under which test?
 
 - December 31, under the majority interest test
   > The individuals own only 46%, not more than 50%. That most partners by number use the calendar year does not matter; the tests look at interests.
@@ -226,7 +226,7 @@ Once made, the election applies to all later transfers and distributions until t
 
 <MultipleChoice id="MCQ-TCP-00361">
 
-Kodiak Partners has no §754 election in effect and no liabilities. Its assets have a total inside basis of \$1,500,000 and a total FMV of \$1,100,000. Pat buys a 25% interest from an existing partner for \$275,000 of cash. What is Pat's §743(b) basis adjustment?
+Kodiak Partners has no Section 754 election in effect and no liabilities. Its assets have a total inside basis of \$1,500,000 and a total FMV of \$1,100,000. Pat buys a 25% interest from an existing partner for \$275,000 of cash. What is Pat's basis adjustment to Kodiak's assets?
 
 - (\$400,000)
   > This is the partnership's whole built-in loss. The adjustment reflects only Pat's share: his outside basis less his share of inside basis.
@@ -380,7 +380,7 @@ The planning side of §704(c), including the 7-year anti-mixing-bowl rules, is i
 
 <MultipleChoice id="MCQ-TCP-00367">
 
-Alex, a real estate dealer, and Blake form Kodiak Partners as equal partners. Alex contributes lots he held for sale to customers (basis \$40,000, FMV \$100,000), and Blake contributes \$100,000 of cash. Kodiak holds the lots as an investment and, three years later, sells them to an unrelated buyer for \$120,000. Kodiak uses the traditional method under §704(c). What amount of gain is allocated to Alex, and what is its character?
+Alex, a real estate dealer, and Blake form Kodiak Partners as equal partners. Alex contributes lots he held for sale to customers (basis \$40,000, FMV \$100,000), and Blake contributes \$100,000 of cash. Kodiak holds the lots as an investment and, three years later, sells them to an unrelated buyer for \$120,000. Kodiak uses the traditional method for contributed property. What amount of gain is allocated to Alex, and what is its character?
 
 - \$40,000 of ordinary income
   > This splits the whole \$80,000 gain equally. Under §704(c), the \$60,000 built-in gain at contribution goes to Alex first; only the later \$20,000 is shared.
@@ -455,7 +455,7 @@ The opposite amounts, which arise only in a liquidating distribution, **decrease
 
 <MultipleChoice id="MCQ-TCP-00370">
 
-Sam's outside basis in Kodiak Partners is \$30,000, and his share of its profits is 30%. Kodiak has a §754 election in effect and no liabilities. In a distribution that does not end Sam's interest, Kodiak distributes to him \$35,000 of cash and land with an inside basis of \$20,000 and an FMV of \$25,000. By what amount does Kodiak increase the basis of its remaining property under §734(b)?
+Sam's outside basis in Kodiak Partners is \$30,000, and his share of its profits is 30%. Kodiak has a Section 754 election in effect and no liabilities. In a distribution that does not end Sam's interest, Kodiak distributes to him \$35,000 of cash and land with an inside basis of \$20,000 and an FMV of \$25,000. By what amount does Kodiak increase the basis of its remaining property?
 
 - \$0
   > This makes no adjustment, the result when a partnership has no §754 election and no substantial basis reduction. Kodiak's election is in effect.
@@ -598,7 +598,7 @@ On March 1, 2025, Jordan contributes land (adjusted basis \$60,000, FMV \$150,00
   > The presumption is not limited to one year. A contribution and a distribution within 2 years of each other are presumed to be a sale.
 - [o] As a sale of part of the land to Kodiak, because the transfers are presumed to be a sale
   > The distribution came 20 months after the contribution, within 2 years, and nothing in the facts rebuts the presumption.
-- As a contribution and a distribution, because §721 makes every contribution tax-free
+- As a contribution and a distribution, because every contribution to a partnership is tax-free
   > Section 721 covers a true contribution. A contribution followed by a related distribution can be a disguised sale under §707(a)(2)(B).
 - As a sale of part of the land, but only if the IRS proves that the transfers are related
   > This reverses the presumption. Only transfers more than 2 years apart are presumed not to be a sale unless the facts clearly show one.
@@ -667,7 +667,7 @@ The amount realized includes cash, the FMV of any property received, and the sel
 
 <MultipleChoice id="MCQ-TCP-00379">
 
-Sam sells his 25% interest in Kodiak Partners to Pat for \$90,000 of cash. Sam's outside basis is \$60,000, which includes his \$20,000 share of Kodiak's liabilities; the liabilities stay with Kodiak, and Sam's share passes to Pat. Kodiak's only hot asset is inventory with a basis of \$40,000 and an FMV of \$100,000, and Kodiak has a §754 election in effect. What amounts of ordinary income and capital gain should Sam report on the sale, respectively?
+Sam sells his 25% interest in Kodiak Partners to Pat for \$90,000 of cash. Sam's outside basis is \$60,000, which includes his \$20,000 share of Kodiak's liabilities; the liabilities stay with Kodiak, and Sam's share passes to Pat. Kodiak's only hot asset is inventory with a basis of \$40,000 and an FMV of \$100,000, and Kodiak has a Section 754 election in effect. What amounts of ordinary income and capital gain should Sam report on the sale, respectively?
 
 - \$0; \$50,000
   > This treats the whole gain as capital. Under §751, the part of the gain that comes from Sam's share of the inventory's appreciation is ordinary income.
@@ -698,7 +698,7 @@ With a §754 election in effect (or when the adjustment is mandatory), the buyer
 
 <MultipleChoice id="MCQ-TCP-00380">
 
-Grizzly Partners LP has a §754 election in effect and no liabilities. Its assets are:
+Grizzly Partners LP has a Section 754 election in effect and no liabilities. Its assets are:
 
 | Asset | Inside basis | FMV |
 |---|---:|---:|
@@ -706,7 +706,7 @@ Grizzly Partners LP has a §754 election in effect and no liabilities. Its asset
 | Inventory | 100,000 | 140,000 |
 | Land | 160,000 | 220,000 |
 
-Pat buys a 20% interest in Grizzly from an existing partner for \$80,000 of cash. What amount of Pat's §743(b) basis adjustment is allocated to the inventory?
+Pat buys a 20% interest in Grizzly from an existing partner for \$80,000 of cash. What amount of Pat's basis adjustment to Grizzly's assets is allocated to the inventory?
 
 - [o] \$8,000
   > Pat's 20% share of the inventory's \$40,000 built-in gain is \$8,000, so that much of the \$20,000 adjustment goes to the inventory.
@@ -731,15 +731,15 @@ The partnership itself terminates only when **no part of its business continues*
 
 <MultipleChoice id="MCQ-TCP-00381">
 
-Kodiak Partners, a calendar-year partnership with four partners, has a §754 election in effect. On March 1, 2026, Alex sells his 35% interest and Blake sells his 25% interest to Pat, who was not a partner. The other two partners keep their interests, and Kodiak's business continues. Which of the following is true?
+Kodiak Partners, a calendar-year partnership with four partners, has a Section 754 election in effect. On March 1, 2026, Alex sells his 35% interest and Blake sells his 25% interest to Pat, who was not a partner. The other two partners keep their interests, and Kodiak's business continues. Which of the following is true?
 
 - Kodiak terminates, and a new partnership starts a new tax year
   > This is the technical termination rule, under which a sale of 50% or more of the interests within 12 months ended a partnership. It was repealed for partnership tax years beginning after 2017.
 - Kodiak continues, but its tax year closes for all partners on March 1
   > The year closes only for the partners whose whole interests ended, Alex and Blake. The other partners' year runs to December 31.
-- Kodiak continues, but Pat needs a new §754 election to adjust basis
+- Kodiak continues, but Pat needs a new Section 754 election to adjust basis
   > An election stays in effect until the IRS consents to revoke it, and Kodiak has not terminated, so the existing election gives Pat his §743(b) adjustment.
-- [o] Kodiak continues, and its §754 election stays in effect
+- [o] Kodiak continues, and its Section 754 election stays in effect
   > Kodiak terminates only if no part of its business continues in a partnership. Its tax year and elections carry on, and Pat gets a §743(b) adjustment under the existing election.
 
 Selling 60% of the interests within 12 months once caused a technical termination, but that rule no longer applies. Kodiak terminates only if no part of its business continues to be carried on by any of its partners in a partnership, and here the business continues with three partners. Its tax year closes only for Alex and Blake, whose whole interests ended. Kodiak's §754 election stays in effect, so Pat's purchase gives him a §743(b) adjustment.
@@ -797,7 +797,7 @@ Kodiak Partners' partners and their tax years are shown below. Each partner's sh
 | Panda Industries | 25% | September 30 |
 | 35 individuals, 1% each | 35% | December 31 |
 
-Kodiak has no business purpose for a different year and makes no §444 election. Which tax year must Kodiak use?
+Kodiak has no business purpose for a different year and makes no election to use a different fiscal year. Which tax year must Kodiak use?
 
 - [o] A year ending June 30
   > Neither of the first two tests applies, and June 30 produces the least aggregate deferral, 2.85, against 4.65 for each of the other two years.
@@ -916,7 +916,7 @@ Sam's gain is \$80,000 - \$60,000 = \$20,000. Under §751, unrealized receivable
 
 <MultipleChoice id="MCQ-TCP-00390">
 
-Kodiak Partners has a §754 election in effect. Its assets have a total inside basis of \$400,000 and a total FMV of \$480,000, and it has \$120,000 of liabilities, which the partners share by their profit ratios. Pat buys a 25% interest from an existing partner for \$90,000 of cash and takes over the seller's \$30,000 share of the liabilities. What is Pat's §743(b) basis adjustment?
+Kodiak Partners has a Section 754 election in effect. Its assets have a total inside basis of \$400,000 and a total FMV of \$480,000, and it has \$120,000 of liabilities, which the partners share by their profit ratios. Pat buys a 25% interest from an existing partner for \$90,000 of cash and takes over the seller's \$30,000 share of the liabilities. What is Pat's basis adjustment to Kodiak's assets?
 
 - (\$10,000)
   > This leaves Pat's \$30,000 share of the liabilities out of his outside basis. His outside basis is \$120,000, the cash plus the liabilities he takes on.

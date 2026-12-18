@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00783",
-  "hash": "8428698ab6dd",
+  "hash": "52172cb3c1b8",
   "answers": [
     {
-      "id": "MCQ-TCP-00783.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00783.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is 55%. Rowan owns 100 shares and is treated as owning her husband Taylor's 300 and her sister Blair's 150, for 550 of 1,000 shares. Drew is her brother-in-law, so his shares do not reach her.\n\n**10%.** This counts only Rowan's 100 shares. Under §267(c), she is also treated as owning all the stock of her family: her spouse, siblings, ancestors, and lineal descendants.\n\n**40%.** This adds Taylor's 300 shares but leaves out Blair's 150, as the §318 family rules would. Section 267 counts brothers and sisters as family.\n\n**55%.** This is the answer: (100 + 300 + 150) ÷ 1,000 = 55%. Taylor is her spouse and Blair her sister, and family shares are attributed in full, not in proportion.\n\n**80%.** This adds Drew's 250 shares by attributing them to Taylor, his brother, and then on to Rowan: (550 + 250) ÷ 1,000. Stock attributed under the family rule cannot be attributed again under it, and a brother-in-law is not family in his own right.\n\nAt 55%, Rowan is related to Honey, so a loss on a sale between them would be disallowed.",
       "followups": [
@@ -12,10 +12,10 @@
         "What would Rowan own under the §318 family rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00783.mcq-concept.v1",
+      "id": "MCQ-TCP-00783.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests family attribution under §267(c), and the limit that stops it after one step.\n\nIn plain English, a taxpayer is treated as owning every share held by close family, added in full. But \"family\" is a short list, and shares that reach someone through family cannot be passed along to that person's family.\n\nThe rules:\n\n- **Family** under §267 means brothers and sisters, a spouse, ancestors, and lineal descendants. In-laws, aunts, uncles, nieces, nephews, and cousins are not family.\n- **No double family attribution:** stock attributed to someone under the family rule cannot be attributed again under it.\n\n| Owner | Relationship to Rowan | Counted? | Shares |\n|---|---|---|---:|\n| Rowan | Herself | Yes | 100 |\n| Taylor | Spouse | Yes | 300 |\n| Blair | Sister | Yes | 150 |\n| Drew | Husband's brother | No | 0 |\n| Total | | | 550 |\n\nDrew's shares are attributed to Taylor, his brother, but they stop there. Rowan has no family tie to Drew herself, and the shares cannot take a second step through Taylor. 550 ÷ 1,000 = 55%, more than 50%, so Rowan and Honey Entertainment are related parties. See [Family Attribution](/tcp/property-transactions/related-party-transactions#family-attribution).",
       "followups": [
@@ -24,10 +24,10 @@
         "Can stock attributed from a corporation pass on to family?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00783.mcq-steps.v1",
+      "id": "MCQ-TCP-00783.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **List Rowan's direct shares.** 100.\n2. **Add her spouse.** Taylor is her husband: add all 300. Running total 400.\n3. **Add her siblings.** Blair is her sister, and §267 counts siblings: add 150. Running total 550.\n4. **Test the in-law.** Drew is Taylor's brother, so his 250 shares are attributed to Taylor. Those shares cannot be attributed a second time under the family rule, and Drew is not Rowan's own family. Add nothing.\n5. **Convert.** 550 ÷ 1,000 = 55%.\n\nAnswer: 55%.\n\nDraw each relationship from the taxpayer's own seat. Count only people who are her family directly; anyone who is family only to her family stays out.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a niece's shares count for Rowan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00783.mcq-explain-choices": 1,
-    "MCQ-TCP-00783.mcq-concept": 1,
-    "MCQ-TCP-00783.mcq-steps": 1
+    "MCQ-TCP-00783.mcq-explain-choices": 2,
+    "MCQ-TCP-00783.mcq-concept": 2,
+    "MCQ-TCP-00783.mcq-steps": 2
   }
 }

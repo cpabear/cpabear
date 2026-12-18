@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00633",
-  "hash": "5d98676de751",
+  "hash": "60bcde37bf65",
   "answers": [
     {
-      "id": "MCQ-TCP-00633.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00633.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $65,000. In a liquidating distribution, cash comes first, inventory takes Kodiak's basis, and the land takes whatever outside basis is left, even more than Kodiak's basis in it.\n\n**$30,000.** This carries over Kodiak's basis in the land, as in a nonliquidating distribution. In a liquidation, Pat's whole outside basis has to be used up, and the land, as other property, absorbs what the cash and inventory do not.\n\n**$50,000.** This is the land's FMV. A partner's basis in distributed property comes from her outside basis, not from the property's value.\n\n**$62,000.** This gives the inventory its $18,000 FMV: $100,000 - $20,000 - $18,000 = $62,000. Inventory takes the partnership's $15,000 basis, never more, which leaves $3,000 more of Pat's basis for the land.\n\n**$65,000.** This is the answer. The cash reduces Pat's basis to $100,000 - $20,000 = $80,000. The inventory takes Kodiak's $15,000 basis, leaving $80,000 - $15,000 = $65,000, and that whole amount goes to the land. Pat recognizes no gain or loss.\n\nThe higher basis preserves Pat's investment rather than creating a windfall: if she sells the land for its $50,000 value, she has a $15,000 loss.",
       "followups": [
@@ -12,10 +12,10 @@
         "How is gain on the inventory taxed when Pat sells it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00633.mcq-concept.v1",
+      "id": "MCQ-TCP-00633.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how outside basis is spread over the assets in a **liquidating distribution**.\n\nIn plain English, when a partner's whole interest is paid out, her outside basis does not disappear; it moves into what she receives. The rules fill the assets in a set order. Cash and the ordinary-income assets get fixed amounts, so they cannot be used to shift ordinary income into capital gain or loss. Other property is the flexible container that takes whatever is left, up or down.\n\nThe order:\n\n1. **Cash** reduces outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis, never more.\n3. **Other property** takes the rest, even if that is more than the partnership's basis.\n\n| Pat's liquidation | Outside basis left | Basis taken |\n|---|---:|---:|\n| Before the distribution | $100,000 | |\n| Cash | 80,000 | $20,000 |\n| Inventory, at Kodiak's basis | 65,000 | 15,000 |\n| Land, the rest | 0 | 65,000 |\n\nPat's land takes $65,000, more than Kodiak's $30,000 basis and more than its $50,000 value. Because land and other property can absorb any amount, Pat recognizes no loss; she would have a loss only if the distribution held nothing but cash, receivables, and inventory. See [Contributions, Distributions, and Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#contributions-distributions-and-sales).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the land keep Kodiak's holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00633.mcq-steps.v1",
+      "id": "MCQ-TCP-00633.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Confirm the type of distribution.** It liquidates Pat's entire interest, and §751(b) does not apply.\n2. **Apply the cash.** $100,000 - $20,000 = $80,000. The cash is less than basis, so no gain.\n3. **Apply the inventory at Kodiak's basis.** $80,000 - $15,000 = $65,000.\n4. **Give the rest to the land.** The land takes $65,000.\n5. **Check that nothing is left.** $65,000 - $65,000 = $0, so no gain or loss.\n\nAnswer: $65,000.\n\nIn a liquidation, value never sets a basis. Fill the assets in order (cash, then receivables and inventory at the partnership's basis, then everything else) and stop when outside basis reaches zero.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the inventory's inside basis were $25,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00633.mcq-explain-choices": 1,
-    "MCQ-TCP-00633.mcq-concept": 1,
-    "MCQ-TCP-00633.mcq-steps": 1
+    "MCQ-TCP-00633.mcq-explain-choices": 2,
+    "MCQ-TCP-00633.mcq-concept": 2,
+    "MCQ-TCP-00633.mcq-steps": 2
   }
 }

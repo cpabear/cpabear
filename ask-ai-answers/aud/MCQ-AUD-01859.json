@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01859",
-  "hash": "8ab311341659",
+  "hash": "d79fc7e9947a",
   "answers": [
     {
-      "id": "MCQ-AUD-01859.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01859.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a review under AR-C 90. The lender wants at least limited assurance on historical financial statements, and a review is the engagement that gives exactly that.\n\n**A compilation under AR-C 80.** A compilation gives no assurance. Its report says the accountant does \"not express an opinion, a conclusion, nor provide any assurance.\" It is less work than a review, but it falls short of the lender's requirement.\n\n**A review under AR-C 90.** This is the answer. A review gives limited assurance through inquiry and analytical procedures and ends with the negative-form conclusion that the accountant is \"not aware of any material modifications.\" It is the lowest level that meets the requirement, and Birch & Burrow can perform it because it is independent of Polar.\n\n**Agreed-upon procedures that the lender selects, under AT-C 215.** Letting the lender choose the procedures does not add assurance. An agreed-upon procedures report lists procedures and findings and expresses no opinion or conclusion, so it gives no assurance however well the procedures fit the lender's concerns.\n\n**An audit under generally accepted auditing standards.** An audit gives reasonable assurance, the same level as an examination, so it meets the requirement. But it goes beyond limited assurance, and Polar wants the lowest level that will do.\n\n| Engagement | Assurance |\n|---|---|\n| Compilation | None |\n| Agreed-upon procedures | None |\n| Review of financial statements | Limited |\n| Audit | Reasonable |\n\nThe size of the line of credit does not change which engagement fits.",
       "followups": [
@@ -12,10 +12,10 @@
         "What title would the review report carry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01859.mcq-concept.v1",
+      "id": "MCQ-AUD-01859.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the assurance ladder that the chapter's comparison table summarizes.\n\nThe idea: each engagement promises a different level of comfort, and the key sentence in each report tells the reader which. A user who needs some assurance, but not the most, should pick the engagement that gives just enough.\n\nThe rule, from the table: a preparation (AR-C 70) and a compilation (AR-C 80) give no assurance, and neither does an agreed-upon procedures engagement (AT-C 215), whose report lists only procedures and findings. A review gives limited assurance, either on financial statements under AR-C 90 or on other subject matter under AT-C 210, and says \"we are not aware of any material modifications.\" An examination under AT-C 205 gives reasonable assurance, the same level as an audit, and says \"in our opinion.\" Independence is required for every engagement except a preparation or a compilation.\n\nApplied to Polar: the lender needs at least limited assurance on Polar's historical financial statements. A compilation or agreed-upon procedures would fall short, and an audit would give more than required. A review under AR-C 90 is the lowest level that works, and Birch & Burrow, being independent, can perform it. Its report would end with the conclusion that the accountant is not aware of any material modifications that should be made to the statements.\n\nThe full table and the exam tip on assurance words are in [Comparing the Reports](/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports).",
       "followups": [
@@ -24,11 +24,11 @@
         "What sentence marks an agreed-upon procedures report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01859.mcq-explain-choices": 1,
-    "MCQ-AUD-01859.mcq-concept": 1
+    "MCQ-AUD-01859.mcq-explain-choices": 2,
+    "MCQ-AUD-01859.mcq-concept": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00821",
-  "hash": "f5b2ad1bd2b5",
+  "hash": "5c22c139c13b",
   "answers": [
     {
-      "id": "MCQ-TCP-00821.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00821.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $5,000. Options are ISOs only to the extent the stock first exercisable in a year is worth $100,000 or less at grant, and the options are counted in the order they were granted.\n\n**$5,000.** This is the answer. The first grant covers $60,000 of stock and counts in full. The second grant has room for only $40,000, or 1,000 shares at $40. The other 500 shares are nonqualified, and their bargain element, 500 × ($50 - $40), is wages at exercise.\n\n**$20,000.** This is the $20,000 by which the grant-date value exceeds the limit. That excess tells you which options lose ISO treatment (500 shares of the second grant), but the income is the bargain element on those options at exercise, not their grant-date value.\n\n**$30,000.** This takes the excess from the first grant: 1,000 of its shares at a $30 bargain element. The limit counts options in the order granted, so the earlier grant fits first and the later one goes over.\n\n**$45,000.** This measures the limit at the $50 value on the exercise date, so only $100,000 / $50 = 2,000 shares qualify. That leaves 1,000 shares of the first grant ($30,000) and all 1,500 of the second ($15,000) as nonqualified. The limit uses the value on the grant date.\n\nThe ISOs still matter for AMT: their bargain element, 3,000 × $30 + 1,000 × $10 = $100,000, is a positive AMT adjustment for 2027, since Sasha holds the shares at year end.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the second grant became exercisable in 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00821.mcq-concept.v1",
+      "id": "MCQ-TCP-00821.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the $100,000 limit on incentive stock options.\n\nThe idea: the Code caps how much stock an employee can receive each year with ISO treatment. The cap looks at the stock that first becomes exercisable in a calendar year, valued when the options were granted. Options over the cap are not void; they are simply taxed as nonqualified options.\n\nThe rule: options count as ISOs only to the extent the stock first exercisable for the employee in any calendar year is worth $100,000 or less, measured at the grant date. Options over the limit, taken in the order granted, are nonqualified, so their bargain element is compensation income at exercise.\n\nApplied to Sasha: both grants first become exercisable in 2027. At grant values, the first covers 3,000 × $20 = $60,000 and the second 1,500 × $40 = $60,000, a total of $120,000. Taking them in order, the first grant fits entirely and the second fits only up to $40,000, or 1,000 shares. The remaining 500 shares are nonqualified. At exercise, Sasha reports 500 × ($50 - $40) = $5,000 of wages, and the 4,000 ISO shares produce a $100,000 AMT adjustment instead.\n\nSee [ISO Qualification Requirements](/tcp/individual-compliance-and-tax-planning#iso-qualification-requirements) for this limit and the employment test.",
       "followups": [
@@ -24,10 +24,10 @@
         "How long after leaving can an employee still exercise ISOs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00821.mcq-steps.v1",
+      "id": "MCQ-TCP-00821.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find the year the options first become exercisable.** Both grants: 2027, so they share one $100,000 limit.\n2. **Value each grant at the grant date.** First: 3,000 × $20 = $60,000. Second: 1,500 × $40 = $60,000. Total: $120,000.\n3. **Apply the limit in the order granted.** The first grant uses $60,000. The second gets the remaining $40,000, or $40,000 / $40 = 1,000 shares.\n4. **Identify the nonqualified options.** 1,500 - 1,000 = 500 shares of the second grant.\n5. **Compute their bargain element.** 500 × ($50 - $40) = $5,000 of wages for 2027.\n6. **Note the AMT side.** ISO bargain element: 3,000 × $30 + 1,000 × $10 = $100,000, a positive adjustment.\n\nThe answer is $5,000. On the exam, value the stock at grant and stack the grants oldest first.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the $100,000 limit apply to NQSOs at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00821.mcq-explain-choices": 1,
-    "MCQ-TCP-00821.mcq-concept": 1,
-    "MCQ-TCP-00821.mcq-steps": 1
+    "MCQ-TCP-00821.mcq-explain-choices": 2,
+    "MCQ-TCP-00821.mcq-concept": 2,
+    "MCQ-TCP-00821.mcq-steps": 2
   }
 }

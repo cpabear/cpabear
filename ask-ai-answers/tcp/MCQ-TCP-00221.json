@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00221",
-  "hash": "5c6b40c36094",
+  "hash": "8e51120f5023",
   "answers": [
     {
-      "id": "MCQ-TCP-00221.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00221.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"One investor buys 40% of the stock on June 1, 2024, and 15% on May 1, 2026.\" It is the only pattern that raises 5% shareholders' ownership by more than 50 percentage points within the 3-year testing period that ends May 1, 2026.\n\n**40% on June 1, 2024, and 15% on May 1, 2026.** This is the answer. The testing period runs back 3 years from May 1, 2026, to May 2023. The investor owned nothing then and owns 40% + 15% = 55% now, an increase of 55 points, more than 50.\n\n**30% on March 1, 2021, and 25% on May 1, 2026.** The 2021 purchase falls before the testing period began. Each shareholder's increase is measured from his or her lowest ownership during the period, here 30%, so the increase is 55% - 30% = 25 points. Counting the 2021 shares treats the test as if it had no time limit.\n\n**Exactly 50% on May 1, 2026.** The test requires an increase of **more than** 50 percentage points. An increase of exactly 50 points falls just short.\n\n**Three unrelated investors buying 16% each.** Each owns at least 5%, so all three count, and their increases are added together. But 3 × 16% = 48 points, still not more than 50.\n\nThe $4,000,000 stock value and the 3.5% rate are there to distract. They do not decide whether a change occurs; they set the annual limitation once one has, $4,000,000 × 3.5% = $140,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "When does the testing period for this change begin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00221.mcq-concept.v1",
+      "id": "MCQ-TCP-00221.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests when an **ownership change** occurs under §382, the event that limits a loss corporation's use of its NOLs.\n\nIn plain English, §382 asks whether new owners have taken over the corporation within a recent window. If they have, they bought its losses along with its stock, and the Code limits how fast those losses can be used.\n\nThe test has three parts:\n\n1. **Who counts:** 5% shareholders, whose increases are added together.\n2. **How much:** the total increase must be **more than 50 percentage points**.\n3. **Over what period:** a **3-year testing period** ending on the date tested, with each shareholder's increase measured from his or her lowest ownership during that period.\n\n| Purchase pattern | Increase within the period | Ownership change? |\n|---|---:|---|\n| 40% in June 2024 + 15% in May 2026 | 55 points | Yes |\n| 30% in March 2021 + 25% in May 2026 | 25 points | No |\n| 50% in May 2026 | 50 points | No |\n| Three investors, 16% each, in May 2026 | 48 points | No |\n\nFor a test on May 1, 2026, the period began in May 2023, so the June 2024 purchase is inside it and the 2021 purchase is not. Only the first pattern clears the more-than-50 bar. Once a change occurs, the stock value times the long-term tax-exempt rate sets the annual limitation, here $4,000,000 × 3.5% = $140,000. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
       "followups": [
@@ -24,12 +24,12 @@
         "Does the 80% limit still apply after a change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00221.mcq-explain-choices": 1,
-    "MCQ-TCP-00221.mcq-concept": 1,
+    "MCQ-TCP-00221.mcq-explain-choices": 2,
+    "MCQ-TCP-00221.mcq-concept": 2,
     "MCQ-TCP-00221.mcq-remember": 1
   }
 }

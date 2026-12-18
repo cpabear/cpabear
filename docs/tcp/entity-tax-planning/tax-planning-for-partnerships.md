@@ -26,7 +26,7 @@ A contribution of appreciated property is tax-free under §721, and the partners
 
 <MultipleChoice id="MCQ-TCP-00605">
 
-Riley contributes land (FMV \$240,000, adjusted basis \$90,000) to Bruin Partners for a one-third interest, and Dana and Sam each contribute \$240,000 of cash for one-third interests. The partnership agreement shares all items equally, and Bruin uses the traditional method under §704(c). Three years later, Bruin sells the land to an unrelated buyer for \$300,000. What amount of the gain on the sale is allocated to Riley?
+Riley contributes land (FMV \$240,000, adjusted basis \$90,000) to Bruin Partners for a one-third interest, and Dana and Sam each contribute \$240,000 of cash for one-third interests. The partnership agreement shares all items equally, and Bruin uses the traditional method for contributed property. Three years later, Bruin sells the land to an unrelated buyer for \$300,000. What amount of the gain on the sale is allocated to Riley?
 
 - \$20,000
   > This gives Riley only his one-third share of the appreciation after the contribution. The \$150,000 of built-in gain at contribution is allocated to him alone.
@@ -57,7 +57,7 @@ The ceiling rule also applies when the partnership sells contributed property th
 
 <MultipleChoice id="MCQ-TCP-00606">
 
-Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method under §704(c) and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
+Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method for contributed property and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
 
 - \$30,000
   > This splits the \$90,000 tax gain equally among the three partners. Section 704(c) allocates gain on contributed property to the partner who contributed the built-in gain.
@@ -355,7 +355,7 @@ So a partner who receives land the partnership held for years can sell it at onc
 
 <MultipleChoice id="MCQ-TCP-00617">
 
-Kodiak Partners, a cash-method partnership, distributes to Sam accounts receivable (inside basis \$0, FMV \$20,000) and inventory (inside basis \$12,000, FMV \$18,000) in a nonliquidating distribution. Sam's outside basis is \$50,000, and §751(b) does not apply. Sam collects the receivables in full two years later. Six years after the distribution, he sells the inventory, which he has held as an investment, for \$25,000. What total amount of ordinary income does Sam report from the receivables and the inventory?
+Kodiak Partners, a cash-method partnership, distributes to Sam accounts receivable (inside basis \$0, FMV \$20,000) and inventory (inside basis \$12,000, FMV \$18,000) in a nonliquidating distribution. Sam's outside basis is \$50,000, and the disproportionate distribution rules for hot assets do not apply. Sam collects the receivables in full two years later. Six years after the distribution, he sells the inventory, which he has held as an investment, for \$25,000. What total amount of ordinary income does Sam report from the receivables and the inventory?
 
 - \$0
   > This treats the receivables as capital assets in Sam's hands. Unrealized receivables distributed by a partnership produce ordinary income whenever the partner collects or sells them.
@@ -472,7 +472,7 @@ For an individual, that is an unwelcome mix. The ordinary income is taxed at ful
 
 <MultipleChoice id="MCQ-TCP-00620">
 
-Jordan sells his 25% interest in Grizzly Partners to an unrelated buyer for \$60,000 of cash. Grizzly has no liabilities, and Jordan's outside basis is \$90,000. If Grizzly sold all of its assets at FMV, Jordan's share of the results would be a \$15,000 gain on equipment, all of it §1245 recapture, and a \$45,000 loss on land held for investment; the rest of his share is cash. What amounts of ordinary income and capital loss does Jordan report on the sale, respectively?
+Jordan sells his 25% interest in Grizzly Partners to an unrelated buyer for \$60,000 of cash. Grizzly has no liabilities, and Jordan's outside basis is \$90,000. If Grizzly sold all of its assets at FMV, Jordan's share of the results would be a \$15,000 gain on equipment, all of it Section 1245 recapture, and a \$45,000 loss on land held for investment; the rest of his share is cash. What amounts of ordinary income and capital loss does Jordan report on the sale, respectively?
 
 - \$0; \$30,000
   > This treats the whole \$30,000 loss as capital because the sale produced a loss. Section 751 applies to a sale at a loss too, so the recapture is ordinary income.
@@ -499,7 +499,7 @@ Jordan's overall loss is \$60,000 - \$90,000 = \$30,000. Section 751 looks throu
 
 <MultipleChoice id="MCQ-TCP-00621">
 
-Riley sells her 30% interest in Grizzly Partners to an unrelated buyer for \$170,000 of cash, and the buyer takes over her \$40,000 share of the partnership's liabilities. Riley's outside basis on the date of sale, including her share of the liabilities, is \$110,000. Grizzly uses the cash method. Riley's share of its assets includes accounts receivable with a basis of \$0 and an FMV of \$30,000, and equipment with \$15,000 of potential §1245 recapture. Grizzly's other assets are cash and land held for investment. What amount of capital gain does Riley report on the sale?
+Riley sells her 30% interest in Grizzly Partners to an unrelated buyer for \$170,000 of cash, and the buyer takes over her \$40,000 share of the partnership's liabilities. Riley's outside basis on the date of sale, including her share of the liabilities, is \$110,000. Grizzly uses the cash method. Riley's share of its assets includes accounts receivable with a basis of \$0 and an FMV of \$30,000, and equipment with \$15,000 of potential Section 1245 recapture. Grizzly's other assets are cash and land held for investment. What amount of capital gain does Riley report on the sale?
 
 - [o] \$55,000
   > The amount realized is \$170,000 + \$40,000 = \$210,000, for a \$100,000 gain. The \$45,000 attributable to the receivables and the recapture is ordinary income under §751, which leaves \$55,000 of capital gain.
@@ -524,7 +524,7 @@ A sale, even of a majority interest, therefore changes little at the partnership
 
 <MultipleChoice id="MCQ-TCP-00622">
 
-On August 1, 2026, Riley sells her entire 60% interest in Kodiak Partners, a calendar-year partnership, to Bear Co. for cash. No other Kodiak interests are sold within 12 months, Kodiak has no §754 election in effect, and it does not have a substantial built-in loss. Which of the following describes the effect of the sale on Kodiak?
+On August 1, 2026, Riley sells her entire 60% interest in Kodiak Partners, a calendar-year partnership, to Bear Co. for cash. No other Kodiak interests are sold within 12 months, Kodiak has no Section 754 election in effect, and it does not have a substantial built-in loss. Which of the following describes the effect of the sale on Kodiak?
 
 - [o] Kodiak continues, and its tax year closes only for Riley
   > Technical terminations were repealed for tax years beginning after 2017, so Kodiak continues, and only Riley, whose entire interest ended, has her tax year in Kodiak close on August 1.
@@ -558,7 +558,7 @@ In a liquidating distribution, the order matters. Cash reduces the partner's out
 
 <MultipleChoice id="MCQ-TCP-00623">
 
-Kodiak Partners liquidates Alex's entire interest by distributing \$30,000 of cash and inventory with an inside basis of \$20,000 and an FMV of \$25,000. Alex's outside basis just before the distribution is \$80,000, Kodiak has no liabilities, and §751(b) does not apply. What amount of loss does Alex recognize?
+Kodiak Partners liquidates Alex's entire interest by distributing \$30,000 of cash and inventory with an inside basis of \$20,000 and an FMV of \$25,000. Alex's outside basis just before the distribution is \$80,000, Kodiak has no liabilities, and the disproportionate distribution rules for hot assets do not apply. What amount of loss does Alex recognize?
 
 - \$0
   > This gives the inventory the rest of Alex's outside basis, as for other property in a liquidating distribution. Inventory and receivables cannot take more than the partnership's basis.
@@ -677,7 +677,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00627">
 
-Alex contributes land (FMV \$200,000, adjusted basis \$50,000) to Sun Bear Partners for a 50% interest in capital and profits, and Pat contributes \$200,000 of cash for the other 50%. Sun Bear uses the traditional method under §704(c). Two years later, it sells the land to an unrelated buyer for \$260,000. Sun Bear has no liabilities, no other income or loss, and makes no distributions. What is Alex's outside basis after the sale?
+Alex contributes land (FMV \$200,000, adjusted basis \$50,000) to Sun Bear Partners for a 50% interest in capital and profits, and Pat contributes \$200,000 of cash for the other 50%. Sun Bear uses the traditional method for contributed property. Two years later, it sells the land to an unrelated buyer for \$260,000. Sun Bear has no liabilities, no other income or loss, and makes no distributions. What is Alex's outside basis after the sale?
 
 - \$50,000
   > This leaves Alex's basis where it started. A partner's outside basis increases by the gain allocated to him, including the built-in gain.
@@ -762,7 +762,7 @@ Pat's outside basis increases by her \$30,000 distributive share, to \$50,000, b
 
 <MultipleChoice id="MCQ-TCP-00632">
 
-On January 1, 2026, Bear Co. buys Riley's 30% interest in Kodiak Partners for \$300,000 of cash. Kodiak has no liabilities, and its only assets are \$400,000 of cash and land held for investment with a basis of \$200,000 and an FMV of \$600,000. Kodiak has a §754 election in effect. In March 2026, Kodiak sells the land for \$600,000. What net gain from the sale of the land does Bear Co. report?
+On January 1, 2026, Bear Co. buys Riley's 30% interest in Kodiak Partners for \$300,000 of cash. Kodiak has no liabilities, and its only assets are \$400,000 of cash and land held for investment with a basis of \$200,000 and an FMV of \$600,000. Kodiak has a Section 754 election in effect. In March 2026, Kodiak sells the land for \$600,000. What net gain from the sale of the land does Bear Co. report?
 
 - [o] \$0
   > Bear's §743(b) adjustment of \$120,000 (\$300,000 - 30% of \$600,000 of inside basis) belongs to the land and offsets Bear's \$120,000 share of the gain.
@@ -779,7 +779,7 @@ Kodiak's gain on the land is \$600,000 - \$200,000 = \$400,000, and Bear's 30% s
 
 <MultipleChoice id="MCQ-TCP-00633">
 
-Kodiak Partners liquidates Pat's entire interest by distributing \$20,000 of cash, inventory with an inside basis of \$15,000 and an FMV of \$18,000, and land with an inside basis of \$30,000 and an FMV of \$50,000. Pat's outside basis just before the distribution is \$100,000, Kodiak has no liabilities, and §751(b) does not apply. What is Pat's basis in the land?
+Kodiak Partners liquidates Pat's entire interest by distributing \$20,000 of cash, inventory with an inside basis of \$15,000 and an FMV of \$18,000, and land with an inside basis of \$30,000 and an FMV of \$50,000. Pat's outside basis just before the distribution is \$100,000, Kodiak has no liabilities, and the disproportionate distribution rules for hot assets do not apply. What is Pat's basis in the land?
 
 - \$30,000
   > This carries over Kodiak's basis in the land, as in a nonliquidating distribution. In a liquidating distribution, the outside basis left after cash and inventory goes to the other property.

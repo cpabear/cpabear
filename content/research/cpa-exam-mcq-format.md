@@ -34,6 +34,7 @@ These are the conventions that matter most. Each one is explained, with evidence
 13. **Aim at Application, with some Remembering and Understanding.** Of the 102 released FAR MCQs, 65 are tagged Application and 37 Remembering and Understanding; none is tagged Analysis, which the AICPA tested through simulations. An occasional Analysis-style question (derive the effect of an error, spot what a reconciliation got wrong) is a reasonable stretch for the book. [Observed]
 14. **One blueprint task, one idea, about 2 minutes.** Each released item is mapped to one representative task and one skill level. FAR gives roughly 2 minutes per MCQ if a candidate saves time for simulations. Questions are answered without research tools; the exam no longer has an authoritative literature library. [Observed, P5, S2]
 15. **Plain, neutral, standard English.** No humor, irony, politics, religion, violence, or regional idiom; only the facts needed to answer. [Primary: P12]
+16. **Name a source by its title, not its number.** Released stems say "Under the Internal Revenue Code", "According to Treasury Circular 230", "U.S. GAAP", "the FASB", "the AICPA Code of Professional Conduct", or "Statements on Standards for Accounting and Review Services (SSARS)". None cites an ASC topic, an AU-C, AR-C, AT-C, or AS number, a Code subsection, or a Circular 230 paragraph, and none uses "§". A Code section appears only where its number is the thing's everyday name ("a Section 754 election", "Code Section 1244" stock). [Observed; see "Citing sources" in Section 3]
 
 ---
 
@@ -200,6 +201,18 @@ How released FAR items state numbers [Observed]:
 - Exchange rates as "\$1 U.S. for 1.25 euro".
 - Small counts in words ("two checking accounts", "five years"), larger or measured counts in digits ("50 employees", "10 months").
 - Answers are whole dollars or rounded consistently; percentage choices share decimals ("9.500%", "9.625%", "9.750%", "10.375%").
+
+### Citing sources: by title, not by number
+
+We checked every stem in the 2021-2023 released REG (114 MCQs), FAR (102), and AUD (108) sets for citations [P13]. Stems name the source of a rule by its title and leave its numbers out:
+
+- **REG.** Seven stems name a source, all by title: "According to Treasury Circular 230" (twice), "Under the Internal Revenue Code" (twice), the "Sales Article of the UCC", the Revised Uniform Partnership Act (twice), and the Uniform Accountancy Act (twice). Two give a section number, and in both the number is the item's name: "A valid Section 754 election is in place" (2021) and "small business stock under Code Section 1244" (2023). They spell out "Section". No stem uses "§", cites a subsection such as 704(d), or cites a Circular 230 paragraph.
+- **FAR.** No stem cites an ASC topic or uses the word "Codification". Stems say "generally accepted accounting principles (GAAP)" or "U.S. GAAP". The one item on standard setting (2022) names the FASB and its documents: "It can be reasonably assumed that the FASB has made an amendment to generally accepted accounting principles when the FASB issues" an accounting standards update.
+- **AUD.** No stem cites an AU-C, AR-C, AT-C, or AS number. Stems say "According to the AICPA Code of Professional Conduct" (four times), "in accordance with Statements on Standards for Accounting and Review Services (SSARS)", "According to the SEC", "the Statements on Auditing Standards", and "generally accepted government auditing standards".
+
+Every citation by number in these PDFs (AU-C 530, AR-C 90, "Section 1.295 of the Code", Circular 230 paragraphs) is in UWorld's explanations, not in the AICPA's questions. That fits a closed-book exam: a number points at text the candidate cannot open.
+
+So the book writes stems the same way. Name the rule ("an involuntary conversion", "the at-risk rules", "the business interest expense limitation") or the source ("Under PCAOB standards", "Under SSARS", "Under GASB standards"), or drop the citation when the scenario already gives the facts. Keep a number only where it is the item's everyday name, as the blueprints themselves write it: Section 179, Section 1231, Sections 1245 and 1250, Section 1244, Section 754, Section 501(c)(3), and the like. ISC is different: its blueprint tasks name frameworks and publications such as NIST CSF, NIST SP 800-53, COBIT 2019, and the CIS Controls, so ISC stems name them too [P1]. Explanations may cite sections and standards by number, as review courses do.
 
 ### Instructions such as "ignore income taxes"
 

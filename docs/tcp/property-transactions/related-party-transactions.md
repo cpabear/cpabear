@@ -145,7 +145,7 @@ Panda Industries has 1,000 shares of stock outstanding, owned as follows:
 | Reese's wife | 150 |
 | Unrelated investors | 300 |
 
-Kodiak Partners owns no Panda stock. Under §267(c), what percentage of Panda's stock is Casey treated as owning?
+Kodiak Partners owns no Panda stock. Under the constructive ownership rules for related-party losses, what percentage of Panda's stock is Casey treated as owning?
 
 - 20%
   > This counts only Casey's own shares. Casey is also treated as owning the shares of his family and, because he owns stock directly, of his partner.
@@ -194,7 +194,7 @@ Honey Entertainment has 1,000 shares of stock outstanding, owned as follows:
 | Blair, Rowan's sister | 150 |
 | Unrelated investors | 200 |
 
-Under §267(c), what percentage of Honey's stock is Rowan treated as owning?
+Under the constructive ownership rules for related-party losses, what percentage of Honey's stock is Rowan treated as owning?
 
 - 10%
   > This counts only Rowan's own shares. Under §267(c), she is also treated as owning the shares of her family members.
@@ -224,7 +224,7 @@ Under §267(c), an individual is treated as owning the stock of a spouse, siblin
 
 <MultipleChoice id="MCQ-TCP-00784">
 
-Panda Industries has 1,000 shares of stock outstanding. Logan owns 300 shares, and his wife, Priya, owns 100. Priya also owns a 60% capital and profits interest in Kodiak Partners, which owns 400 shares of Panda. Unrelated investors own the other 200 shares. Under §267(c), what percentage of Panda's stock is Logan treated as owning?
+Panda Industries has 1,000 shares of stock outstanding. Logan owns 300 shares, and his wife, Priya, owns 100. Priya also owns a 60% capital and profits interest in Kodiak Partners, which owns 400 shares of Panda. Unrelated investors own the other 200 shares. Under the constructive ownership rules for related-party losses, what percentage of Panda's stock is Logan treated as owning?
 
 - 30%
   > This counts only Logan's own shares. He is also treated as owning his wife's shares, including those attributed to her.
@@ -272,7 +272,7 @@ Polar Inc. has 1,000 shares of stock outstanding, owned as follows:
 | Cub Inc., in which Alex owns 40% of the stock | 300 |
 | Unrelated individuals | 250 |
 
-Under the §267 constructive ownership rules, what percentage of Polar's stock does Alex own?
+Under the constructive ownership rules for related-party losses, what percentage of Polar's stock does Alex own?
 
 - 32%
   > This leaves out Blake's shares, as the §318 family rules would. Section 267 counts brothers and sisters as family.
@@ -849,13 +849,13 @@ The note's term is 3 years, so the short-term AFR applies. Its present value is 
 
 On January 1, 2027, Avery sells investment land with an adjusted basis of \$80,000 to Polar Inc., a corporation she owns entirely, for \$200,000. Polar gives her a note with no stated interest, payable in a single \$200,000 payment on December 31, 2029. The short-term AFR is 4%. Which of the following is true of the note?
 
-- [o] Section 483 treats part of the \$200,000 as interest
+- [o] Part of the \$200,000 is treated as interest
   > Because the price is \$250,000 or less, §1274 does not apply, but §483 imputes interest in much the same way, here on the single payment due 3 years after the sale.
-- Section 1274 treats part of the \$200,000 as original issue discount
+- Part of the \$200,000 is treated as original issue discount
   > Section 1274 applies only when the selling price is more than \$250,000. Below that line, §483 imputes the interest instead.
 - No interest is imputed, because the price is not over \$250,000
   > The \$250,000 line divides §483 from §1274; it is not an exemption. Interest is still imputed, because the payment is due more than one year after the sale.
-- Section 7872 treats the forgone interest as a contribution to capital
+- The forgone interest is treated as a contribution to capital
   > This applies the below-market loan rules to seller financing. A note given for property is recast under §483 or §1274, not §7872.
 
 A seller-financed sale with too little interest is recast whatever the price. When the price is more than \$250,000, §1274 treats part of it as original issue discount; when it is \$250,000 or less, §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it. Avery's only payment is due 3 years after the sale, so §483 treats part of it as interest, computed at the 4% short-term AFR, and only the rest is the selling price that enters her gain.
@@ -1027,7 +1027,7 @@ Because Ellis owns Bear stock directly, the partner rule treats him as owning Re
 
 <MultipleChoice id="MCQ-TCP-00813">
 
-Sasha owns 30% of the stock of Grizzly Inc. Kodiak Partners, in which Sasha has a 50% capital and profits interest, owns another 50% of Grizzly, and unrelated parties own the rest of each. Sasha sells Grizzly a building she used in her sole proprietorship, and Grizzly will depreciate it in its business. Her gain on the building is \$100,000, and she had claimed \$30,000 of straight-line depreciation on it. What amounts of ordinary income and §1231 gain does Sasha recognize, respectively?
+Sasha owns 30% of the stock of Grizzly Inc. Kodiak Partners, in which Sasha has a 50% capital and profits interest, owns another 50% of Grizzly, and unrelated parties own the rest of each. Sasha sells Grizzly a building she used in her sole proprietorship, and Grizzly will depreciate it in its business. Her gain on the building is \$100,000, and she had claimed \$30,000 of straight-line depreciation on it. What amounts of ordinary income and Section 1231 gain does Sasha recognize, respectively?
 
 - \$0; \$100,000
   > This leaves out the stock Sasha owns through Kodiak Partners, as if §1239's exclusion of the partner rule also excluded entity attribution. Stock owned by a partnership is attributed to its partners in proportion.
@@ -1044,7 +1044,7 @@ Section 1239 measures control with the §267(c) rules other than the partner rul
 
 <MultipleChoice id="MCQ-TCP-00814">
 
-Each of the following sales by Ellis is at a gain, and in each the buyer will use the property in its business or rent it to tenants. No one related to Ellis owns stock in either corporation. In which sale is Ellis's gain ordinary income under §1239?
+Each of the following sales by Ellis is at a gain, and in each the buyer will use the property in its business or rent it to tenants. No one related to Ellis owns stock in either corporation. In which sale is Ellis's gain ordinary income because of his relationship to the buyer?
 
 - A rental building sold to his sister for its fair market value
   > Siblings selling directly to each other are not related under §1239, so the gain keeps its normal character.
@@ -1112,7 +1112,7 @@ The note's present value is \$420,000 × 0.888996 = \$373,378, which becomes the
 
 <MultipleChoice id="MCQ-TCP-00818">
 
-Bear Co. plans to lend \$300,000 to Jordan, who owns 80% of its stock, for 5 years. Which of the following terms would keep §7872 from imputing interest on the loan?
+Bear Co. plans to lend \$300,000 to Jordan, who owns 80% of its stock, for 5 years. Which of the following terms would keep the IRS from imputing interest on the loan?
 
 - Making it a demand loan instead of a term loan
   > Demand loans are recast too. Their forgone interest is computed each year at the short-term AFR.

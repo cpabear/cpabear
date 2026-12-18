@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00729",
-  "hash": "4ecc8be013db",
+  "hash": "0b016c9838a2",
   "answers": [
     {
-      "id": "MCQ-TCP-00729.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00729.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $60,000; $40,000. On recourse debt the transaction splits in two: a sale of the land for its FMV, and cancellation of debt income for the debt forgiven above that value.\n\n**$60,000; $0.** This measures the sale correctly, $260,000 - $200,000 = $60,000, but stops there. The lender also canceled $300,000 - $260,000 = $40,000 of debt that Grizzly was personally liable for, and that is ordinary income.\n\n**$60,000; $40,000.** This is the answer. The land is treated as sold for its $260,000 FMV, a $60,000 §1231 gain on land used in the business for six years. The $40,000 of forgiven debt above that value is cancellation of debt income, ordinary income reported apart from Form 4797. Grizzly is solvent, so no insolvency exclusion applies.\n\n**$100,000; $0.** This treats the loan as nonrecourse, with the whole $300,000 debt as the amount realized: $300,000 - $200,000 = $100,000. That rule fits only when the lender can look to the property alone.\n\n**$100,000; $40,000.** This counts the $40,000 twice: once inside a $300,000 amount realized and again as cancellation of debt income. Under the recourse split, each dollar of debt relief is either sale proceeds or forgiven debt, not both.\n\nThe total income, $100,000, is the same as nonrecourse debt would produce. What changes is the character: $40,000 of it is ordinary income rather than §1231 gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "Is a deed in lieu different from a foreclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00729.mcq-concept.v1",
+      "id": "MCQ-TCP-00729.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how recourse debt changes the result when a lender takes property back.\n\nA deed in lieu of foreclosure is a sale of the property to the lender, just like a foreclosure. When the property is worth less than the debt, the kind of debt decides how the relief is split:\n\n- **Nonrecourse debt:** the whole debt is the amount realized, and there is no cancellation of debt income.\n- **Recourse debt:** the client is personally liable, so the transaction splits in two. The property is treated as sold for its FMV, with gain or loss on Form 4797 under the property's character. Debt the lender forgives above that value is cancellation of debt income, ordinary income reported apart from Form 4797, unless an exclusion such as insolvency applies.\n\n| Grizzly's deed in lieu | Amount | Character |\n|---|---:|---|\n| FMV $260,000 - basis $200,000 | $60,000 | §1231 gain, Form 4797, Part I |\n| Loan $300,000 - FMV $260,000, canceled | 40,000 | Ordinary cancellation of debt income |\n| Total | $100,000 | |\n\nGrizzly is a solvent C corporation, so it has no exclusion for the $40,000. The answer is $60,000; $40,000. See [Foreclosures and Repossessions](/tcp/property-transactions/how-to-review-asset-disposition-schedules#foreclosures-and-repossessions).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does a repossession of equipment fit this rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00729.mcq-steps.v1",
+      "id": "MCQ-TCP-00729.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Recognize the disposition.** A deed in lieu of foreclosure is a sale of the land to the lender.\n2. **Identify the kind of debt.** The loan is recourse, so the transaction splits into a sale at FMV and a cancellation of debt.\n3. **Compute the gain on the sale.** FMV $260,000 - adjusted basis $200,000 = $60,000.\n4. **Characterize it.** Land used in the business for six years: §1231 gain, Form 4797, Part I.\n5. **Compute the cancellation of debt income.** Loan $300,000 - FMV $260,000 = $40,000, which the lender canceled.\n6. **Check for an exclusion.** Grizzly is solvent, so none applies, and the $40,000 is ordinary income.\n7. **Answer in the order asked.** $60,000; $40,000.\n\nCheck the total: $60,000 + $40,000 = $100,000, the same as $300,000 - $200,000. A pair of amounts that adds up to more than the debt less basis has counted something twice.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would the answer change for nonrecourse debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00729.mcq-explain-choices": 1,
-    "MCQ-TCP-00729.mcq-concept": 1,
-    "MCQ-TCP-00729.mcq-steps": 1
+    "MCQ-TCP-00729.mcq-explain-choices": 2,
+    "MCQ-TCP-00729.mcq-concept": 2,
+    "MCQ-TCP-00729.mcq-steps": 2
   }
 }

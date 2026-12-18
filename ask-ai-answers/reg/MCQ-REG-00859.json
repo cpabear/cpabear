@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00859",
-  "hash": "f4d69f904ff8",
+  "hash": "aab855b49fa3",
   "answers": [
     {
-      "id": "MCQ-REG-00859.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00859.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a group that tests consumer products for public safety. Testing for public safety is one of the purposes listed in §501(c)(3).\n\n**A group that tests consumer products for public safety.** This is the answer. A §501(c)(3) organization must be organized and operated exclusively for one or more listed purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals. Product safety testing is on the list.\n\n**A trade association that promotes its members' industry.** A trade association serves its members' business interests, not a listed purpose. It is a business league exempt under §501(c)(6), and gifts to it are not charitable contributions, though dues may be a business expense.\n\n**A civic group whose main activity is lobbying on local issues.** Lobbying may be only an insubstantial part of a §501(c)(3) organization's activities, so a group whose main activity is lobbying cannot qualify. It can qualify under §501(c)(4) instead, since a social welfare organization may lobby without limit.\n\n**A country club that provides golf and dining to its members.** A club that provides recreation for its own members is a social club exempt under §501(c)(7), not a charity. It is exempt on income from its members, but it serves no listed purpose.\n\nAll four organizations can be exempt from income tax. The question is which paragraph of §501(c) each one falls under, and only one falls under (c)(3).",
       "followups": [
@@ -12,10 +12,10 @@
         "Are dues to a trade association ever deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00859.mcq-concept.v1",
+      "id": "MCQ-REG-00859.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the first requirement for §501(c)(3) status: the organization must be organized and operated exclusively for one or more listed purposes.\n\nIn plain English, a §501(c)(3) organization serves the public through a purpose the Code names. Many other organizations are exempt too, but under other paragraphs of §501(c), because they serve their own members or mainly lobby.\n\nThe listed purposes are religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.\n\n| Organization | What it does | Where it is exempt |\n|---|---|---|\n| Product safety testing group | Testing for public safety | §501(c)(3) |\n| Trade association | Serves its members' industry | §501(c)(6) business league |\n| Civic group that mainly lobbies | Lobbying as its main activity | §501(c)(4) social welfare organization |\n| Country club | Recreation for its members | §501(c)(7) social club |\n\nProduct safety testing appears on the list word for word, so that group qualifies. The trade association and the country club serve their members rather than a listed purpose, and the civic group's lobbying is far more than the insubstantial part a §501(c)(3) organization is allowed. Only gifts to the testing group would be charitable contributions. See [Exempt purposes](/reg/taxation-of-entities/tax-exempt-organizations#exempt-purposes).",
       "followups": [
@@ -24,12 +24,12 @@
         "Can the civic group keep its exemption if it lobbies more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00859.mcq-explain-choices": 1,
-    "MCQ-REG-00859.mcq-concept": 1,
+    "MCQ-REG-00859.mcq-explain-choices": 2,
+    "MCQ-REG-00859.mcq-concept": 2,
     "MCQ-REG-00859.mcq-remember": 1
   }
 }

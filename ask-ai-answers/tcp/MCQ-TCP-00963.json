@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00963",
-  "hash": "fda69f9611f8",
+  "hash": "60274efa7118",
   "answers": [
     {
-      "id": "MCQ-TCP-00963.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00963.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $780,000. Honey Supply joined without an ownership change, so the SRLY rule limits its NOL to its own contribution to CTI, and because the loss arose in 2016, the 80% limit does not apply.\n\n**$600,000.** This deducts the whole $300,000 as though it were the group's own loss, which the group's income could easily absorb. But the NOL arose in 2016, before Honey Supply joined, so it is a SRLY loss, usable only against Honey Supply's own contribution to CTI, $120,000.\n\n**$780,000.** This is the answer: $900,000 - $120,000. The SRLY limit is Honey Supply's full $120,000 contribution, because NOLs from tax years beginning before 2018 follow the old rules, with a 20-year carryforward and no 80% limit.\n\n**$804,000.** This takes 80% of the contribution, $96,000. The 80% limit applies to the contribution only for a loss arising after 2017, because the limit itself is part of the post-2017 NOL rules. A 2016 loss is not subject to it.\n\n**$900,000.** This deducts nothing, as if the 2016 NOL had expired or a SRLY loss could never be used. A 2016 NOL carries forward 20 years, through 2036, and the SRLY rule limits it rather than barring it.\n\nAfter the deduction, $180,000 of the NOL carries forward, still usable only against Honey Supply's future income in the group.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Honey Supply joined through one 100% purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00963.mcq-concept.v1",
+      "id": "MCQ-TCP-00963.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the SRLY limit for an NOL from before 2018, when the 80% limit did not exist.\n\nThe idea: the SRLY rule ties a new member's old losses to the income that member earns inside the group. How much of that income the loss can offset depends on the loss's own rules. Post-2017 losses can offset only 80% of income; pre-2018 losses can offset all of it.\n\nThe rule: the SRLY rule applies to a loss from a year when the member was not part of the group, and the group may deduct it only to the extent of the member's cumulative contribution to CTI. For a loss arising after 2017, the 80% limit applies to that contribution too. NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryback, a 20-year carryforward, and no 80% limit. Section 382 would replace the SRLY rule only if Honey Supply had joined within six months of an ownership change.\n\nApplied here: Bear Co.'s stake rose only 10 points, so there was no ownership change, and the SRLY rule applies. Honey Supply's contribution to CTI is $120,000, and its 2016 NOL can offset all of it. The group deducts $120,000, CTI is $780,000, and $180,000 carries forward.\n\nSee [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
@@ -24,10 +24,10 @@
         "When does SRLY matter without §382?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00963.mcq-steps.v1",
+      "id": "MCQ-TCP-00963.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Decide which limit applies.** Bear Co.'s stake rose 10 points, so there is no ownership change, and the SRLY rule applies.\n2. **Note the year the loss arose.** 2016, a tax year beginning before 2018: no 80% limit and a 20-year carryforward.\n3. **Compute the SRLY limit.** 100% of Honey Supply's $120,000 contribution = $120,000.\n4. **Compare with the NOL.** $120,000 is less than the $300,000 NOL, so the deduction is $120,000.\n5. **Compute CTI.** $900,000 - $120,000 = $780,000. The other $180,000 carries forward.\n\nThe answer is $780,000. On the exam, check the year an NOL arose before you apply any 80% limit.",
       "followups": [
@@ -36,12 +36,12 @@
         "How does the cumulative contribution work over several years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00963.mcq-explain-choices": 1,
-    "MCQ-TCP-00963.mcq-concept": 1,
-    "MCQ-TCP-00963.mcq-steps": 1
+    "MCQ-TCP-00963.mcq-explain-choices": 2,
+    "MCQ-TCP-00963.mcq-concept": 2,
+    "MCQ-TCP-00963.mcq-steps": 2
   }
 }

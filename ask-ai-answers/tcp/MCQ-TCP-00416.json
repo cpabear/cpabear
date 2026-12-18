@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00416",
-  "hash": "f6abd0bef3a2",
+  "hash": "74de6344b368",
   "answers": [
     {
-      "id": "MCQ-TCP-00416.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00416.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $3,000. At death, suspended passive losses are deductible on the final return only to the extent they exceed the step-up in basis the heir receives, and losses suspended under the basis limit are lost.\n\n**$3,000.** This is the answer. The son's basis is the stock's $11,000 FMV, against Alex's zero basis, so the step-up is $11,000 - $0 = $11,000. The passive losses are deductible to the extent they exceed it: $14,000 - $11,000 = $3,000. The other $11,000 is never deductible. The $9,000 suspended under §1366(d) is personal to Alex and is lost.\n\n**$12,000.** This reduces both carryforwards by the step-up: $9,000 + $14,000 - $11,000 = $12,000. The step-up reduction applies only to passive losses. The $9,000 suspended under the basis limit does not survive Alex's death at all, since his son is not a spouse.\n\n**$14,000.** This releases all of the passive losses, as on a fully taxable sale to an unrelated buyer. At death, they are deductible only to the extent they exceed the step-up in basis.\n\n**$23,000.** This deducts both carryforwards in full: $9,000 + $14,000. Losses suspended for lack of basis end with the shareholder, and passive losses are reduced by the step-up.\n\nThe reasoning behind the reduction is that the son's stepped-up basis already gives the benefit of $11,000, as less gain when he sells. Allowing the full $14,000 on the final return as well would give that benefit twice.",
       "followups": [
@@ -12,10 +12,10 @@
         "How would a gift to his son have differed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00416.mcq-concept.v1",
+      "id": "MCQ-TCP-00416.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what death does to an S corporation shareholder's suspended losses. Each carryforward follows its own limit, and death is neither a sale nor a gift.\n\n**Losses suspended under the basis limit (§1366(d))** are personal to the shareholder. They cannot follow the stock to an heir, so they are lost when the shareholder dies holding the stock. Only a spouse, or a former spouse incident to a divorce, can take them over.\n\n**Losses suspended under the passive rules** survive in part. At death, they are deductible on the decedent's final return only to the extent they exceed the step-up in basis the heir receives under §1014. The rest are never deductible (§469(g)(2)).\n\n| Alex's carryforwards | Amount | At death |\n|---|---:|---|\n| Basis limit | $9,000 | Lost |\n| Passive | 14,000 | |\n| Less step-up ($11,000 FMV - $0 basis) | (11,000) | Never deductible |\n| Deductible on the final return | $3,000 | |\n\nCompare the other two ways out. A fully taxable sale to an unrelated party would release all $14,000. A gift would release none, but would add the $14,000 to the donee's basis.\n\nSo $3,000 is deductible on Alex's final return. See [Gifts and Deaths](/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the son inherit any of the suspended losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00416.mcq-steps.v1",
+      "id": "MCQ-TCP-00416.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Sort the carryforwards.** $9,000 under the basis limit; $14,000 under the passive rules.\n2. **Drop the basis-limited loss.** It is personal to Alex and his son is not a spouse, so the $9,000 is lost.\n3. **Compute the step-up.** The son's basis is the $11,000 FMV at death; Alex's basis was $0: $11,000 - $0 = $11,000.\n4. **Reduce the passive losses by the step-up.** $14,000 - $11,000 = $3,000.\n5. **Place the result.** The $3,000 is deductible on Alex's final return; the other $11,000 is never deductible.\n\nAnswer: $3,000.\n\nOn the exam, the step-up is the FMV at death minus the decedent's basis, not the FMV alone. Here the two are the same only because Alex's basis was zero.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Alex had sold the stock before dying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00416.mcq-explain-choices": 1,
-    "MCQ-TCP-00416.mcq-concept": 1,
-    "MCQ-TCP-00416.mcq-steps": 1
+    "MCQ-TCP-00416.mcq-explain-choices": 2,
+    "MCQ-TCP-00416.mcq-concept": 2,
+    "MCQ-TCP-00416.mcq-steps": 2
   }
 }

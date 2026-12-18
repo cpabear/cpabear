@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00698",
-  "hash": "537f77fc522f",
+  "hash": "593d762b1f66",
   "answers": [
     {
-      "id": "MCQ-TCP-00698.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00698.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $95,000. Bear's ordinary income comes from three sources, applied in order: §1245 recapture on the equipment, §291 on the warehouse, and the lookback on the net §1231 gain.\n\n**$55,000.** This subtracts the land loss from the ordinary income: $95,000 - $40,000 = $55,000. The land loss is a §1231 loss, netted against the §1231 gain left after recapture, not against recapture or §291 income.\n\n**$65,000.** This leaves out §291: $50,000 of recapture + $15,000 of lookback = $65,000. Bear is a C corporation, so it treats 20% of the lesser of the warehouse's gain or its depreciation as ordinary income, even with straight-line depreciation.\n\n**$80,000.** This stops after recapture and §291: $50,000 + $30,000 = $80,000. The net §1231 gain is also ordinary to the extent of Bear's $15,000 of nonrecaptured §1231 losses from 2024, which falls in the five-year lookback window.\n\n**$95,000.** This is the answer. The equipment's $50,000 gain is less than its $80,000 of depreciation, so all of it is §1245 recapture. Section 291 makes 20% × $150,000 = $30,000 of the warehouse gain ordinary, leaving $200,000 - $30,000 = $170,000 of §1231 gain. Netting with the land loss gives $170,000 - $40,000 = $130,000, and the lookback makes $15,000 of it ordinary. Ordinary income is $50,000 + $30,000 + $15,000 = $95,000, and the other $130,000 - $15,000 = $115,000 is long-term capital gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the land had sold at a $40,000 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00698.mcq-concept.v1",
+      "id": "MCQ-TCP-00698.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the full order of operations for business property sales, as a C corporation applies it.\n\nIn plain English, characterizing a year's business sales is a sequence. First pull out the ordinary income each asset carries on its own (recapture, and for a corporation, §291). Then pool what is left in the §1231 netting. Finally, check the net gain against past §1231 losses. Ordinary income can come from each stage.\n\nThe order:\n\n1. Compute the gain or loss on each asset.\n2. Apply recapture to each asset sold at a gain: §1245 (all depreciation), §1250 (excess depreciation), and for corporations, §291.\n3. Treat the rest as §1231 gain or loss.\n4. Net all §1231 gains and losses. A net loss is ordinary.\n5. Apply the lookback to a net gain.\n6. Tax the rest as long-term capital gain.\n\n| Source | Computation | Ordinary income |\n|---|---|---:|\n| §1245, equipment | Lesser of $50,000 gain or $80,000 depreciation | $50,000 |\n| §291, warehouse | 20% × lesser of $200,000 or $150,000 | 30,000 |\n| Lookback | Nonrecaptured 2024 loss | 15,000 |\n| Total | | $95,000 |\n\nThe §1231 netting is $170,000 - $40,000 = $130,000, of which $15,000 is ordinary through the lookback and $115,000 is long-term capital gain. That is why the answer is $95,000. See [Putting It Together: The Order of Operations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if the buyer were a related controlled entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00698.mcq-steps.v1",
+      "id": "MCQ-TCP-00698.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Equipment recapture.** The $50,000 gain is less than the $80,000 of depreciation, so all $50,000 is §1245 ordinary income.\n2. **Warehouse §1250 recapture.** Straight-line, so $0.\n3. **Warehouse §291.** 20% × the lesser of the $200,000 gain or the $150,000 of depreciation: 20% × $150,000 = $30,000 of ordinary income.\n4. **Warehouse §1231 gain.** $200,000 - $30,000 = $170,000.\n5. **Land.** A $40,000 §1231 loss; no recapture on a loss.\n6. **Net §1231.** $170,000 - $40,000 = $130,000 net §1231 gain.\n7. **Lookback.** The 2024 loss of $15,000 is within the 2022 through 2026 window and has not been recaptured: $15,000 of the net gain is ordinary. The other $115,000 is long-term capital gain.\n8. **Total ordinary income.** $50,000 + $30,000 + $15,000 = $95,000.\n\nAnswer: $95,000.\n\nOn a combined question, list each source of ordinary income as you go. It is easy to finish the netting and forget the lookback, or to forget §291 because the depreciation was straight-line.",
       "followups": [
@@ -36,12 +36,12 @@
         "How much of the total is long-term capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00698.mcq-explain-choices": 1,
-    "MCQ-TCP-00698.mcq-concept": 1,
-    "MCQ-TCP-00698.mcq-steps": 1
+    "MCQ-TCP-00698.mcq-explain-choices": 2,
+    "MCQ-TCP-00698.mcq-concept": 2,
+    "MCQ-TCP-00698.mcq-steps": 2
   }
 }

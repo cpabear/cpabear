@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01068",
-  "hash": "6a740ad10d1b",
+  "hash": "8ca7318c2ff3",
   "answers": [
     {
-      "id": "MCQ-TCP-01068.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01068.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0. Only stock issued by a C corporation can be qualified small business stock under §1202, and stock issued while a corporation is an S corporation never qualifies, even if the corporation later becomes a C corporation.\n\n**$0.** This is the answer. Pat's shares were issued on September 1, 2025, while Cub was an S corporation. That fact alone disqualifies them for good, so her whole $4,000,000 gain is taxable.\n\n**$2,250,000.** This treats Cub like an LLC that incorporates: it excludes 75% of the $3,000,000 of gain after the change ($4,500,000 - $1,500,000), with a holding period starting January 1, 2027. That rule lets an incorporated LLC's stock qualify for gain after the conversion. It does not rescue stock first issued by an S corporation.\n\n**$3,000,000.** This also applies the conversion rule, but at 100%, as if Pat's holding period ran from her 2025 purchase. The rate does not matter: her shares never qualify.\n\n**$4,000,000.** This excludes the whole $4,500,000 - $500,000 gain because Cub is a C corporation when Pat sells and she has held the stock more than 5 years. What matters is the corporation's status when the stock was issued, not when it is sold.\n\nThe contrast to remember: an LLC that incorporates can issue qualifying stock, but only gain after the conversion can be excluded. Stock issued by an S corporation is out entirely. Founders who expect a large gain on a sale need C corporation stock from the start.",
       "followups": [
@@ -12,10 +12,10 @@
         "How does incorporating an LLC affect the §1202 exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01068.mcq-concept.v1",
+      "id": "MCQ-TCP-01068.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how OBBBA's expansion of §1202 affects the choice of entity, and which stock can qualify for the exclusion.\n\nThe idea: §1202 lets a noncorporate shareholder exclude some or all of the gain on qualified small business stock. It is a reason founders who expect to sell for a large gain may accept a C corporation's second tax on dividends.\n\nThe rule, from the chapter:\n\n- For stock acquired after July 4, 2025, the exclusion is 50% of the gain after 3 years, 75% after 4, and 100% after 5, with a higher per-company cap and gross assets limit.\n- Only stock issued by a C corporation qualifies. Stock issued while a corporation is an S corporation never qualifies.\n- An LLC that incorporates later can issue qualifying stock, but only gain that arises after the conversion can be excluded.\n\nApplied to Pat: Cub was an S corporation when it issued her shares on September 1, 2025. Its later change to a C corporation does not cure that, so none of her $4,000,000 gain can be excluded, whatever her holding period or the stock's value at the change. Had she bought the same shares from a C corporation on that date, she would have held them more than 5 years and could exclude all of the gain, within the per-company limit.\n\nSee [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
       "followups": [
@@ -24,10 +24,10 @@
         "How did OBBBA change bonus depreciation for pass-throughs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01068.mcq-steps.v1",
+      "id": "MCQ-TCP-01068.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Check who issued the stock.** Cub issued Pat's shares on September 1, 2025, while it was an S corporation.\n2. **Apply the issuer rule.** Only stock issued by a C corporation can qualify, and stock issued by an S corporation never does, so the exclusion is $0.\n3. **Compute the gain.** $4,500,000 - $500,000 = $4,000,000, all of it taxable.\n4. **Set aside the other facts.** The $1,500,000 value at the change and the holding period matter only for stock that can qualify.\n\nThe answer is $0. On the exam, check eligibility before holding periods: confirm the stock was issued by a C corporation, then apply the 3, 4, and 5 year tiers.",
       "followups": [
@@ -36,12 +36,12 @@
         "What exclusion applies after exactly 4 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01068.mcq-explain-choices": 1,
-    "MCQ-TCP-01068.mcq-concept": 1,
-    "MCQ-TCP-01068.mcq-steps": 1
+    "MCQ-TCP-01068.mcq-explain-choices": 2,
+    "MCQ-TCP-01068.mcq-concept": 2,
+    "MCQ-TCP-01068.mcq-steps": 2
   }
 }

@@ -53,7 +53,7 @@ For business property, missing the line by a day changes more than the rate. Dep
 
 <MultipleChoice id="MCQ-TCP-00678">
 
-On March 10, 2026, Avery, a sole proprietor, bought a machine for her business for \$50,000 and elected out of bonus depreciation. She claimed \$18,000 of depreciation on it. Because prices for the machine rose, she sold it on March 10, 2027, to an unrelated buyer for \$54,000. What amount of the gain is ordinary income, and what amount is §1231 gain, respectively?
+On March 10, 2026, Avery, a sole proprietor, bought a machine for her business for \$50,000 and elected out of bonus depreciation. She claimed \$18,000 of depreciation on it. Because prices for the machine rose, she sold it on March 10, 2027, to an unrelated buyer for \$54,000. What amount of the gain is ordinary income, and what amount is Section 1231 gain, respectively?
 
 - \$4,000; \$0
   > This measures the gain from the \$50,000 cost. Depreciation reduces the machine's basis to \$32,000, so the gain is \$22,000.
@@ -122,7 +122,7 @@ Avery, a sole proprietor, had the following sales in 2027, all to unrelated buye
 | Land held as an investment | 3 years | 25,000 |
 | Delivery truck used in the business | 3 years | (12,000) |
 
-What is Avery's net §1231 gain for 2027?
+What is Avery's net Section 1231 gain for 2027?
 
 - [o] \$28,000
   > Only the parking lot and the delivery truck are §1231 property: business property held more than one year. Their \$40,000 gain and \$12,000 loss net to \$28,000.
@@ -159,7 +159,7 @@ Dana, a sole proprietor, had the following results in 2027 on business property 
 | Casualty gain: insurance above the adjusted basis of a storage shed destroyed by fire | 10,000 |
 | Casualty loss: uninsured delivery truck destroyed in a flood | (25,000) |
 
-Dana had no §1231 losses in the prior five years. What is Dana's net §1231 gain for 2027?
+Dana had no Section 1231 losses in the prior five years. What is Dana's net Section 1231 gain for 2027?
 
 - \$27,000
   > This puts the casualty loss into the main netting and leaves out the casualty gain. The casualty items are netted with each other first, and their net result decides where both go.
@@ -184,7 +184,7 @@ Morgan, a sole proprietor, sells three business assets to unrelated buyers in 20
 | Delivery truck | 30,000 | 12,000 |
 | Equipment | 65,000 | (50,000) |
 
-Morgan also earns \$80,000 of wages from a part-time job and had no §1231 losses in the prior five years. What amount of net §1231 loss can Morgan deduct as an ordinary loss for 2027?
+Morgan also earns \$80,000 of wages from a part-time job and had no Section 1231 losses in the prior five years. What amount of net Section 1231 loss can Morgan deduct as an ordinary loss for 2027?
 
 - \$3,000
   > This treats the net §1231 loss as a capital loss, deductible against ordinary income only up to \$3,000 a year. A net §1231 loss is ordinary and fully deductible.
@@ -224,9 +224,9 @@ The lookback rule is easy to overlook. Before you call a net §1231 gain capital
 
 <MultipleChoice id="MCQ-TCP-00683">
 
-Polar Inc. had no §1231 transactions before 2022. Its net §1231 results since then are:
+Polar Inc. had no Section 1231 transactions before 2022. Its net Section 1231 results since then are:
 
-| Year | Net §1231 gain (loss) |
+| Year | Net Section 1231 gain (loss) |
 |---|---:|
 | 2022 | (\$30,000) |
 | 2023 | 0 |
@@ -234,7 +234,7 @@ Polar Inc. had no §1231 transactions before 2022. Its net §1231 results since 
 | 2025 | (7,000) |
 | 2026 | 0 |
 
-In 2027, Polar has a net §1231 gain of \$45,000. What amount of the 2027 gain is ordinary income?
+In 2027, Polar has a net Section 1231 gain of \$45,000. What amount of the 2027 gain is ordinary income?
 
 - \$0
   > This treats the whole net §1231 gain as long-term capital gain. The lookback rule makes it ordinary to the extent of nonrecaptured §1231 losses from the prior 5 years.
@@ -259,7 +259,7 @@ Two results follow. A §1231 gain from a partnership can offset an owner's own �
 
 <MultipleChoice id="MCQ-TCP-00684">
 
-Avery is a partner in Kodiak Partners, whose 2027 Schedule K-1 shows Avery's share of its net §1231 gain as \$30,000. In 2027, Avery's own sole proprietorship sells equipment used in the business for four years at a \$45,000 loss, and Avery sells land held as an investment at a \$10,000 gain. Avery had no §1231 losses in the prior five years. What amount of net §1231 loss can Avery deduct as an ordinary loss for 2027?
+Avery is a partner in Kodiak Partners, whose 2027 Schedule K-1 shows Avery's share of its net Section 1231 gain as \$30,000. In 2027, Avery's own sole proprietorship sells equipment used in the business for four years at a \$45,000 loss, and Avery sells land held as an investment at a \$10,000 gain. Avery had no Section 1231 losses in the prior five years. What amount of net Section 1231 loss can Avery deduct as an ordinary loss for 2027?
 
 - \$3,000
   > This treats the net §1231 loss as a capital loss, deductible against ordinary income only up to \$3,000 a year. A net §1231 loss is ordinary.
@@ -276,7 +276,7 @@ Kodiak does not net its §1231 items into its ordinary income; it passes Avery's
 
 <MultipleChoice id="MCQ-TCP-00685">
 
-Dana owns 40% of Cub Entertainment Inc., an S corporation that has never had a §1231 loss. Cub's 2027 Schedule K-1 shows Dana's share of its net §1231 gain as \$40,000, and Dana has no other §1231 transactions in 2027. In 2024, Dana's own sole proprietorship had a net §1231 loss of \$25,000, which she deducted as an ordinary loss, and she has had no §1231 gains since. What amount of the \$40,000 is long-term capital gain for Dana?
+Dana owns 40% of Cub Entertainment Inc., an S corporation that has never had a Section 1231 loss. Cub's 2027 Schedule K-1 shows Dana's share of its net Section 1231 gain as \$40,000, and Dana has no other Section 1231 transactions in 2027. In 2024, Dana's own sole proprietorship had a net Section 1231 loss of \$25,000, which she deducted as an ordinary loss, and she has had no Section 1231 gains since. What amount of the \$40,000 is long-term capital gain for Dana?
 
 - \$0
   > This treats the whole gain as ordinary because Dana has a prior §1231 loss. The lookback makes a net §1231 gain ordinary only to the extent of the nonrecaptured losses, here \$25,000.
@@ -323,7 +323,7 @@ Recapture applies to **all** depreciation, whatever the method, and that include
 
 <MultipleChoice id="MCQ-TCP-00686">
 
-In 2024, Panda Industries bought a machine for \$150,000 and placed it in service. Its tax depreciation through the date of sale totals \$125,000: a \$50,000 §179 deduction, \$60,000 of bonus depreciation, and \$15,000 of regular MACRS depreciation. Because the market price of the machine has risen, Panda sells it in 2027 for \$165,000. What amount of the gain is §1231 gain?
+In 2024, Panda Industries bought a machine for \$150,000 and placed it in service. Its tax depreciation through the date of sale totals \$125,000: a \$50,000 Section 179 deduction, \$60,000 of bonus depreciation, and \$15,000 of regular MACRS depreciation. Because the market price of the machine has risen, Panda sells it in 2027 for \$165,000. What amount of the gain is Section 1231 gain?
 
 - [o] \$15,000
   > The \$140,000 gain is ordinary income up to all \$125,000 of depreciation, §179 and bonus included. Only the \$15,000 above the machine's original cost is §1231 gain.
@@ -340,7 +340,7 @@ The machine's adjusted basis is \$150,000 - \$125,000 = \$25,000, so the gain is
 
 <MultipleChoice id="MCQ-TCP-00687">
 
-In 2022, Bear Co. bought the assets of a competing business, and \$150,000 of the price was allocated to its customer list. Bear has claimed \$50,000 of §197 amortization on the list. In 2027, Bear sells the customer list to an unrelated buyer for \$170,000. What amount of the gain on the customer list is §1231 gain?
+In 2022, Bear Co. bought the assets of a competing business, and \$150,000 of the price was allocated to its customer list. Bear has claimed \$50,000 of Section 197 amortization on the list. In 2027, Bear sells the customer list to an unrelated buyer for \$170,000. What amount of the gain on the customer list is Section 1231 gain?
 
 - \$0
   > This treats the whole gain as ordinary income. Recapture is limited to the \$50,000 of amortization taken, and the gain above it is §1231 gain.
@@ -371,7 +371,7 @@ In 2027, Grizzly Inc. sells two machines it has used in its business for more th
 | Depreciation taken | 70,000 | 30,000 |
 | Sale price | 50,000 | 35,000 |
 
-Grizzly has no other §1231 transactions in 2027 and none in the prior five years. What amount of §1245 recapture should Grizzly report for 2027?
+Grizzly has no other Section 1231 transactions in 2027 and none in the prior five years. What amount of Section 1245 recapture should Grizzly report for 2027?
 
 - \$5,000
   > This nets the two machines first. Recapture is computed asset by asset, so Machine B's loss cannot reduce Machine A's recapture.
@@ -398,7 +398,7 @@ A **transfer at death** wipes the slate clean. The heir's basis becomes the prop
 
 <MultipleChoice id="MCQ-TCP-00689">
 
-Pat gives her son, Drew, a machine she has used in her business. It cost Pat \$50,000, she has claimed \$30,000 of depreciation on it, and it is worth \$35,000 at the time of the gift. Drew uses the machine in his own business, claims \$5,000 of depreciation, and two years later sells it to an unrelated buyer for \$56,000. What amount of Drew's gain is §1231 gain?
+Pat gives her son, Drew, a machine she has used in her business. It cost Pat \$50,000, she has claimed \$30,000 of depreciation on it, and it is worth \$35,000 at the time of the gift. Drew uses the machine in his own business, claims \$5,000 of depreciation, and two years later sells it to an unrelated buyer for \$56,000. What amount of Drew's gain is Section 1231 gain?
 
 - [o] \$6,000
   > Drew's gain is ordinary up to all \$35,000 of depreciation, Pat's and his, so only the \$6,000 by which the price exceeds Pat's original cost is §1231 gain.
@@ -415,7 +415,7 @@ Pat's basis at the time of the gift was \$50,000 - \$30,000 = \$20,000, and beca
 
 <MultipleChoice id="MCQ-TCP-00690">
 
-Kai inherits a delivery truck from his father, who used it in his business. The truck cost his father \$60,000, his father claimed \$45,000 of depreciation on it, and it was worth \$30,000 at his father's death. Kai uses the truck in his own business, claims \$6,000 of depreciation, and later sells it to an unrelated buyer for \$32,000. What amount of Kai's gain is §1231 gain?
+Kai inherits a delivery truck from his father, who used it in his business. The truck cost his father \$60,000, his father claimed \$45,000 of depreciation on it, and it was worth \$30,000 at his father's death. Kai uses the truck in his own business, claims \$6,000 of depreciation, and later sells it to an unrelated buyer for \$32,000. What amount of Kai's gain is Section 1231 gain?
 
 - \$0
   > This carries the father's depreciation over to Kai, the rule for a gift. Property acquired from a decedent takes a basis equal to its value at death, and the decedent's depreciation is never recaptured.
@@ -457,7 +457,7 @@ Buildings placed in service after 1986 must be depreciated straight-line: reside
 
 <MultipleChoice id="MCQ-TCP-00691">
 
-Jordan, a sole proprietor, placed a warehouse in service in 2015 at a cost of \$500,000, excluding land, and has claimed \$150,000 of straight-line depreciation on it. In 2027, Jordan sells the warehouse to an unrelated buyer for \$540,000, excluding land. Jordan has no other §1231 transactions in 2027. What amount of the gain is §1231 gain, and what amount is §1250 ordinary income, respectively?
+Jordan, a sole proprietor, placed a warehouse in service in 2015 at a cost of \$500,000, excluding land, and has claimed \$150,000 of straight-line depreciation on it. In 2027, Jordan sells the warehouse to an unrelated buyer for \$540,000, excluding land. Jordan has no other Section 1231 transactions in 2027. What amount of the gain is Section 1231 gain, and what amount is Section 1250 ordinary income, respectively?
 
 - \$40,000; \$0
   > This counts only the gain above original cost as §1231 gain. The \$150,000 that reflects depreciation is unrecaptured §1250 gain, which is still §1231 gain.
@@ -480,7 +480,7 @@ Recapture on real property is not only a pre-1987 issue. **Qualified improvement
 
 <MultipleChoice id="MCQ-TCP-00692">
 
-Riley, a sole proprietor, placed an office building in service in 2012 at a cost of \$600,000, excluding land, and has claimed \$230,000 of straight-line depreciation on it. In 2025, she added \$90,000 of qualified improvement property and claimed 100% bonus depreciation on it. Straight-line depreciation on the improvements through the date of sale would have been \$12,000. In 2027, Riley sells the building, with the improvements, to an unrelated buyer for \$700,000, excluding land. What amount of the gain is ordinary income under §1250?
+Riley, a sole proprietor, placed an office building in service in 2012 at a cost of \$600,000, excluding land, and has claimed \$230,000 of straight-line depreciation on it. In 2025, she added \$90,000 of qualified improvement property and claimed 100% bonus depreciation on it. Straight-line depreciation on the improvements through the date of sale would have been \$12,000. In 2027, Riley sells the building, with the improvements, to an unrelated buyer for \$700,000, excluding land. What amount of the gain is ordinary income under Section 1250?
 
 - \$0
   > This applies the rule that a building depreciated straight-line has no §1250 recapture. The bonus depreciation on the improvements is not straight-line, so its excess is recaptured.
@@ -497,7 +497,7 @@ The adjusted basis is \$600,000 - \$230,000 = \$370,000 for the building and \$0
 
 <MultipleChoice id="MCQ-TCP-00693">
 
-Casey, a sole proprietor, placed a retail building in service in 2016 at a cost of \$500,000, excluding land, and has claimed \$140,000 of straight-line depreciation on it. In 2025, Casey replaced the building's roof at a cost of \$120,000 and deducted the full cost under §179. Straight-line depreciation on the roof through the date of sale would have been \$6,000. In 2027, Casey sells the building, with its new roof, to an unrelated buyer for \$620,000, excluding land, and \$120,000 of the gain is attributable to the roof. What amount of the gain is ordinary income?
+Casey, a sole proprietor, placed a retail building in service in 2016 at a cost of \$500,000, excluding land, and has claimed \$140,000 of straight-line depreciation on it. In 2025, Casey replaced the building's roof at a cost of \$120,000 and deducted the full cost under Section 179. Straight-line depreciation on the roof through the date of sale would have been \$6,000. In 2027, Casey sells the building, with its new roof, to an unrelated buyer for \$620,000, excluding land, and \$120,000 of the gain is attributable to the roof. What amount of the gain is ordinary income?
 
 - \$114,000
   > This recaptures only the §179 deduction in excess of straight-line, the §1250 rule for bonus depreciation on QIP. Real property expensed under §179 is §1245 property to the extent of the deduction, so all of it is recaptured.
@@ -518,7 +518,7 @@ C corporations get no capital gain rate preference, so the 25% rate discussed ne
 
 <MultipleChoice id="MCQ-TCP-00694">
 
-Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost of \$600,000 for the building, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Grizzly sells the building to an unrelated buyer for \$700,000. What amount of the gain on the building is §1231 gain?
+Grizzly Inc., a C corporation, placed a warehouse in service in 2012 at a cost of \$600,000 for the building, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Grizzly sells the building to an unrelated buyer for \$700,000. What amount of the gain on the building is Section 1231 gain?
 
 - \$100,000
   > This recaptures all \$200,000 of depreciation, as if the building were §1245 property. A straight-line building is §1250 property, and §291 makes only 20% of the depreciation ordinary.
@@ -535,7 +535,7 @@ The building's adjusted basis is \$600,000 - \$200,000 = \$400,000, so the gain 
 
 <MultipleChoice id="MCQ-TCP-00695">
 
-Bear Co., a C corporation, placed a warehouse in service in 2012. It paid \$1,000,000 for the building and \$200,000 for the land, and it has claimed \$400,000 of straight-line depreciation on the building. In 2027, Bear sells the property to an unrelated buyer for \$900,000, of which \$660,000 is for the building and \$240,000 is for the land. What amount of Bear's gain is ordinary income under §291?
+Bear Co., a C corporation, placed a warehouse in service in 2012. It paid \$1,000,000 for the building and \$200,000 for the land, and it has claimed \$400,000 of straight-line depreciation on the building. In 2027, Bear sells the property to an unrelated buyer for \$900,000, of which \$660,000 is for the building and \$240,000 is for the land. What amount of Bear's gain on the building is recaptured as ordinary income?
 
 - [o] \$12,000
   > Section 291 makes ordinary 20% of the lesser of the building's \$60,000 gain or its \$400,000 of depreciation.
@@ -590,7 +590,7 @@ For post-1986 buildings, §1250 recapture is almost always zero, so the real iss
 
 <MultipleChoice id="MCQ-TCP-00696">
 
-Quinn, who is single, sells two business properties to unrelated buyers in 2027, both held more than one year. An office building placed in service in 2009, with \$200,000 of straight-line depreciation, is sold at a gain of \$250,000. Land used as a parking lot is sold at a loss of \$90,000. Quinn had no other §1231 transactions in 2027 and none in the prior five years. What amount of Quinn's 2027 gain is taxed at a maximum rate of 25%?
+Quinn, who is single, sells two business properties to unrelated buyers in 2027, both held more than one year. An office building placed in service in 2009, with \$200,000 of straight-line depreciation, is sold at a gain of \$250,000. Land used as a parking lot is sold at a loss of \$90,000. Quinn had no other Section 1231 transactions in 2027 and none in the prior five years. What amount of Quinn's 2027 gain is taxed at a maximum rate of 25%?
 
 - \$0
   > This confuses §1250 recapture, which is zero for straight-line depreciation, with unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation.
@@ -615,7 +615,7 @@ The ordering favors the taxpayer, because each dollar of loss removes a dollar o
 
 <MultipleChoice id="MCQ-TCP-00697">
 
-Taylor, who is single, sells a warehouse used in his business in 2027 at a gain of \$90,000, of which \$60,000 is unrecaptured §1250 gain. He has no other §1231 transactions and no §1231 losses in the prior five years. In 2027 he also sells stock held for 6 months at a \$20,000 loss, and he has no other capital gains or losses and no collectibles. What amount of Taylor's gain is taxed at a maximum rate of 25%?
+Taylor, who is single, sells a warehouse used in his business in 2027 at a gain of \$90,000, of which \$60,000 is unrecaptured Section 1250 gain. He has no other Section 1231 transactions and no Section 1231 losses in the prior five years. In 2027 he also sells stock held for 6 months at a \$20,000 loss, and he has no other capital gains or losses and no collectibles. What amount of Taylor's gain is taxed at a maximum rate of 25%?
 
 - \$30,000
   > This is the gain left for the 0%, 15%, and 20% rates. The 25% layer is the unrecaptured §1250 gain less the short-term loss.
@@ -681,7 +681,7 @@ Bear Co., a C corporation, sells three business assets to unrelated buyers in 20
 | Warehouse (straight-line) | 150,000 | 200,000 |
 | Land | 0 | (40,000) |
 
-Bear's 2024 return reported a net §1231 loss of \$15,000, and Bear had no other §1231 gains or losses from 2022 through 2026. What total amount of ordinary income does Bear report from these sales?
+Bear's 2024 return reported a net Section 1231 loss of \$15,000, and Bear had no other Section 1231 gains or losses from 2022 through 2026. What total amount of ordinary income does Bear report from these sales?
 
 - \$55,000
   > This subtracts the land loss from the ordinary income. The land loss is a §1231 loss, netted against the §1231 gain left after recapture.
@@ -737,7 +737,7 @@ Watch for facts that knock out §1244: stock received for **services**, a corpor
 
 <MultipleChoice id="MCQ-TCP-00699">
 
-Sam and Priya file a joint return for 2027. In 2021, Sam paid \$90,000 for 900 shares issued to him by Cub Outfitters Inc., a domestic operating company that had received \$800,000 in total for its stock. In 2027, the Cub shares became worthless. Also in 2027, Priya sold for \$5,000 shares of Sloth Security Inc. that she had bought in 2022 for \$40,000 from one of its founders. Sloth otherwise meets every §1244 requirement. What amount of ordinary loss can Sam and Priya deduct for 2027 under §1244?
+Sam and Priya file a joint return for 2027. In 2021, Sam paid \$90,000 for 900 shares issued to him by Cub Outfitters Inc., a domestic operating company that had received \$800,000 in total for its stock. In 2027, the Cub shares became worthless. Also in 2027, Priya sold for \$5,000 shares of Sloth Security Inc. that she had bought in 2022 for \$40,000 from one of its founders. Sloth otherwise meets every Section 1244 requirement. What amount of ordinary loss can Sam and Priya deduct for 2027 under Section 1244?
 
 - \$50,000
   > This applies the \$50,000 limit for single filers. On a joint return, the limit is \$100,000.
@@ -814,7 +814,7 @@ The excluded gain on the newer stock is not an AMT preference. When a partial ex
 
 <MultipleChoice id="MCQ-TCP-00702">
 
-In September 2025, Riley paid \$500,000 for newly issued common stock of Panda Industries Inc., a domestic C corporation that manufactures furniture. Panda's gross assets were \$30 million when the stock was issued, and it meets the active business requirement. Riley plans to sell all of the shares in November 2029 for \$2,500,000. What amount of the gain will Riley exclude from gross income under §1202?
+In September 2025, Riley paid \$500,000 for newly issued common stock of Panda Industries Inc., a domestic C corporation that manufactures furniture. Panda's gross assets were \$30 million when the stock was issued, and it meets the active business requirement. Riley plans to sell all of the shares in November 2029 for \$2,500,000. What amount of the gain will Riley exclude from gross income under Section 1202?
 
 - \$0
   > This applies the older rule, which requires a holding period of more than 5 years. Stock acquired after July 4, 2025, earns a partial exclusion after 3 years.
@@ -854,7 +854,7 @@ The §1202 exclusion rewards patience: stock acquired after July 4, 2025, earns 
 
 <MultipleChoice id="MCQ-TCP-00704">
 
-In October 2025, Jordan paid \$400,000 for newly issued stock of Bear Co. that is qualified small business stock. In December 2026, he sells it for \$1,000,000. Within 60 days, he pays \$800,000 for newly issued qualified small business stock of Polar Inc. and elects to defer gain under §1045. What amount of gain does Jordan recognize on the sale of the Bear stock?
+In October 2025, Jordan paid \$400,000 for newly issued stock of Bear Co. that is qualified small business stock. In December 2026, he sells it for \$1,000,000. Within 60 days, he pays \$800,000 for newly issued qualified small business stock of Polar Inc. and elects to roll the gain over into the Polar stock. What amount of gain does Jordan recognize on the sale of the Bear stock?
 
 - [o] \$200,000
   > Jordan recognizes gain equal to the \$200,000 of sale proceeds he did not reinvest, and the other \$400,000 of gain is deferred.
@@ -1004,7 +1004,7 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 
 <MultipleChoice id="MCQ-TCP-00708">
 
-In 2027, Avery sells business equipment (§1245 property) to an unrelated buyer for \$200,000. The equipment cost \$180,000, and Avery has claimed \$100,000 of depreciation, so its adjusted basis is \$80,000. The buyer pays \$50,000 at closing in 2027 and \$50,000 in each of 2028, 2029, and 2030, with adequate stated interest. What amount of gain does Avery recognize in 2027?
+In 2027, Avery sells business equipment (Section 1245 property) to an unrelated buyer for \$200,000. The equipment cost \$180,000, and Avery has claimed \$100,000 of depreciation, so its adjusted basis is \$80,000. The buyer pays \$50,000 at closing in 2027 and \$50,000 in each of 2028, 2029, and 2030, with adequate stated interest. What amount of gain does Avery recognize in 2027?
 
 - \$30,000
   > This applies the installment method to the whole \$120,000 gain (60% of the \$50,000 payment). Depreciation recapture cannot be deferred.
@@ -1086,7 +1086,7 @@ OBBBA added a separate election for sales of qualified farmland to a qualified f
 
 <MultipleChoice id="MCQ-TCP-00711">
 
-In 2027, Jordan sells farmland to a qualified farmer for \$1,500,000 in cash. Jordan's basis in the land is \$500,000. Jordan has leased the land to farmers for the last 15 years, and the deed restricts the land to farming for the next 10 years. Jordan makes the §1062 election for sales of farmland to farmers. Which of the following describes how the \$1,000,000 gain is taxed?
+In 2027, Jordan sells farmland to a qualified farmer for \$1,500,000 in cash. Jordan's basis in the land is \$500,000. Jordan has leased the land to farmers for the last 15 years, and the deed restricts the land to farming for the next 10 years. Jordan makes the election available for sales of qualified farmland to qualified farmers. Which of the following describes how the \$1,000,000 gain is taxed?
 
 - [o] The gain is recognized in 2027, and the tax is paid over four years
   > The election defers payment of the tax on the gain, in four equal annual installments, not recognition of the gain.
@@ -1201,7 +1201,7 @@ Exchanging the bitcoin for ether is a sale of the bitcoin for the ether's \$100,
 
 <MultipleChoice id="MCQ-TCP-00715">
 
-Each of the following assets has been held for three years by the owner described. Which one is §1231 property?
+Each of the following assets has been held for three years by the owner described. Which one is Section 1231 property?
 
 - [o] Cattle held for breeding by a rancher
   > Livestock held for breeding, draft, dairy, or sporting purposes is §1231 property once it meets its holding period, which for cattle is 24 months.
@@ -1226,7 +1226,7 @@ Jamie, a sole proprietor, sells three business assets to unrelated buyers in 202
 | Land used as a storage lot | 60,000 | 0 | 105,000 |
 | Delivery truck | 50,000 | 30,000 | 10,000 |
 
-In 2024, Jamie deducted a net §1231 loss of \$30,000 as an ordinary loss. She had no other §1231 gains or losses from 2022 through 2026. What amount of Jamie's 2027 gains is long-term capital gain?
+In 2024, Jamie deducted a net Section 1231 loss of \$30,000 as an ordinary loss. She had no other Section 1231 gains or losses from 2022 through 2026. What amount of Jamie's 2027 gains is long-term capital gain?
 
 - [o] \$25,000
   > After \$70,000 of §1245 recapture, the §1231 items net to a \$55,000 gain, and the lookback rule makes \$30,000 of it ordinary.
@@ -1260,7 +1260,7 @@ Grizzly's adjusted basis is \$780,000 - \$200,000 = \$580,000 for the building a
 
 <MultipleChoice id="MCQ-TCP-00718">
 
-Lee, who is single, sells an office building used in his business since 2010 to an unrelated buyer in 2027 at a gain of \$300,000. Lee has claimed \$180,000 of straight-line depreciation on the building and has no other §1231 transactions in 2027. In 2025, Lee deducted a net §1231 loss of \$50,000 as an ordinary loss, and he has had no §1231 gains since. What amount of Lee's 2027 gain is taxed at a maximum rate of 25%?
+Lee, who is single, sells an office building used in his business since 2010 to an unrelated buyer in 2027 at a gain of \$300,000. Lee has claimed \$180,000 of straight-line depreciation on the building and has no other Section 1231 transactions in 2027. In 2025, Lee deducted a net Section 1231 loss of \$50,000 as an ordinary loss, and he has had no Section 1231 gains since. What amount of Lee's 2027 gain is taxed at a maximum rate of 25%?
 
 - \$50,000
   > This is the lookback recapture, which is ordinary income, not gain taxed at 25%.
@@ -1277,7 +1277,7 @@ The building has no §1250 recapture because its depreciation was straight-line,
 
 <MultipleChoice id="MCQ-TCP-00719">
 
-Ellis, a sole proprietor, owns 80% of the stock of Kodiak Inc. In 2027, he sells Kodiak two assets he has used in his business since 2020, for cash: equipment that cost \$100,000, on which he has claimed \$60,000 of depreciation, for \$110,000, and land that cost \$50,000 for \$70,000. Kodiak will use both in its business. What amount of Ellis's gain is §1231 gain?
+Ellis, a sole proprietor, owns 80% of the stock of Kodiak Inc. In 2027, he sells Kodiak two assets he has used in his business since 2020, for cash: equipment that cost \$100,000, on which he has claimed \$60,000 of depreciation, for \$110,000, and land that cost \$50,000 for \$70,000. Kodiak will use both in its business. What amount of Ellis's gain is Section 1231 gain?
 
 - \$0
   > This applies §1239 to the land as well. Section 1239 reaches only property that is depreciable in the buyer's hands, and land is not.
@@ -1328,7 +1328,7 @@ Polar's stock is qualified small business stock, but for stock acquired before J
 
 <MultipleChoice id="MCQ-TCP-00722">
 
-In March 2026, Pat, a sole proprietor, sold land used in her business since 2012, with a basis of \$100,000, to an unrelated buyer for \$400,000. The buyer paid \$40,000 at closing and agreed to pay \$40,000 each March for the next nine years, with adequate stated interest. Pat had a net §1231 loss of \$50,000 in 2025, which she deducted as an ordinary loss, and the gain on this sale was her only §1231 item in 2026 and 2027. What amount of the §1231 gain Pat recognizes in 2027 is long-term capital gain?
+In March 2026, Pat, a sole proprietor, sold land used in her business since 2012, with a basis of \$100,000, to an unrelated buyer for \$400,000. The buyer paid \$40,000 at closing and agreed to pay \$40,000 each March for the next nine years, with adequate stated interest. Pat had a net Section 1231 loss of \$50,000 in 2025, which she deducted as an ordinary loss, and the gain on this sale was her only Section 1231 item in 2026 and 2027. What amount of the Section 1231 gain Pat recognizes in 2027 is long-term capital gain?
 
 - \$0
   > This applies the whole \$50,000 loss from 2025 to the 2027 gain. The gain recognized in 2026 already recaptured \$30,000 of it, leaving \$20,000.
@@ -1345,7 +1345,7 @@ Pat's gross profit percentage is (\$400,000 - \$100,000) ÷ \$400,000 = 75%, so 
 
 <MultipleChoice id="MCQ-TCP-00723">
 
-Sasha, a sole proprietor, placed a warehouse in service in 2011 at a cost of \$500,000, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Sasha sells the warehouse to an unrelated buyer for \$800,000, excluding land. The buyer pays \$160,000 at closing and \$160,000 in each of the next four years, with adequate stated interest. Sasha has no other §1231 transactions in 2027 and no §1231 losses in the prior five years. What amount of the gain Sasha recognizes in 2027 is unrecaptured §1250 gain?
+Sasha, a sole proprietor, placed a warehouse in service in 2011 at a cost of \$500,000, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Sasha sells the warehouse to an unrelated buyer for \$800,000, excluding land. The buyer pays \$160,000 at closing and \$160,000 in each of the next four years, with adequate stated interest. Sasha has no other Section 1231 transactions in 2027 and no Section 1231 losses in the prior five years. What amount of the gain Sasha recognizes in 2027 is unrecaptured Section 1250 gain?
 
 - \$0
   > This treats the unrecaptured §1250 gain as received last. The regulations take it into account first, before gain taxed at 0%, 15%, or 20%.

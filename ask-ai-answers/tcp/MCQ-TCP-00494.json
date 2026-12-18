@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00494",
-  "hash": "ed708fd8f14e",
+  "hash": "c8fb07398a63",
   "answers": [
     {
-      "id": "MCQ-TCP-00494.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00494.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"Its share of a partnership's hotel income.\" An exempt partner's share of a partnership's unrelated business income is taxed, just as if the university ran the hotel itself.\n\n**Sales in a campus cafeteria run for its students.** A business run primarily for the convenience of members, students, patients, or employees is excluded from unrelated business income.\n\n**Fees for research it performs for a federal agency.** Research income is excluded: both research for the government and research by a college or university.\n\n**Sales of donated clothing in a thrift shop it runs.** Selling merchandise the organization received as gifts is excluded.\n\n**Its share of a partnership's hotel income.** This is the answer. Running a hotel is a trade or business, regularly carried on, and not substantially related to education, so it would be unrelated business income if Polar ran the hotel directly. Holding it through a partnership does not change its character: Polar's share is unrelated business income.",
       "followups": [
@@ -12,10 +12,10 @@
         "Which other kinds of passive-looking income are taxed anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00494.mcq-concept.v1",
+      "id": "MCQ-TCP-00494.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the exclusions from unrelated business income and one kind of income that is taxed however it is held: an exempt partner's share of a partnership's unrelated business income.\n\nIncome is unrelated business income if it comes from a trade or business, regularly carried on, that is not substantially related to the exempt purpose, unless an exclusion applies. Several activities are excluded by name. A partnership, on the other hand, does not shelter anything: when the partnership runs an unrelated business, the exempt partner's share keeps that character, as if the partner ran the business itself.\n\n| Polar's income | Rule | Unrelated business income? |\n|---|---|---|\n| Campus cafeteria for students | Convenience exclusion | No |\n| Research for a federal agency | Research income exclusion | No |\n| Thrift shop selling donated clothing | Donated merchandise exclusion | No |\n| Share of a partnership's hotel income | Partner's share of the partnership's unrelated business income | Yes |\n\nA hotel is not substantially related to education, so Polar's share of its income is unrelated business income. The other three activities each fall under an exclusion the chapter lists. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
@@ -24,12 +24,12 @@
         "Would research for a private company be excluded too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00494.mcq-explain-choices": 1,
-    "MCQ-TCP-00494.mcq-concept": 1,
+    "MCQ-TCP-00494.mcq-explain-choices": 2,
+    "MCQ-TCP-00494.mcq-concept": 2,
     "MCQ-TCP-00494.mcq-remember": 1
   }
 }

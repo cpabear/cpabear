@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00657",
-  "hash": "48ffb63b83f1",
+  "hash": "f50b7757ec08",
   "answers": [
     {
-      "id": "MCQ-TCP-00657.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00657.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $160,000; $210,000. Panda left $190,000 of the proceeds unreinvested, more than its $160,000 realized gain, so all of the gain is recognized and none is deferred.\n\n**$0; $50,000.** This defers the whole gain because the $210,000 reinvested exceeds the $160,000 gain, then takes it off the cost: $210,000 - $160,000. Reinvesting an amount equal to the gain is the rule for a qualified opportunity fund. Under §1033, gain is recognized to the extent the proceeds, not the gain, are not reinvested.\n\n**$160,000; $50,000.** The gain is right, but this still subtracts it from the warehouse's cost. Only deferred gain reduces basis, and none is deferred here.\n\n**$160,000; $210,000.** This is the answer. The realized gain is $400,000 - $240,000 = $160,000. The proceeds not reinvested are $400,000 - $210,000 = $190,000. Panda recognizes the lesser, $160,000, defers nothing, and takes a basis equal to the warehouse's $210,000 cost.\n\n**$190,000; $210,000.** This recognizes all of the proceeds not reinvested. Recognized gain can never exceed the realized gain, here $160,000.\n\nPaying down the bank loan does not matter in itself; what counts is that the replacement cost $190,000 less than the proceeds.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does the new warehouse get a tacked holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00657.mcq-concept.v1",
+      "id": "MCQ-TCP-00657.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the cap on recognized gain under §1033.\n\nRecognized gain is the lesser of two numbers: the realized gain, and the proceeds not reinvested. Reinvesting shelters gain only to the extent the proceeds go back into replacement property. But no matter how much cash the owner keeps, it is never taxed on more than the gain the conversion produced. The rest of the cash it keeps is just a recovery of its basis.\n\n| Panda | Amount |\n|---|---:|\n| Insurance proceeds | $400,000 |\n| Adjusted basis of old warehouse | (240,000) |\n| Realized gain | $160,000 |\n| Proceeds not reinvested: $400,000 - $210,000 | $190,000 |\n| Recognized gain: lesser of $160,000 or $190,000 | $160,000 |\n| Deferred gain | $0 |\n| Basis: $210,000 - $0 | $210,000 |\n\nPanda kept $190,000 of cash, more than its whole gain, so the election saved nothing. With no deferred gain, the replacement is in effect a new purchase, and its basis is simply its $210,000 cost. See [Example 7: Unreinvested Proceeds Exceed the Gain](/tcp/property-transactions/nontaxable-disposition-of-assets#example-7-unreinvested-proceeds-exceed-the-gain).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does the opportunity fund rule differ from §1033?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00657.mcq-steps.v1",
+      "id": "MCQ-TCP-00657.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find the realized gain.** $400,000 - $240,000 = $160,000.\n2. **Find the proceeds not reinvested.** $400,000 - $210,000 = $190,000. Paying down the bank loan with the rest does not matter; only the replacement's cost counts.\n3. **Find the recognized gain.** The lesser of $160,000 or $190,000 = $160,000.\n4. **Find the deferred gain.** $160,000 - $160,000 = $0.\n5. **Find the basis.** $210,000 cost - $0 deferred gain = $210,000. With no gain deferred, the warehouse is in effect a new purchase.\n\nAnswer: $160,000; $210,000.\n\nWhen the proceeds not reinvested exceed the realized gain, you can stop early: all of the gain is recognized, and the replacement's basis is its cost.",
       "followups": [
@@ -36,12 +36,12 @@
         "What is the last day Panda could have replaced it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00657.mcq-explain-choices": 1,
-    "MCQ-TCP-00657.mcq-concept": 1,
-    "MCQ-TCP-00657.mcq-steps": 1
+    "MCQ-TCP-00657.mcq-explain-choices": 2,
+    "MCQ-TCP-00657.mcq-concept": 2,
+    "MCQ-TCP-00657.mcq-steps": 2
   }
 }

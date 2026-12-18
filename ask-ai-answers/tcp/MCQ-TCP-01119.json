@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01119",
-  "hash": "80c3c8d399b1",
+  "hash": "7f978c4eda82",
   "answers": [
     {
-      "id": "MCQ-TCP-01119.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01119.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $30,000. Section 704(c) sends the built-in gain at contribution back to the partner who contributed the property, and only the appreciation after the contribution is shared under the partnership agreement.\n\n**$0.** This gives the whole gain to Alex because he contributed the land. Section 704(c) reserves only the $90,000 of gain that existed at contribution ($160,000 - $70,000) for Alex. The $50,000 of appreciation while Sun Bear held the land belongs to both partners, so Pat cannot end up with nothing.\n\n**$30,000.** This is the answer. Sun Bear's tax gain is $210,000 - $70,000 = $140,000. Alex takes the $90,000 built-in gain, and the remaining $50,000 is split 40/60: $20,000 to Alex and $30,000 to Pat.\n\n**$50,000.** This gives Pat all of the appreciation after the contribution. That $50,000 is shared under the agreement like any other partnership gain, and Alex's 40% share of it is $20,000.\n\n**$84,000.** This ignores §704(c) and splits the whole $140,000 tax gain 40/60 (60% × $140,000 = $84,000). Pat would then be taxed on $54,000 of gain that arose before she became a partner.\n\n| Partner | Built-in gain | Later appreciation | Total |\n|---|---|---|---|\n| Alex | $90,000 | $20,000 | $110,000 |\n| Pat | $0 | $30,000 | $30,000 |",
       "followups": [
@@ -12,10 +12,10 @@
         "Does the gain change Pat's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01119.mcq-concept.v1",
+      "id": "MCQ-TCP-01119.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how a partnership allocates gain on property a partner contributed with a built-in gain.\n\nThe idea: a contribution under §721 is tax-free, and the partnership takes the contributor's basis, so the gain that existed at contribution is deferred, not forgiven. Someone must eventually be taxed on it, and it should be the partner who owned the property while it rose in value, not the partners who joined later.\n\nThe rule: §704(c) requires the partnership to allocate the built-in gain, the excess of FMV over basis at contribution, to the contributing partner when it sells the property. Only appreciation after the contribution is shared under the partnership agreement.\n\nApplied here: Sun Bear's basis in the land is Alex's $70,000, so its tax gain on the $210,000 sale is $140,000. The built-in gain is $160,000 - $70,000 = $90,000, all of it Alex's. The other $50,000 arose while Sun Bear held the land and is split 40/60, so Pat's share is $30,000 and Alex's is $20,000. The traditional method causes no shortfall here, because the tax gain is larger than the built-in gain.\n\nSee [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
       "followups": [
@@ -24,10 +24,10 @@
         "Would the remedial method change Pat's share here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01119.mcq-steps.v1",
+      "id": "MCQ-TCP-01119.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find Sun Bear's basis.** A contribution carries over the partner's basis: $70,000.\n2. **Compute the tax gain.** $210,000 - $70,000 = $140,000.\n3. **Find the built-in gain.** FMV at contribution minus basis: $160,000 - $70,000 = $90,000, allocated to Alex.\n4. **Find the later appreciation.** $140,000 - $90,000 = $50,000, which is also $210,000 - $160,000.\n5. **Share the later appreciation.** Pat: 60% × $50,000 = $30,000. Alex: 40% × $50,000 = $20,000.\n6. **Check.** Alex $90,000 + $20,000 = $110,000; Pat $30,000; total $140,000.\n\nPat's gain is $30,000. On the exam, split a contributed property's gain into \"before contribution\" and \"after contribution\" before applying any percentages.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a built-in loss be split instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01119.mcq-explain-choices": 1,
-    "MCQ-TCP-01119.mcq-concept": 1,
-    "MCQ-TCP-01119.mcq-steps": 1
+    "MCQ-TCP-01119.mcq-explain-choices": 2,
+    "MCQ-TCP-01119.mcq-concept": 2,
+    "MCQ-TCP-01119.mcq-steps": 2
   }
 }

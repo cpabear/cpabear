@@ -18,13 +18,13 @@ The **2022 amendments** to the UCC, now adopted by most states, soften the all-o
 
 Bear Co. contracts with Cub Systems for a security system for its warehouse. Cub will supply cameras and control equipment priced at \$42,000 and install them in one day for \$8,000. Before installation, the parties disagree about whether Bear may reject equipment that has a minor defect. Which law governs the contract?
 
-- [o] Article 2 governs the entire contract.
+- [o] The UCC governs the entire contract.
   > The equipment is the main thing Bear is paying for, and installation is incidental, so under the predominant purpose test Article 2 governs the whole contract.
 - Common law governs the entire contract.
   > Common law governs a mixed contract only when its main purpose is services. Here the goods account for most of the price, and the installation takes one day.
-- Article 2 governs the equipment, and common law governs the installation.
+- The UCC governs the equipment, and common law governs the installation.
   > The 2022 amendments split a hybrid contract only when the services predominate. When the goods predominate, Article 2 governs the entire contract.
-- Article 2 governs the entire contract only if Cub is a merchant.
+- The UCC governs the entire contract only if Cub is a merchant.
   > Article 2 applies to every sale of goods, by merchants and non-merchants alike. Merchant status triggers only certain special rules within it.
 
 When a contract mixes goods and services, courts apply the predominant purpose test. Cub's cameras and control equipment make up \$42,000 of the \$50,000 price, and installation is a one-day job, so the main purpose is to buy goods and Article 2 governs the whole contract, including the perfect tender rule that will decide whether Bear may reject the equipment. The 2022 amendments change the result only for a hybrid contract in which the services predominate.
@@ -872,7 +872,7 @@ Cub Remodeling sells kitchen cabinets and installs them. It contracts to remodel
   > Services predominate, so this is a hybrid transaction in which the Article 2 rules that relate mainly to the goods still apply to the goods. Cub deals in cabinets, so it gave the warranty of merchantability.
 - Common law governs the contract, so no implied warranty covers the cabinets
   > This is the all-or-nothing result of the predominant purpose test before the 2022 amendments. Under the amendments, the goods-related rules still reach the cabinets.
-- Article 2 governs the whole contract, including the design and labor
+- The UCC governs the whole contract, including the design and labor
   > Article 2 governs an entire mixed contract only when the goods predominate. Here the design and labor make up \$30,000 of the \$36,000 price.
 - No warranty of merchantability arises, because Cub is mainly a contractor
   > A merchant is a party that deals in goods of the kind sold. Cub regularly sells cabinets, so it is a merchant for this sale even though most of its price is for labor.

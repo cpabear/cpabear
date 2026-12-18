@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01102",
-  "hash": "ec3139425095",
+  "hash": "b99a9e33c12e",
   "answers": [
     {
-      "id": "MCQ-TCP-01102.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01102.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $105,000. Section 162(m) caps a public corporation's deduction for a covered employee's pay at $1,000,000 a year, and for tax years beginning after 2025, pay from every member of the controlled group counts toward that cap.\n\n**$21,000.** This leaves out the $400,000 performance bonus, so it finds only $1,100,000 of pay and $100,000 over the limit. Performance-based pay no longer escapes the limit, so the bonus counts.\n\n**$63,000.** This counts only Bear's $1,300,000 and ignores the $200,000 Polar pays. Polar, a wholly owned subsidiary, is in Bear's controlled group, so its pay counts too.\n\n**$105,000.** This is the answer. Pay from the group is $900,000 + $400,000 + $200,000 = $1,500,000. The $500,000 above the limit is not deductible, and losing that deduction costs 21% × $500,000 = $105,000.\n\n**$500,000.** This is the amount that is not deductible, not the tax it costs. The added tax is the lost deduction times the 21% rate.\n\nA closing note: the limit changes only the corporations' deduction. The executive is still taxed on the full $1,500,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does §162(m) apply to a private corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01102.mcq-concept.v1",
+      "id": "MCQ-TCP-01102.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the §162(m) limit on executive pay. The idea: a public corporation can pay its top executives whatever it likes, but it cannot deduct more than $1,000,000 a year for any one covered employee, so pay above that is taxed to the executive without a matching deduction.\n\nThe rule: a public corporation cannot deduct more than $1,000,000 a year of pay to a covered employee, and the chief executive officer is a covered employee. For tax years beginning after 2025, pay from every member of the controlled group counts toward the limit, so spreading pay among affiliates does not get around it.\n\nApplied to Bear and Polar: the executive's salary and bonus from Bear and the $200,000 from Polar, a wholly owned subsidiary, total $1,500,000. The bonus counts like salary. The $500,000 above the limit is not deductible, which costs the group 21% × $500,000 = $105,000 of tax.\n\nCompensation planning in a closely held corporation turns on a different rule: pay is deductible only if it is reasonable, and any excess is treated as a dividend. See [Compensation Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#compensation-planning).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why does unreasonable pay raise the total tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01102.mcq-steps.v1",
+      "id": "MCQ-TCP-01102.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Identify the covered employee.** The chief executive officer of a public corporation is a covered employee, so the $1,000,000 limit applies.\n2. **Total the pay from the controlled group.** Bear's $900,000 salary + Bear's $400,000 bonus + Polar's $200,000 = $1,500,000.\n3. **Apply the limit.** Deductible: $1,000,000. Not deductible: $1,500,000 - $1,000,000 = $500,000.\n4. **Compute the tax cost.** 21% × $500,000 = $105,000.\n\nThe answer is $105,000. On the exam, add up the executive's pay from every member of the controlled group, bonuses included, before applying the $1,000,000 cap.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Bear were a private company?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01102.mcq-explain-choices": 1,
-    "MCQ-TCP-01102.mcq-concept": 1,
-    "MCQ-TCP-01102.mcq-steps": 1
+    "MCQ-TCP-01102.mcq-explain-choices": 2,
+    "MCQ-TCP-01102.mcq-concept": 2,
+    "MCQ-TCP-01102.mcq-steps": 2
   }
 }

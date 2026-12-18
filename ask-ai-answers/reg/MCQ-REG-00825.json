@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00825",
-  "hash": "88cbce3fe310",
+  "hash": "e6fc670a3c21",
   "answers": [
     {
-      "id": "MCQ-REG-00825.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00825.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $130,000. A general partner's net earnings from self-employment are her share of ordinary business income plus her guaranteed payments for services, after taking out any gain from Form 4797, Part II, that flowed into ordinary business income: 50% × ($240,000 - $40,000) + $30,000 = $130,000.\n\n**$100,000.** This leaves out the guaranteed payment: 50% × ($240,000 - $40,000) = $100,000. A guaranteed payment for services is self-employment income to the partner who receives it.\n\n**$115,000.** This splits the guaranteed payment by profit shares: 50% × ($200,000 + $30,000) = $115,000. The guaranteed payment belongs entirely to Sarah, the partner who earned it.\n\n**$130,000.** This is the answer. Sarah's share of ordinary business income without the recapture is $100,000, and her $30,000 guaranteed payment is added in full.\n\n**$150,000.** This leaves the recapture in: 50% × $240,000 + $30,000 = $150,000. Gain on the sale of business property other than inventory is not self-employment income, recapture included, so the $40,000 comes out of ordinary business income first.\n\nThe $6,000 of interest income and the $20,000 net §1231 gain are not self-employment income either, so they are distractors here.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does the $20,000 §1231 gain affect Sarah's self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00825.mcq-concept.v1",
+      "id": "MCQ-REG-00825.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what goes into a general partner's net earnings from self-employment on Schedule K, line 14a.\n\nIn plain English, self-employment tax is a tax on earnings from work. A general partner's share of the business's operating income counts, and so does pay for her services. Income from investments or from selling business property does not, even when part of it lands in ordinary business income.\n\nThe rule, as the chapter states it: a general partner's net earnings from self-employment are her share of ordinary business income plus guaranteed payments for services. Any gain from Form 4797, Part II, that is included in ordinary business income, such as §1245 recapture, is subtracted first, because gain on the sale of business property other than inventory is not self-employment income. (A limited partner reports only guaranteed payments for services.)\n\n| Item | In self-employment earnings? | Sarah |\n|---|---|---:|\n| Ordinary business income, less the $40,000 of recapture | Yes, her 50% share | $100,000 |\n| Guaranteed payment for services | Yes, all to Sarah | 30,000 |\n| §1245 recapture in ordinary business income | No | 0 |\n| Interest income | No | 0 |\n| Net §1231 gain | No | 0 |\n| Total | | $130,000 |\n\nThe recapture is the item that catches candidates, because it sits inside ordinary business income rather than on Schedule K. See [Partners' pay and self-employment earnings](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-pay-and-self-employment-earnings).",
       "followups": [
@@ -24,10 +24,10 @@
         "Which page 1 line carries the recapture into income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00825.mcq-steps.v1",
+      "id": "MCQ-REG-00825.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with ordinary business income.** $240,000, which is already after the $30,000 guaranteed payment deduction.\n2. **Remove the Form 4797, Part II, gain.** The $40,000 of §1245 recapture is not self-employment income: $240,000 - $40,000 = $200,000.\n3. **Take Sarah's share.** 50% × $200,000 = $100,000.\n4. **Add her guaranteed payment in full.** It is for her services and belongs to her alone: $100,000 + $30,000 = $130,000.\n5. **Leave out the Schedule K investment and property items.** The $6,000 of interest and the $20,000 net §1231 gain are not self-employment income.\n\nThe answer is $130,000. On the exam, read the description of ordinary business income closely: when the stem says it \"includes\" recapture, take the recapture out before applying the partner's share.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the guaranteed payment were not for services?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00825.mcq-explain-choices": 1,
-    "MCQ-REG-00825.mcq-concept": 1,
-    "MCQ-REG-00825.mcq-steps": 1
+    "MCQ-REG-00825.mcq-explain-choices": 2,
+    "MCQ-REG-00825.mcq-concept": 2,
+    "MCQ-REG-00825.mcq-steps": 2
   }
 }

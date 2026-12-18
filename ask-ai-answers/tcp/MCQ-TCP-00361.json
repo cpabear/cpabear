@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00361",
-  "hash": "524996792891",
+  "hash": "50f09a8484a0",
   "answers": [
     {
-      "id": "MCQ-TCP-00361.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00361.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is ($100,000). Kodiak has no §754 election, but its built-in loss is more than $250,000, so the §743(b) adjustment is mandatory.\n\n**($400,000).** This is Kodiak's whole built-in loss: $1,500,000 - $1,100,000 = $400,000. That figure decides whether the adjustment is mandatory, but the adjustment itself covers only Pat's interest: his outside basis less his share of inside basis.\n\n**($100,000).** This is the answer. The built-in loss of $400,000 exceeds $250,000, so the adjustment applies without an election. Pat's outside basis is the $275,000 he paid, and his share of inside basis is 25% × $1,500,000 = $375,000. $275,000 - $375,000 = ($100,000), a decrease in Pat's basis in Kodiak's assets.\n\n**$0.** This assumes no adjustment can be made without a §754 election. That is the general rule, but a substantial built-in loss at the time of the transfer, inside basis exceeding FMV by more than $250,000, makes the adjustment mandatory.\n\n**$100,000.** This gets the amount right but the direction backward. Pat paid less than his share of Kodiak's inside basis, so the adjustment reduces his share of the assets' basis. An increase arises when a buyer pays more than his share of inside basis.\n\nThe adjustment does what the rule intends: it keeps Pat from deducting his share of a $400,000 loss that built up before he bought in.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Kodiak's built-in loss were $200,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00361.mcq-concept.v1",
+      "id": "MCQ-TCP-00361.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §743(b) basis adjustment for a buyer of a partnership interest, and when it is mandatory.\n\nWhen an interest changes hands, the buyer's outside basis reflects the price paid, but the partnership's inside basis in its assets stays where it was. Without an adjustment, the buyer would share in gains or losses built into the assets before he bought in. Section 743(b) fixes the mismatch for the buyer alone:\n\n**§743(b) adjustment = buyer's outside basis - buyer's share of inside basis**\n\nNormally the adjustment requires a §754 election. It is **mandatory** without one when the partnership has a **substantial built-in loss** at the time of the transfer: inside basis exceeding the FMV of its property by more than $250,000.\n\n| Step | Kodiak |\n|---|---:|\n| Inside basis | $1,500,000 |\n| FMV | 1,100,000 |\n| Built-in loss (more than $250,000, so mandatory) | $400,000 |\n| Pat's outside basis (price paid) | $275,000 |\n| Pat's share of inside basis (25% × $1,500,000) | 375,000 |\n| §743(b) adjustment | ($100,000) |\n\nThe negative adjustment means Pat's share of the assets' basis falls to $275,000, what he paid, so he cannot deduct loss that arose before he joined. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does a positive §743(b) adjustment help a buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00361.mcq-steps.v1",
+      "id": "MCQ-TCP-00361.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Test for a substantial built-in loss.** $1,500,000 inside basis - $1,100,000 FMV = $400,000. That is more than $250,000, so the adjustment is mandatory even without a §754 election.\n2. **Find Pat's outside basis.** Kodiak has no liabilities, so it is the price paid: $275,000.\n3. **Find Pat's share of inside basis.** 25% × $1,500,000 = $375,000.\n4. **Compute the adjustment.** $275,000 - $375,000 = ($100,000).\n5. **Check the result.** Pat paid 25% × $1,100,000 = $275,000, the FMV of his share, and the adjustment equals his 25% share of the $400,000 built-in loss: 25% × $400,000 = $100,000.\n\nAnswer: ($100,000).\n\nRead the election facts first. \"No §754 election\" does not end the question when inside basis tops FMV by more than $250,000.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a §754 election change this answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00361.mcq-explain-choices": 1,
-    "MCQ-TCP-00361.mcq-concept": 1,
-    "MCQ-TCP-00361.mcq-steps": 1
+    "MCQ-TCP-00361.mcq-explain-choices": 2,
+    "MCQ-TCP-00361.mcq-concept": 2,
+    "MCQ-TCP-00361.mcq-steps": 2
   }
 }

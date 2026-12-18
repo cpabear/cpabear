@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00495",
-  "hash": "3a5d4aed6887",
+  "hash": "699c2073dca8",
   "answers": [
     {
-      "id": "MCQ-TCP-00495.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00495.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $69,000. The magazine advertising nets $40,000, the debt-financed share of the building's net rent is $30,000, the dividends are excluded, and the $1,000 specific deduction comes off once.\n\n**$39,000.** This excludes the rent as rent from real property, leaving only the advertising: $40,000 - $1,000 = $39,000. Income from debt-financed property is taxed in proportion to the debt, even when it would otherwise be excluded.\n\n**$69,000.** This is the answer. Advertising: $90,000 - $50,000 = $40,000. Building: 25% × $200,000 = $50,000 of gross UBTI, less 25% × $80,000 = $20,000 of deductions, for $30,000. UBTI is $40,000 + $30,000 - $1,000 = $69,000.\n\n**$89,000.** This takes 25% of the gross rent but deducts none of the building's expenses: $40,000 + $50,000 - $1,000 = $89,000. The same 25% of the depreciation and mortgage interest is deductible.\n\n**$99,000.** This adds the $30,000 of dividends: $69,000 + $30,000 = $99,000. Dividends on stock bought without debt are passive investment income, excluded from UBTI.\n\nPanda is a nonprofit corporation, so its tax is 21% × $69,000 = $14,490.",
       "followups": [
@@ -12,10 +12,10 @@
         "Is magazine advertising ever a qualified sponsorship payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00495.mcq-concept.v1",
+      "id": "MCQ-TCP-00495.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This review question combines three rules from the unrelated business income sections: what counts as an unrelated business, the passive income exclusions, and the debt-financed property exception to those exclusions.\n\n- **Magazine advertising** is a trade or business, regularly carried on in a monthly magazine, and not related to Panda's purpose, so its net income is UBTI: $90,000 - $50,000 = $40,000.\n- **Rent from real property** is normally excluded, but this building is debt-financed. The debt-financed percentage, average acquisition indebtedness over average adjusted basis, is 25%, so 25% of the rent is gross UBTI and 25% of the depreciation and interest is deductible: 25% × ($200,000 - $80,000) = $30,000.\n- **Dividends** on stock bought without debt are excluded passive income.\n\n| Source | UBTI |\n|---|---:|\n| Magazine advertising | $40,000 |\n| Debt-financed rent | 30,000 |\n| Dividends | 0 |\n| Specific deduction | (1,000) |\n| Total | $69,000 |\n\nThe $1,000 specific deduction is taken once, against the total. Panda is a nonprofit corporation, so the $69,000 is taxed at the corporate rate of 21%. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
       "followups": [
@@ -24,10 +24,10 @@
         "Must Panda file Form 990-T for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00495.mcq-steps.v1",
+      "id": "MCQ-TCP-00495.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the advertising income.** $90,000 - $50,000 = $40,000. Advertising in a monthly magazine is a regularly carried on, unrelated business.\n2. **Apply the debt-financed percentage to the rent.** 25% × $200,000 = $50,000 of gross UBTI.\n3. **Apply it to the building's deductions.** 25% × $80,000 = $20,000.\n4. **Net the building.** $50,000 - $20,000 = $30,000.\n5. **Exclude the dividends.** The stock was bought without debt, so the $30,000 of dividends is passive income outside UBTI.\n6. **Total and subtract the specific deduction.** $40,000 + $30,000 - $1,000 = $69,000.\n\nAnswer: $69,000.\n\nOn the exam, label each line of a mixed table as a business, debt-financed, or passive before adding anything. Each label carries its own rule.",
       "followups": [
@@ -36,12 +36,12 @@
         "Is the specific deduction taken for each activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00495.mcq-explain-choices": 1,
-    "MCQ-TCP-00495.mcq-concept": 1,
-    "MCQ-TCP-00495.mcq-steps": 1
+    "MCQ-TCP-00495.mcq-explain-choices": 2,
+    "MCQ-TCP-00495.mcq-concept": 2,
+    "MCQ-TCP-00495.mcq-steps": 2
   }
 }

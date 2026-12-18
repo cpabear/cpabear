@@ -1,9 +1,9 @@
 {
   "question": "MCQ-FAR-00013",
-  "hash": "aa775a44ff09",
+  "hash": "c2476e686ad3",
   "answers": [
     {
-      "id": "MCQ-FAR-00013.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00013.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"They guide the FASB in setting standards but are not authoritative GAAP.\" The Concepts Statements help a preparer reason through a gap in the Codification, but they never become GAAP.\n\n**They guide the FASB in setting standards but are not authoritative GAAP.** This is the answer. The framework sets out the objectives and concepts the FASB uses to develop standards. When the Codification is silent, Grizzly may consider the Concepts Statements as nonauthoritative guidance, and they can help it reason toward an answer, but they do not carry the weight of a Codification topic.\n\n**They are authoritative GAAP and override any conflicting Codification topic.** This reverses the hierarchy. Apart from SEC rules for registrants, the Codification is the source of authoritative nongovernmental GAAP, and a Concepts Statement never overrides it. The FASB has even removed references to the Concepts Statements from the Codification itself (ASU 2024-02).\n\n**They become authoritative GAAP for transactions that no topic addresses.** This confuses being consulted with becoming authoritative. When no topic applies, Grizzly looks first to authoritative guidance on similar transactions, and only then to nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks. The Concepts Statements stay nonauthoritative even when, as here, they are the best help available.\n\n**They apply only to public business entities that file with the SEC.** The framework underlies all of the FASB's standards, which apply to public and private entities alike. Nothing in it limits it to SEC filers.",
       "followups": [
@@ -12,10 +12,10 @@
         "Are SEC rules authoritative for public companies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-FAR-00013.mcq-concept.v1",
+      "id": "MCQ-FAR-00013.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests where the Concepts Statements sit among the sources of accounting guidance.\n\nThe FASB Conceptual Framework is the set of objectives and fundamental concepts the FASB uses to develop standards, published as Statements of Financial Accounting Concepts. The chapter compares it to a constitution: it does not prescribe rules for specific transactions, but every Codification topic is built on it.\n\nThe rule has two parts:\n\n1. **Concepts Statements are not authoritative GAAP.** The Codification is the authoritative source, along with SEC rules for registrants.\n2. **When the Codification is silent,** an entity first looks for authoritative guidance on similar transactions, and only then considers nonauthoritative sources, such as the Concepts Statements, widely followed industry practice, and textbooks.\n\nEven at that last step, a Concepts Statement helps the entity reason; it does not become GAAP. The FASB underlined the point in ASU 2024-02 by removing references to the Concepts Statements from the Codification.\n\nGrizzly is in exactly the situation where the Concepts Statements matter most: no topic addresses the transaction, and there is nothing similar to borrow from. The controller can use the framework's definitions and recognition criteria to work toward an answer, but the framework stays nonauthoritative. That is why the answer is that the Concepts Statements guide the FASB in setting standards but are not authoritative GAAP. See [The Concepts Statements](/far/introduction-and-conceptual-framework/conceptual-framework#the-concepts-statements).",
       "followups": [
@@ -24,12 +24,12 @@
         "How could the framework help with an unaddressed transaction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-FAR-00013.mcq-explain-choices": 1,
-    "MCQ-FAR-00013.mcq-concept": 1,
+    "MCQ-FAR-00013.mcq-explain-choices": 2,
+    "MCQ-FAR-00013.mcq-concept": 2,
     "MCQ-FAR-00013.mcq-remember": 1
   }
 }

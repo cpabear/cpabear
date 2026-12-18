@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00719",
-  "hash": "1825a035a319",
+  "hash": "1cb4f62a00cc",
   "answers": [
     {
-      "id": "MCQ-TCP-00719.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00719.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $20,000. Selling depreciable property to a corporation Ellis controls makes the equipment's entire gain ordinary under §1239, but land is not depreciable, so its gain stays §1231 gain.\n\n**$0.** This applies §1239 to the land as well. Section 1239 reaches only property that is depreciable in the buyer's hands, and land is not, so the land's $70,000 - $50,000 = $20,000 gain is §1231 gain.\n\n**$20,000.** This is the answer. The equipment's basis is $100,000 - $60,000 = $40,000, so its gain is $110,000 - $40,000 = $70,000. The first $60,000 is §1245 recapture, and because Ellis controls Kodiak (he owns 80%) and Kodiak can depreciate the equipment, §1239 makes the other $10,000 ordinary as well. The land, used in Ellis's business since 2020, produces $20,000 of §1231 gain.\n\n**$30,000.** This applies §1245 alone, leaving the equipment's $70,000 - $60,000 = $10,000 above its depreciation as §1231 gain, plus the land's $20,000. On a sale to a controlled corporation, §1239 makes all of the gain on depreciable property ordinary, not just the part equal to the depreciation.\n\n**$90,000.** This treats both gains as §1231 gain: $70,000 + $20,000. The equipment's gain is ordinary, first as §1245 recapture and then under §1239.\n\nThe sale for cash matters too: with no note, there is no installment question to consider. Ellis reports $70,000 of ordinary income and $20,000 of §1231 gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "Could Ellis use the installment method on the equipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00719.mcq-concept.v1",
+      "id": "MCQ-TCP-00719.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests §1239, which makes gain on a sale of depreciable property to a controlled entity entirely ordinary, and its limit to depreciable property.\n\nIn plain English, an owner who sells appreciated equipment to his own corporation could get capital gain treatment on the appreciation while the corporation, which he controls, depreciates the higher price against ordinary income. Section 1239 shuts that down. When the buyer is a related controlled entity, the whole gain on property the buyer can depreciate is ordinary income, not just the recapture.\n\nWhere it fits in the order of operations: recapture is applied asset by asset, and §1239 is part of that step. It turns the rest of the gain on depreciable property into ordinary income. Property that is not depreciable in the buyer's hands, such as land, is outside it and goes through the normal §1231 analysis.\n\n| Asset | Gain | §1245 recapture | §1239 | §1231 gain |\n|---|---:|---:|---:|---:|\n| Equipment ($110,000 - $40,000) | $70,000 | $60,000 | $10,000 | $0 |\n| Land ($70,000 - $50,000) | 20,000 | 0 | 0 | 20,000 |\n| Total | $90,000 | $60,000 | $10,000 | $20,000 |\n\nEllis owns 80% of Kodiak, which will depreciate the equipment, so §1239 applies to it. The land is not depreciable, so it keeps its §1231 character. That is why the answer is $20,000. See [Putting It Together: The Order of Operations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why doesn't §1239 reach the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00719.mcq-steps.v1",
+      "id": "MCQ-TCP-00719.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Equipment basis.** $100,000 - $60,000 = $40,000.\n2. **Equipment gain.** $110,000 - $40,000 = $70,000.\n3. **§1245 recapture.** The lesser of $70,000 or $60,000 of depreciation: $60,000 ordinary.\n4. **§1239.** Ellis controls Kodiak, and Kodiak will depreciate the equipment, so the remaining $70,000 - $60,000 = $10,000 is ordinary too.\n5. **Land gain.** $70,000 - $50,000 = $20,000. Land is not depreciable, so §1239 does not reach it.\n6. **Classify the land gain.** Business land held since 2020: §1231 gain of $20,000.\n\nAnswer: $20,000.\n\nWhen the buyer is a related entity, sort each asset by one question: can the buyer depreciate it? If yes, the whole gain is ordinary; if no, apply the usual rules.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Kodiak planned to resell the equipment as inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00719.mcq-explain-choices": 1,
-    "MCQ-TCP-00719.mcq-concept": 1,
-    "MCQ-TCP-00719.mcq-steps": 1
+    "MCQ-TCP-00719.mcq-explain-choices": 2,
+    "MCQ-TCP-00719.mcq-concept": 2,
+    "MCQ-TCP-00719.mcq-steps": 2
   }
 }

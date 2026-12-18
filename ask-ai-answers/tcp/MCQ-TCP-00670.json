@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00670",
-  "hash": "61a46938f7a9",
+  "hash": "44b639601052",
   "answers": [
     {
-      "id": "MCQ-TCP-00670.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00670.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0; $30,000. An involuntary conversion is an exception to the related party rule, so Casey's gain stays deferred, and her father recognizes the $30,000 of insurance proceeds he did not reinvest.\n\n**$0; $0.** Casey's part is right, but this defers all of the father's gain by comparing the $290,000 he reinvested with his $140,000 gain. Under §1033, gain is recognized to the extent the $320,000 of proceeds exceeds the cost of the replacement.\n\n**$0; $20,000.** This measures the father's gain from the building's $300,000 value at the exchange: $320,000 - $300,000. In the exchange he took the $180,000 carryover basis of the land he gave up, so his realized gain is $320,000 - $180,000 = $140,000, and the recognized gain is the lesser of that or the $30,000 not reinvested.\n\n**$0; $30,000.** This is the answer. Casey and her father are related, and he disposed of the building within 2 years of the March 2026 exchange, but a disposition by involuntary conversion is an exception, so Casey's $300,000 - $100,000 = $200,000 gain stays deferred. Her father recognizes the lesser of his $140,000 gain or the $320,000 - $290,000 = $30,000 he did not reinvest.\n\n**$200,000; $30,000.** This applies the 2-year related party rule without its exception. A fire is not a disposition that ends Casey's deferral.\n\nHer father defers $140,000 - $30,000 = $110,000, so his basis in the new building is $290,000 - $110,000 = $180,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "What is the father's basis in the replacement building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00670.mcq-concept.v1",
+      "id": "MCQ-TCP-00670.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This review question combines the related party rule for like-kind exchanges with the §1033 computation.\n\n**The related party rule.** Related parties to a like-kind exchange must both keep what they received for 2 years, or the deferred gain is triggered. The rule targets planned cash-outs, so it has exceptions: dispositions after the death of either party, involuntary conversions, and cases where tax avoidance was not a principal purpose. A fire is not a planned sale, so Casey's deferral survives.\n\n**Carryover basis.** In the exchange, the father gave up land with a $180,000 basis and received no boot, so his basis in the building is $180,000, not its $300,000 value.\n\n**Section 1033.** His gain from the fire is recognized to the extent the proceeds are not reinvested.\n\n| | Casey | Her father |\n|---|---|---|\n| Effect of the fire on the 2026 exchange | Exception applies; her $200,000 stays deferred | Same |\n| Realized gain on the fire | None | $320,000 - $180,000 = $140,000 |\n| Proceeds not reinvested | | $320,000 - $290,000 = $30,000 |\n| Recognized | $0 | $30,000 |\n\nSo the answer is $0; $30,000. See [Related Party Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#related-party-exchanges).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the father's 2026 deferred gain get taxed now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00670.mcq-steps.v1",
+      "id": "MCQ-TCP-00670.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Check the related party rule.** A father and daughter are related, and the building left the father's hands in 2027, within 2 years. But the disposition was an involuntary conversion, an exception, so Casey recognizes $0.\n2. **Find the father's basis in the building.** It carries over from his land: $180,000.\n3. **Find his realized gain on the fire.** $320,000 - $180,000 = $140,000.\n4. **Find the proceeds not reinvested.** $320,000 - $290,000 = $30,000.\n5. **Find his recognized gain.** The lesser of $140,000 or $30,000 = $30,000.\n6. **Find what he defers.** $140,000 - $30,000 = $110,000; new building's basis $290,000 - $110,000 = $180,000.\n\nAnswer: $0; $30,000.\n\nBefore computing a §1033 gain on property that came from an earlier exchange, find the basis it took in that exchange. The FMV at the exchange is not its basis.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would the father's death have protected Casey too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00670.mcq-explain-choices": 1,
-    "MCQ-TCP-00670.mcq-concept": 1,
-    "MCQ-TCP-00670.mcq-steps": 1
+    "MCQ-TCP-00670.mcq-explain-choices": 2,
+    "MCQ-TCP-00670.mcq-concept": 2,
+    "MCQ-TCP-00670.mcq-steps": 2
   }
 }

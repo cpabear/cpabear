@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01161",
-  "hash": "4d6e35c555b0",
+  "hash": "698a9accbbb7",
   "answers": [
     {
-      "id": "MCQ-TCP-01161.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01161.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $54,000. Section 1245 makes gain on depreciable personal property ordinary income up to all depreciation taken, whatever the method, bonus depreciation included, computed asset by asset.\n\n**$42,000.** This recaptures the truck's regular MACRS depreciation but treats the computers' $12,000 gain as §1231 gain, as if bonus depreciation escaped recapture. Section 1245 recaptures all depreciation and amortization, and that includes bonus depreciation and §179 expensing.\n\n**$54,000.** This is the answer. The computers were fully expensed, so their basis is $0 and their $12,000 gain is less than the $40,000 of depreciation: all $12,000 is recapture. The truck's basis is $70,000 - $42,000 = $28,000, so its gain is $47,000, of which $42,000 is recapture. $12,000 + $42,000 = $54,000.\n\n**$59,000.** This treats the truck's whole $47,000 gain as ordinary income: $12,000 + $47,000. Recapture stops at the depreciation taken. The $5,000 by which the $75,000 price exceeds the truck's $70,000 cost is §1231 gain.\n\n**$82,000.** This recaptures all of the depreciation on both assets: $40,000 + $42,000. Recapture is the lesser of the gain or the depreciation for each asset, and the computers' gain is only $12,000.\n\n| Asset | Gain | Depreciation | §1245 recapture | §1231 gain |\n|---|---:|---:|---:|---:|\n| Computers | $12,000 | $40,000 | $12,000 | $0 |\n| Delivery truck | 47,000 | 42,000 | 42,000 | 5,000 |\n| Total | | | $54,000 | $5,000 |",
       "followups": [
@@ -12,10 +12,10 @@
         "Where does the truck's $5,000 §1231 gain go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01161.mcq-concept.v1",
+      "id": "MCQ-TCP-01161.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the §1245 recapture rule.\n\nThe idea: depreciation reduces ordinary income while an asset is used. If the asset is then sold at a gain, that gain exists largely because of the depreciation, so taxing it as capital gain would turn ordinary deductions into lightly taxed gain. Section 1245 prevents that.\n\nThe rule: gain on §1245 property, mainly tangible personal property used in a business and amortizable §197 intangibles, is ordinary income to the extent of **all** depreciation and amortization taken.\n\n§1245 ordinary income = the lesser of the gain or the total depreciation taken.\n\nAny gain above total depreciation is §1231 gain. Recapture applies whatever the method, including bonus depreciation and §179 expensing, which matters often now that 100% bonus depreciation is permanent for property acquired after January 19, 2025.\n\nApplied to Bear: the computers were fully expensed, so their entire $12,000 gain is recapture. The truck's $47,000 gain is recapture up to its $42,000 of depreciation, and the other $5,000, the excess of the price over its cost, is §1231 gain. Total §1245 ordinary income is $54,000.\n\nSee [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule) under Section 1245 Depreciation Recapture.",
       "followups": [
@@ -24,10 +24,10 @@
         "Why is a building not §1245 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01161.mcq-steps.v1",
+      "id": "MCQ-TCP-01161.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Computers: find the basis.** $40,000 cost - $40,000 bonus depreciation = $0.\n2. **Computers: find the gain.** $12,000 - $0 = $12,000.\n3. **Computers: recapture.** Lesser of the $12,000 gain or $40,000 of depreciation = $12,000.\n4. **Truck: find the basis.** $70,000 - $42,000 = $28,000.\n5. **Truck: find the gain.** $75,000 - $28,000 = $47,000.\n6. **Truck: recapture.** Lesser of the $47,000 gain or $42,000 of depreciation = $42,000. The other $5,000 is §1231 gain.\n7. **Add the recapture.** $12,000 + $42,000 = $54,000.\n\nThe answer is $54,000. On the exam, compute recapture one asset at a time, as the lesser of that asset's gain or its depreciation.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a loss on the computers reduce the truck's recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01161.mcq-explain-choices": 1,
-    "MCQ-TCP-01161.mcq-concept": 1,
-    "MCQ-TCP-01161.mcq-steps": 1
+    "MCQ-TCP-01161.mcq-explain-choices": 2,
+    "MCQ-TCP-01161.mcq-concept": 2,
+    "MCQ-TCP-01161.mcq-steps": 2
   }
 }

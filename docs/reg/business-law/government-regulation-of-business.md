@@ -315,7 +315,7 @@ Individuals no longer face a federal penalty for going without coverage. The ind
 
 <MultipleChoice id="MCQ-REG-00182">
 
-Bear Co. is an applicable large employer with 100 full-time employees throughout 2026. It offers all of them health coverage that provides minimum value, but the coverage is unaffordable for 15 lower-paid full-time employees. Five of those 15 decline Bear's coverage, buy coverage on an exchange, and receive a premium tax credit for all 12 months. For 2026, the annual §4980H(a) amount for offering no coverage is \$3,340 per full-time employee, and the §4980H(b) amount for unaffordable coverage is \$5,010 per employee. What is Bear's employer shared responsibility payment for 2026?
+Bear Co. is an applicable large employer with 100 full-time employees throughout 2026. It offers all of them health coverage that provides minimum value, but the coverage is unaffordable for 15 lower-paid full-time employees. Five of those 15 decline Bear's coverage, buy coverage on an exchange, and receive a premium tax credit for all 12 months. For 2026, the annual payment amount for offering no coverage is \$3,340 per full-time employee, and the annual payment amount for unaffordable coverage is \$5,010 per employee. What is Bear's employer shared responsibility payment for 2026?
 
 - [o] \$25,050
   > Bear offered coverage, so only the unaffordable-coverage payment applies, for each employee who received a credit: 5 × \$5,010. That is less than the no-offer amount, which caps it.
@@ -610,7 +610,7 @@ Dee controls how, when, and where she works, so she is an independent contractor
 
 <MultipleChoice id="MCQ-REG-00194">
 
-Panda Industries is an applicable large employer with 80 full-time employees throughout 2026. It offers minimum essential coverage to 70 of them and their dependents, but not to the other 10. Four of those 10 buy coverage on an exchange and receive a premium tax credit for all 12 months. For 2026, the annual §4980H(a) amount for not offering coverage is \$3,340 per full-time employee, and the §4980H(b) amount for unaffordable coverage is \$5,010 per employee. What is Panda's employer shared responsibility payment for 2026?
+Panda Industries is an applicable large employer with 80 full-time employees throughout 2026. It offers minimum essential coverage to 70 of them and their dependents, but not to the other 10. Four of those 10 buy coverage on an exchange and receive a premium tax credit for all 12 months. For 2026, the annual payment amount for not offering coverage is \$3,340 per full-time employee, and the annual payment amount for unaffordable coverage is \$5,010 per employee. What is Panda's employer shared responsibility payment for 2026?
 
 - \$0
   > This treats an offer to most employees as enough. An employer must offer coverage to at least 95% of its full-time employees to avoid the no-offer payment, and Panda offered it to 87.5%.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00745",
-  "hash": "f845f7707958",
+  "hash": "ae2cba8fc063",
   "answers": [
     {
-      "id": "MCQ-TCP-00745.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00745.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $70,000. When an individual reports a building's gain on the installment method, the unrecaptured §1250 gain comes out first, and $50,000 of it was already reported in 2025.\n\n**$0.** This reports the lower-rate gain first, as if the 25% layer waited until the end. The unrecaptured §1250 gain is taken into account first, and $120,000 - $50,000 = $70,000 of it is left for 2026.\n\n**$40,000.** This splits the 2026 gain pro rata: $120,000 ÷ $300,000 = 40% of each year's gain, so 40% × $100,000. Installment gain is not split that way; it is all unrecaptured §1250 gain until the whole $120,000 has been reported.\n\n**$70,000.** This is the answer. The gain is $600,000 - $300,000 = $300,000, a gross profit percentage of 50%. The 2025 payment brought 50% × $100,000 = $50,000, all of it 25% gain. The 2026 payment brings 50% × $200,000 = $100,000: the first $70,000 finishes the $120,000 layer, and the other $30,000 is taxed at 0%, 15%, or 20%.\n\n**$100,000.** This treats all of the 2026 gain as unrecaptured §1250 gain. Only $70,000 of the $120,000 layer remains after 2025.\n\nThe building stands on leased land, so there is no land to split out of the price, and straight-line depreciation means there is no §1250 recapture to recognize up front.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why doesn't Form 6252 show the 25% layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00745.mcq-concept.v1",
+      "id": "MCQ-TCP-00745.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how unrecaptured §1250 gain is spread over an installment sale.\n\nFor an individual, the part of a building's gain that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at up to 25%. On an installment sale, the question is which payments carry it, and the regulations (Reg. §1.453-12) answer: the first ones. Each year's installment gain is unrecaptured §1250 gain until the whole amount computed for the sale has been reported, and only then is gain taxed at 0%, 15%, or 20%.\n\n| Year | Principal | Gain at 50% | Up to 25% | Lower rates |\n|---|---:|---:|---:|---:|\n| 2025 | $100,000 | $50,000 | $50,000 | $0 |\n| 2026 | 200,000 | 100,000 | 70,000 | 30,000 |\n| 2027 | 300,000 | 150,000 | 0 | 150,000 |\n| Total | $600,000 | $300,000 | $120,000 | $180,000 |\n\nThe gross profit percentage is $300,000 ÷ $600,000 = 50%, and the 25% layer is the $120,000 of depreciation, less than the $300,000 gain. Form 6252 shows the gain but not the layer, so the reviewer carries the remaining 25% gain from year to year in the workpapers. Each year the 25% gain is still limited to that year's net §1231 gain and reduced first by any lookback, and Emerson has neither issue.\n\nAfter 2025, $70,000 of the layer remains, and 2026's $100,000 gain uses it up. The answer is $70,000. See [Unrecaptured §1250 Gain Comes Out First](/tcp/property-transactions/how-to-review-asset-disposition-schedules#unrecaptured-1250-gain-comes-out-first).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does the lookback interact with installment gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00745.mcq-steps.v1",
+      "id": "MCQ-TCP-00745.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the gain.** $600,000 - $300,000 = $300,000. With straight-line depreciation, there is no §1250 recapture up front.\n2. **Compute the gross profit percentage.** $300,000 ÷ $600,000 = 50%.\n3. **Find the 25% layer.** Lesser of the $300,000 gain or the $120,000 of depreciation: $120,000.\n4. **Report 2025.** 50% × $100,000 = $50,000, all of it 25% gain. Layer remaining: $120,000 - $50,000 = $70,000.\n5. **Report 2026.** 50% × $200,000 = $100,000 of gain.\n6. **Apply the layer first.** The first $70,000 of the 2026 gain is unrecaptured §1250 gain; the other $100,000 - $70,000 = $30,000 is taxed at lower rates.\n7. **Check the limits.** No other §1231 transactions and no prior losses, so neither the net §1231 limit nor the lookback cuts it.\n\nAnswer: $70,000.\n\nKeep a running balance of the 25% layer, year by year, the way the reviewer's workpapers do. Each year's question is how much of the layer is left.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the interest Emerson received affect the layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00745.mcq-explain-choices": 1,
-    "MCQ-TCP-00745.mcq-concept": 1,
-    "MCQ-TCP-00745.mcq-steps": 1
+    "MCQ-TCP-00745.mcq-explain-choices": 2,
+    "MCQ-TCP-00745.mcq-concept": 2,
+    "MCQ-TCP-00745.mcq-steps": 2
   }
 }

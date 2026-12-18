@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00645",
-  "hash": "4b5e4bc5bfbf",
+  "hash": "fcadad0fd8eb",
   "answers": [
     {
-      "id": "MCQ-TCP-00645.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00645.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is an unrelated titleholder that buys and holds the building until the warehouse sells 4 months later. That arrangement fits the reverse exchange safe harbor.\n\n**Polar buys the building itself and sells the warehouse 3 months later.** Polar would own both properties at once. A purchase followed by a separate sale is not an exchange, so the gain on the warehouse is taxable. The deferred exchange rules cannot help either, because they assume the relinquished property goes first.\n\n**Polar's wholly owned subsidiary holds the building until the warehouse sells.** The 3-month timing is fine, but the exchange accommodation titleholder must be independent: not Polar, its agent, or a related party. A wholly owned subsidiary is related to Polar, so the arrangement falls outside the safe harbor.\n\n**An unrelated titleholder holds the building until the warehouse sells 8 months later.** The titleholder is independent, but the warehouse must be sold and the building transferred to Polar within 180 days after the titleholder acquires it. Eight months is well past 180 days.\n\n**An unrelated titleholder holds the building until the warehouse sells 4 months later.** This is the answer. An independent titleholder parks the building, Polar identifies the warehouse within 45 days, and 4 months is within the 180 days. Typically a qualified intermediary takes the warehouse's sale proceeds and uses them to acquire the parked building from the titleholder for Polar, so Polar has exchanged one property for the other.",
       "followups": [
@@ -12,10 +12,10 @@
         "When must the parking agreement be signed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00645.mcq-concept.v1",
+      "id": "MCQ-TCP-00645.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the reverse exchange, used when the replacement property has to be bought before the old property sells.\n\nIf Polar simply buys the new building and later sells the warehouse, it has made a purchase and a separate sale, not an exchange, and the gain on the warehouse is taxed. A reverse exchange solves this by having someone else hold title to the new building for a while.\n\nUnder the IRS safe harbor (Rev. Proc. 2000-37):\n\n- An **exchange accommodation titleholder (EAT)** acquires the replacement property and parks it under a written agreement with the taxpayer, signed within 5 business days after the purchase.\n- The EAT must be independent: not the taxpayer, its agent, or a related party.\n- Within **45 days** after the EAT acquires the property, the taxpayer identifies in writing the property it will give up.\n- Within **180 days**, the relinquished property is sold and the EAT transfers the parked property to the taxpayer.\n\n| | Deferred exchange | Reverse exchange |\n|---|---|---|\n| What goes first | The relinquished property | The replacement property |\n| Held in between | Cash, by a qualified intermediary | The replacement, by an EAT |\n| Identified within 45 days | The replacement | The property to give up |\n| Clocks start | At the transfer | When the EAT acquires |\n\nOnly the unrelated titleholder whose holding ends in 4 months meets both the independence rule and the 180-day limit. See [Reverse Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#reverse-exchanges).",
       "followups": [
@@ -24,12 +24,12 @@
         "What happens if the warehouse never sells in time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00645.mcq-explain-choices": 1,
-    "MCQ-TCP-00645.mcq-concept": 1,
+    "MCQ-TCP-00645.mcq-explain-choices": 2,
+    "MCQ-TCP-00645.mcq-concept": 2,
     "MCQ-TCP-00645.mcq-remember": 1
   }
 }

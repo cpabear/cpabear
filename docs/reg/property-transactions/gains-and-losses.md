@@ -217,7 +217,7 @@ Gain on **qualified small business stock** held by an individual may be partly o
 
 <MultipleChoice id="MCQ-REG-00294">
 
-In August 2025, Pat paid \$100,000 for stock issued directly to her by a qualified small business corporation. In October 2029, she sells all of the stock for \$500,000. Her gain is well under the per-issuer cap, and her other taxable income for 2029 is \$180,000. What amount of Pat's gain is excluded from gross income under §1202?
+In August 2025, Pat paid \$100,000 for stock issued directly to her by a qualified small business corporation. In October 2029, she sells all of the stock for \$500,000. Her gain is well under the per-issuer cap, and her other taxable income for 2029 is \$180,000. What amount of Pat's gain is excluded from gross income under Section 1202?
 
 - \$0
   > This applies the rule for stock acquired before July 5, 2025, which requires a holding period of more than 5 years. Pat's stock was acquired after July 4, 2025, so the tiered exclusion applies.
@@ -267,7 +267,7 @@ Priya, an individual, has the following capital gains and losses for the current
 |---|---:|
 | Short-term capital gain on stock | \$8,000 |
 | Long-term gain on collectible coins | 20,000 |
-| Unrecaptured §1250 gain on a rental building | 15,000 |
+| Unrecaptured Section 1250 gain on a rental building | 15,000 |
 | Long-term capital loss on stock held 3 years | (30,000) |
 
 What amounts of her net gain are taxed at maximum rates of 25% and 28%, respectively?
@@ -384,7 +384,7 @@ Under §165(g), a security that becomes wholly worthless is treated as sold for 
 
 <MultipleChoice id="MCQ-REG-00299">
 
-In 2022, Leo paid \$150,000 for newly issued common stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under §1244. In 2026, Leo sells all of the stock to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return for 2026 and have no other capital gains or losses. What total amount of loss on the stock may they deduct against their other income for 2026?
+In 2022, Leo paid \$150,000 for newly issued common stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under Section 1244. In 2026, Leo sells all of the stock to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return for 2026 and have no other capital gains or losses. What total amount of loss on the stock may they deduct against their other income for 2026?
 
 - \$3,000
   > This treats the whole \$130,000 loss as a capital loss subject to the \$3,000 limit. Section 1244 makes up to \$100,000 of it an ordinary loss on a joint return.
@@ -661,7 +661,7 @@ Rosa, who is single and in the highest tax bracket, sells four assets during the
   > Coins are collectibles, but these were held one year or less, so the gain is short-term and taxed at ordinary rates, up to 37% for Rosa.
 - Gain on stock fund shares held for 3 years
   > Long-term gain on stock and mutual fund shares falls in the 0/15/20% group. Rosa's top rate on it is 20%.
-- Unrecaptured §1250 gain on a rental house held for 6 years
+- Unrecaptured Section 1250 gain on a rental house held for 6 years
   > Gain on real estate that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at a maximum rate of 25%.
 - [o] Gain on rare stamps held for 2 years
   > Stamps are collectibles, and a long-term gain on collectibles is taxed at a maximum rate of 28%.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00623",
-  "hash": "98007b55c5ba",
+  "hash": "169a187d06ea",
   "answers": [
     {
-      "id": "MCQ-TCP-00623.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00623.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $30,000. In a liquidating distribution of only cash and inventory, the inventory cannot take more than Kodiak's basis, so the outside basis left over has nowhere to go and becomes a capital loss.\n\n**$0.** This gives the inventory all of Alex's remaining $50,000 of basis, the way other property such as land would absorb it in a liquidation. Inventory and unrealized receivables take the partnership's basis, never more, so the inventory takes only $20,000.\n\n**$25,000.** This subtracts the inventory's $25,000 FMV: $80,000 - $30,000 - $25,000 = $25,000. A distributed asset reduces outside basis by the basis it takes, not by its value. Alex takes Kodiak's $20,000 basis in the inventory.\n\n**$30,000.** This is the answer. The cash reduces Alex's basis to $80,000 - $30,000 = $50,000. The inventory takes Kodiak's $20,000 basis, leaving $50,000 - $20,000 = $30,000. Alex received only cash and inventory, so no other property can absorb that basis, and he recognizes it as a capital loss.\n\n**$50,000.** This subtracts only the cash: $80,000 - $30,000 = $50,000. The inventory is part of the distribution, and its $20,000 carryover basis uses up part of Alex's outside basis.\n\nThe inventory's $25,000 FMV matters later, not now: because it keeps its $20,000 basis, Alex will have $5,000 of ordinary income if he sells it for $25,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the cash had been $90,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00623.mcq-concept.v1",
+      "id": "MCQ-TCP-00623.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the ordering rules for a **liquidating distribution**, and the one case in which a partner recognizes a loss.\n\nIn plain English, a liquidating distribution ends the partner's interest, so his whole outside basis has to go somewhere: to the cash, to the property, or, failing that, to a gain or loss. Cash and the ordinary-income assets (receivables and inventory) have fixed bases. Other property, such as land or equipment, is flexible and soaks up whatever basis is left. With no flexible property in the distribution, leftover basis becomes a loss.\n\nThe order:\n\n1. **Cash** reduces outside basis first. Cash above basis is gain.\n2. **Unrealized receivables and inventory** take the partnership's basis, never more.\n3. **Other property** takes whatever basis is left, even above the partnership's basis.\n4. If no other property is distributed, any basis still left is a **capital loss**.\n\n| Alex's liquidation | Outside basis |\n|---|---:|\n| Before the distribution | $80,000 |\n| Cash | (30,000) |\n| Inventory, at Kodiak's basis | (20,000) |\n| Left, with no other property to absorb it | $30,000 |\n\nThat $30,000 is Alex's capital loss. Had Kodiak also distributed a parcel of land, the land would have taken the $30,000 as its basis and Alex would have recognized no loss. See [Contributions, Distributions, and Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#contributions-distributions-and-sales).",
       "followups": [
@@ -24,10 +24,10 @@
         "How is gain on the distributed inventory characterized later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00623.mcq-steps.v1",
+      "id": "MCQ-TCP-00623.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Confirm the type of distribution.** It liquidates Alex's entire interest, and §751(b) does not apply.\n2. **Apply the cash.** $80,000 - $30,000 = $50,000. No gain, since the cash is less than basis.\n3. **Apply the inventory at Kodiak's basis.** $50,000 - $20,000 = $30,000.\n4. **Look for other property.** None was distributed, so nothing can absorb the $30,000.\n5. **Recognize the leftover as a loss.** Alex has a $30,000 capital loss.\n\nAnswer: $30,000.\n\nOn a liquidation question, check the list of distributed items before computing anything. A loss is possible only when the list is cash, receivables, and inventory alone.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Alex later sells the inventory for $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00623.mcq-explain-choices": 1,
-    "MCQ-TCP-00623.mcq-concept": 1,
-    "MCQ-TCP-00623.mcq-steps": 1
+    "MCQ-TCP-00623.mcq-explain-choices": 2,
+    "MCQ-TCP-00623.mcq-concept": 2,
+    "MCQ-TCP-00623.mcq-steps": 2
   }
 }

@@ -236,7 +236,7 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 
 <MultipleChoice id="MCQ-REG-00088">
 
-Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be structured to defer the gain, and the CPA answers in a letter of tax advice. The CPA later prepares Grizzly's federal return reporting the sale. Which of the following is most likely protected by the federally authorized tax practitioner privilege under §7525?
+Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be structured to defer the gain, and the CPA answers in a letter of tax advice. The CPA later prepares Grizzly's federal return reporting the sale. Which of the following is most likely protected by the federally authorized tax practitioner privilege?
 
 - [o] The CPA's letter, requested by the IRS in a civil examination
   > Tax advice from a CPA is protected in a noncriminal tax matter before the IRS to the same extent as advice from an attorney.
@@ -322,7 +322,7 @@ The IRS is examining Polar Co.'s current-year return and serves a summons on Pol
   > Owning the working papers does not let the CPA keep them from the IRS. A summons reaches records held by anyone with information relevant to a tax liability.
 - The auditor may refuse, because the AICPA Code bars disclosure without Polar's consent
   > The AICPA Code lets a member comply with a valid subpoena or summons without the client's consent.
-- The auditor may refuse, because §7525 protects all of a CPA's work for a client in a civil examination
+- The auditor may refuse, because the tax practitioner privilege protects all of a CPA's work for a client in a civil examination
   > Section 7525 protects tax advice given to a client, not everything a CPA prepares. An auditor's workpapers supporting the financial statements are not that kind of advice.
 
 The IRS may summon records and testimony from anyone holding information relevant to a tax liability, including the taxpayer's auditor. In *United States v. Arthur Young & Co.* (1984), the Supreme Court held that no work-product privilege protects an independent auditor's tax accrual workpapers. The auditor's ownership of the workpapers does not matter, and the AICPA Code's confidentiality rule yields to a valid summons. That the workpapers point to Polar's most uncertain positions is not a ground for refusing.
@@ -339,7 +339,7 @@ The IRS is investigating whether Derek, a sole proprietor, underreported his inc
   > In *Couch v. United States*, the Supreme Court held that a taxpayer cannot use the Fifth Amendment to stop the IRS from summoning records the taxpayer gave an accountant.
 - The CPA must produce them, but only after the government charges Derek with a crime
   > A summons does not depend on a criminal charge. The IRS may summon records relevant to a tax liability while it investigates.
-- The CPA may refuse, because records given to a CPA are covered by the §7525 privilege
+- The CPA may refuse, because records given to a CPA are covered by the tax practitioner privilege
   > Section 7525 protects tax advice in noncriminal matters. Bank statements and sales records gathered to prepare returns are not advice.
 
 The Fifth Amendment privilege against self-incrimination is personal: it protects a person from being compelled to testify against himself, not documents in someone else's hands. In *Couch v. United States* (1973), the Supreme Court held that a taxpayer could not invoke it to block an IRS summons to the accountant who held the taxpayer's records. A summons to Derek's CPA compels nothing from Derek, and §7525 does not cover records gathered to prepare a return, so the CPA must produce them.
@@ -436,7 +436,7 @@ Working papers a CPA prepares during an engagement belong to the CPA, not the cl
 
 <MultipleChoice id="MCQ-REG-00097">
 
-During a civil IRS examination of Bear Co.'s current-year return, the IRS asks for four written communications from Bear's CPA to Bear. Which of them is **not** protected by the federally authorized tax practitioner privilege under §7525?
+During a civil IRS examination of Bear Co.'s current-year return, the IRS asks for four written communications from Bear's CPA to Bear. Which of them is **not** protected by the federally authorized tax practitioner privilege?
 
 - A memo advising Bear whether a payment to a supplier was deductible
   > This is tax advice from a CPA in a noncriminal matter before the IRS, which §7525 protects.

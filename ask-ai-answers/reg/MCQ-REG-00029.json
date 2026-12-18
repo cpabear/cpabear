@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00029",
-  "hash": "c774e0973738",
+  "hash": "804eec6cb3e0",
   "answers": [
     {
-      "id": "MCQ-REG-00029.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00029.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $10,000. Section 6713 imposes a civil penalty of $250 for each unauthorized disclosure or use of return information, up to $10,000 a year. Taylor's 60 disclosures come to 60 × $250 = $15,000, and the annual cap cuts that to $10,000.\n\n**$1,000.** This is the maximum fine for the separate misdemeanor under §7216, which punishes knowing or reckless disclosure with a fine of up to $1,000, up to 1 year in prison, or both. The question asks about the civil penalty under §6713.\n\n**$10,000.** This is the answer. Each client's information was one disclosure, made without written consent, so the penalty starts at $250 per disclosure. The $10,000 cap for the year applies because 60 × $250 = $15,000 exceeds it.\n\n**$11,000.** This adds the $1,000 criminal fine under §7216 to the $10,000 civil cap. The criminal penalty is a separate matter, decided in a prosecution, and it is not part of the §6713 amount.\n\n**$15,000.** This charges $250 for each of the 60 disclosures, 60 × $250 = $15,000, but skips the $10,000 annual cap.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would written client consent have avoided the penalty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00029.mcq-concept.v1",
+      "id": "MCQ-REG-00029.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the penalties for disclosing or using a client's return information without consent. In plain English, what a client tells a preparer for the return stays with the return. A preparer who shares or sells it without the client's written consent faces a civil penalty, and possibly a crime.\n\n| | §6713 | §7216 |\n|---|---|---|\n| Kind | Civil penalty | Crime: a misdemeanor |\n| Conduct | Disclosing or using return information without consent | Knowing or reckless disclosure |\n| Amount | $250 per disclosure, up to $10,000 a year | A fine of up to $1,000, up to 1 year in prison, or both |\n\nThe two are separate. A civil penalty is computed on its own, with its own cap, and the criminal fine is not added to it.\n\nTaylor sold 60 clients' names, incomes, and refunds, one disclosure each, with no written consent. The civil penalty would be 60 × $250 = $15,000, but §6713 caps it at $10,000 for the year. She may also face prosecution under §7216, but that does not change the §6713 amount. See [Other Penalties](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#other-penalties).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does the §7216 crime compare with §7206(2)?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00029.mcq-steps.v1",
+      "id": "MCQ-REG-00029.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Identify the penalty.** The question asks for the civil penalty, so use §6713, not the §7216 crime.\n2. **Count the disclosures.** One disclosure for each of 60 clients: 60 disclosures, all without written consent.\n3. **Multiply by the per-disclosure amount.** 60 × $250 = $15,000.\n4. **Apply the annual cap.** §6713 limits the penalty to $10,000 a year, and $15,000 exceeds it, so the penalty is $10,000.\n5. **Leave out the criminal fine.** The §7216 fine of up to $1,000 belongs to a separate prosecution and is not added.\n\nOn the exam, the cap binds once there are more than 40 disclosures in a year, since $10,000 / $250 = 40. Check the count against 40 before you settle on a product.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does using the data herself, without selling it, count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00029.mcq-explain-choices": 1,
-    "MCQ-REG-00029.mcq-concept": 1,
-    "MCQ-REG-00029.mcq-steps": 1
+    "MCQ-REG-00029.mcq-explain-choices": 2,
+    "MCQ-REG-00029.mcq-concept": 2,
+    "MCQ-REG-00029.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00291",
-  "hash": "0d04def5433a",
+  "hash": "5906866e7c54",
   "answers": [
     {
-      "id": "MCQ-TCP-00291.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00291.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $8,000. The group nets capital gains and losses across all members: $20,000 - $50,000 = a $30,000 consolidated net capital loss. It cannot reduce the $600,000 of ordinary income, so it is carried back 3 years, earliest year first: 2023 absorbs $12,000, 2024 absorbs $10,000, and 2025 has no gain to absorb any. $30,000 - $12,000 - $10,000 = $8,000 carries forward.\n\n**$0.** This deducts the $8,000 left after the carrybacks against 2026 ordinary income. A consolidated net capital loss cannot offset ordinary income.\n\n**$8,000.** This is the answer. The $8,000 carries forward 5 years, to 2027 through 2031, as a short-term capital loss.\n\n**$20,000.** This carries the loss back only two years, to 2024 and 2025: $30,000 - $10,000 - $0 = $20,000. A corporation's net capital loss carries back three years, starting with 2023.\n\n**$30,000.** This carries the whole loss forward, as for an NOL arising after 2017. A corporation's net capital loss is still carried back 3 years first.\n\nThe $600,000 of ordinary income is there to tempt a deduction; the capital loss limit keeps the loss away from it.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why does the carryforward become short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00291.mcq-concept.v1",
+      "id": "MCQ-TCP-00291.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how a consolidated net capital loss is used.\n\nThe idea: capital losses can offset only capital gains. The group nets all members' capital gains and losses together, and if the result is a loss, it does not touch ordinary income. Instead, it moves to other years that had capital gains: first back, then forward.\n\nThe rules:\n\n- All members' capital gains and losses, plus any net §1231 gain, are netted.\n- A consolidated net capital loss cannot offset ordinary income.\n- It carries back 3 years, earliest year first, and forward 5 years as a short-term capital loss.\n- In each earlier year, it is absorbed only up to that year's capital gain net income.\n\n| Year | Capital gain net income | Loss absorbed | Loss remaining |\n|---|---:|---:|---:|\n| 2026 net capital loss | | | $30,000 |\n| 2023 | $12,000 | $12,000 | 18,000 |\n| 2024 | 10,000 | 10,000 | 8,000 |\n| 2025 | 0 | 0 | 8,000 |\n\nThe $8,000 carries forward to 2027 through 2031. Note the contrast with NOLs: a post-2017 NOL cannot be carried back at all, but a corporation's net capital loss is still carried back first. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
       "followups": [
@@ -24,10 +24,10 @@
         "Would the result differ if each member filed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00291.mcq-steps.v1",
+      "id": "MCQ-TCP-00291.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Net the group's capital items.** Cub Supply's $20,000 gain - Bear Co.'s $50,000 loss = a $30,000 consolidated net capital loss. Kodiak Realty has none.\n2. **Keep it away from ordinary income.** The $600,000 of ordinary income is untouched.\n3. **Carry back to the earliest year.** 2023: $12,000 of capital gain net income absorbs $12,000. Remaining: $30,000 - $12,000 = $18,000.\n4. **Go to the next year.** 2024: $10,000 absorbs $10,000. Remaining: $18,000 - $10,000 = $8,000.\n5. **Finish the carryback period.** 2025: $0 absorbs nothing. Remaining: $8,000.\n6. **Carry forward.** $8,000 to 2027, usable through 2031, as a short-term capital loss.\n\nThe answer is $8,000.\n\nOn the exam, start with the earliest carryback year, and in each year stop at that year's capital gain net income.",
       "followups": [
@@ -36,12 +36,12 @@
         "Could a member's departure take part of the carryover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00291.mcq-explain-choices": 1,
-    "MCQ-TCP-00291.mcq-concept": 1,
-    "MCQ-TCP-00291.mcq-steps": 1
+    "MCQ-TCP-00291.mcq-explain-choices": 2,
+    "MCQ-TCP-00291.mcq-concept": 2,
+    "MCQ-TCP-00291.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00711",
-  "hash": "73c86713cf18",
+  "hash": "d2fac85d264e",
   "answers": [
     {
-      "id": "MCQ-TCP-00711.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00711.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the gain is recognized in 2027, and the tax is paid over four years. The §1062 election defers payment of the tax, not recognition of the gain.\n\n**Recognized in 2027, tax paid over four years.** This is the answer. Jordan's sale qualifies: the buyer is a qualified farmer, the land was leased to farmers for substantially all of the 10 years before the sale (Jordan leased it for 15), and the deed carries a 10-year covenant restricting it to farming. The election lets Jordan pay the net income tax on the $1,500,000 - $500,000 = $1,000,000 gain in four equal annual installments, while the whole gain is recognized in 2027.\n\n**Recognized in 2027, all tax due with that return.** This is the result without the election. Jordan made the §1062 election, which spreads the tax payments over four years.\n\n**One-fourth of the gain recognized each year from 2027 through 2030.** This spreads the gain itself, the way the §453 installment method would. The election spreads only the payment of the tax; the whole gain is recognized in the year of sale. And the buyer paid in cash, so the installment method could not apply anyway.\n\n**Excluded if the land is used for farming for 10 more years.** This treats the farming covenant as a condition for an exclusion. The covenant is a requirement for the election, which only defers payment of the tax. Nothing in the election excludes any gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Jordan had farmed the land only five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00711.mcq-concept.v1",
+      "id": "MCQ-TCP-00711.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §1062 election for sales of farmland to farmers, and how it differs from the installment method.\n\nIn plain English, OBBBA gave sellers of farmland a way to soften the tax bill when they sell to someone who will keep farming. The seller still reports the gain in the year of sale, but can pay the tax on it in four equal annual installments instead of all at once.\n\nThe rules the chapter gives:\n\n1. The election is for sales of **qualified farmland to a qualified farmer** in tax years beginning after July 4, 2025.\n2. The land must have been farmed, or leased to a farmer, for substantially all of the 10 years before the sale.\n3. It must carry a **10-year covenant** restricting it to farming.\n4. The seller may pay the net income tax on the gain in **four equal annual installments**.\n5. The election defers **payment of the tax**, not recognition of the gain, so it is not the §453 installment method.\n\n| | §453 installment method | §1062 election |\n|---|---|---|\n| What is spread out | Recognition of the gain | Payment of the tax |\n| Depends on | Payments received after the year of sale | Qualified farmland sold to a qualified farmer |\n| Jordan's cash sale | Not available | Available |\n\nJordan's $1,000,000 gain is recognized in 2027, and the tax on it is paid over four years. See [Farmland Sold to Farmers (§1062)](/tcp/property-transactions/gains-and-losses-on-asset-disposition#farmland-sold-to-farmers-1062).",
       "followups": [
@@ -24,12 +24,12 @@
         "Which tax years does the §1062 election cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00711.mcq-explain-choices": 1,
-    "MCQ-TCP-00711.mcq-concept": 1,
+    "MCQ-TCP-00711.mcq-explain-choices": 2,
+    "MCQ-TCP-00711.mcq-concept": 2,
     "MCQ-TCP-00711.mcq-remember": 1
   }
 }

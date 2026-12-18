@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01057",
-  "hash": "ff3033443d84",
+  "hash": "957e9ec86031",
   "answers": [
     {
-      "id": "MCQ-TCP-01057.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01057.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $337,500. When an excess benefit is not corrected within the taxable period, the disqualified person owes both the 25% initial tax and the 200% additional tax, each figured on the excess benefit.\n\nThe excess benefit is the pay above what comparable organizations pay: $450,000 - $300,000 = $150,000.\n\n**$37,500.** This is the initial tax alone, 25% × $150,000. It would be the whole answer if the chief executive had corrected the excess by repaying it within the taxable period. Without the correction, the additional tax applies too.\n\n**$112,500.** This applies the 200% rate to the initial tax instead of the excess benefit: $37,500 + 200% × $37,500. Both taxes use the same base, the $150,000 excess benefit.\n\n**$300,000.** This is the additional tax alone, 200% × $150,000. The additional tax is imposed on top of the initial tax, not in its place.\n\n**$337,500.** This is the answer: $37,500 + $300,000.\n\n| Tax | Base | Rate | Amount |\n|---|---:|---:|---:|\n| Initial tax on the chief executive | $150,000 | 25% | $37,500 |\n| Additional tax, not corrected | 150,000 | 200% | 300,000 |\n| Total | | | $337,500 |\n\nTwo other points. No organization manager is taxed here, because the board did not know the pay was excessive; a manager who knowingly approved it would owe 10% of the excess benefit, up to $20,000 per transaction. And Panda itself owes nothing and keeps its exemption: intermediate sanctions fall on the insiders.",
       "followups": [
@@ -12,10 +12,10 @@
         "What would a manager owe for knowingly approving the pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01057.mcq-concept.v1",
+      "id": "MCQ-TCP-01057.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the intermediate sanctions of §4958, the excise taxes on excess benefit transactions.\n\nThe idea: revoking a charity's exemption for overpaying an insider would punish the charity and the people it serves. So the Code taxes the insider who received the excess instead, and taxes much more heavily if the insider keeps it.\n\nThe rule: when a public charity, or a §501(c)(4) social welfare organization, gives a disqualified person an economic benefit that exceeds the value it receives in return, the difference is an excess benefit. The disqualified person owes an initial tax of 25% of it. If the excess is not corrected within the taxable period, an additional tax of 200% of it applies. An organization manager who knowingly approved the transaction owes 10%, up to $20,000 per transaction.\n\nApplied to Panda's chief executive: the pay exceeds what comparable organizations pay by $450,000 - $300,000 = $150,000. The initial tax is 25% × $150,000 = $37,500. The chief executive does not repay the excess within the taxable period, so the additional tax of 200% × $150,000 = $300,000 also applies, for $337,500 in all. The board did not know the pay was excessive, so no manager is taxed, and Panda keeps its exemption.\n\nThe rates are in [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
       "followups": [
@@ -24,10 +24,10 @@
         "Could Panda also owe the §4960 tax on this pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01057.mcq-steps.v1",
+      "id": "MCQ-TCP-01057.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find the excess benefit.** Pay less the value of the services: $450,000 - $300,000 = $150,000.\n2. **Compute the initial tax.** 25% × $150,000 = $37,500.\n3. **Check whether the excess was corrected.** It was not repaid within the taxable period, so the additional tax applies.\n4. **Compute the additional tax.** 200% × $150,000 = $300,000. The base is the excess benefit, not the initial tax.\n5. **Check for a manager tax.** The board did not know the pay was excessive, so no manager is taxed.\n6. **Add the taxes on the chief executive.** $37,500 + $300,000 = $337,500.\n\nThe total is $337,500. On the exam, read whether the excess was corrected before deciding whether the 200% tax belongs in the answer.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would comparable pay of $400,000 change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01057.mcq-explain-choices": 1,
-    "MCQ-TCP-01057.mcq-concept": 1,
-    "MCQ-TCP-01057.mcq-steps": 1
+    "MCQ-TCP-01057.mcq-explain-choices": 2,
+    "MCQ-TCP-01057.mcq-concept": 2,
+    "MCQ-TCP-01057.mcq-steps": 2
   }
 }

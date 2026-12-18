@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01677",
-  "hash": "0e7232c25723",
+  "hash": "32068474e3d3",
   "answers": [
     {
-      "id": "MCQ-AUD-01677.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01677.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is March 5, Year 3; December 31, Year 2. Grizzly's management and its auditor measure from different starting points: management from the issuance date under ASC 205-40, and an issuer's auditor from the balance sheet date under AS 2415.\n\n**December 31, Year 2; December 31, Year 2.** The second date is right, but the first applies the auditor's limit to management. ASC 205-40 sets management's period at one year after the date the statements are issued, and it applies to an issuer's management as much as to any other.\n\n**December 31, Year 2; March 5, Year 3.** This reverses the two. Management uses the GAAP period, measured from the issuance date of March 5, Year 2. The auditor of an issuer uses the AS 2415 period, measured from the date of the financial statements, December 31, Year 1.\n\n**March 5, Year 3; December 31, Year 2.** This is the answer. Management looks ahead one year after the statements are issued, to March 5, Year 3. AS 2415 has the auditor look ahead a reasonable period, not to exceed one year beyond the date of the financial statements being audited, so at most to December 31, Year 2.\n\n**March 5, Year 3; March 5, Year 3.** The first date is right, but this applies the GAAP period to the auditor as well. That would be the auditor's period for a nonissuer under AU-C 570, which follows the framework's period. Grizzly is an issuer, so its auditor follows AS 2415.\n\nNeither period runs from the report date of February 25, Year 2. The auditor still evaluates whether management's disclosures, which follow the GAAP period, are adequate.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does the auditor review disclosures beyond December 31, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01677.mcq-concept.v1",
+      "id": "MCQ-AUD-01677.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the look-ahead period, the stretch of future time over which going concern is judged, and the fact that it differs between management and an issuer's auditor.\n\n**The idea.** Substantial doubt is about whether the entity can pay its obligations as they come due within a future window. The standard setters start that window at different dates: some at the date the statements are issued, others at the balance sheet date.\n\n**The rule.**\n\n| Who or what | Look-ahead period |\n|---|---|\n| Management under U.S. GAAP (ASC 205-40) | One year after the date the statements are issued (or available to be issued) |\n| Nonissuer's auditor (AU-C 570) | The framework's period; under U.S. GAAP, the same as management's |\n| Issuer's auditor (AS 2415) | A reasonable period, not to exceed one year beyond the date of the financial statements |\n| Governmental entity (GASB) | Twelve months beyond the financial statement date, plus information already known shortly after |\n\nManagement of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.\n\n**Applied here.** Grizzly's statements are dated December 31, Year 1, and issued March 5, Year 2. Management's evaluation runs to March 5, Year 3. The auditor's evaluation under AS 2415 runs at most to December 31, Year 2. The report date, February 25, Year 2, starts neither period.\n\nSee [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
       "followups": [
@@ -24,11 +24,11 @@
         "Does the report date ever start the look-ahead period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01677.mcq-explain-choices": 1,
-    "MCQ-AUD-01677.mcq-concept": 1
+    "MCQ-AUD-01677.mcq-explain-choices": 2,
+    "MCQ-AUD-01677.mcq-concept": 2
   }
 }

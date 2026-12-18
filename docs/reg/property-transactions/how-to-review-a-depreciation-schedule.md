@@ -119,7 +119,7 @@ While reviewing Grizzly Inc.'s 2026 depreciation schedule, a reviewer finds that
   > Depreciation for later years comes from the MACRS tables; it is not increased to absorb past omissions. The missed amount is recovered through a §481(a) adjustment in the year of change.
 - Forgo it, since basis is not reduced for depreciation never claimed
   > Basis is reduced by depreciation allowed or allowable, so the machine loses basis whether or not Grizzly claims it. Forgoing the deduction leaves Grizzly with the lower basis and no deduction.
-- [o] File Form 3115 and deduct it in 2026 under §481(a)
+- [o] File Form 3115 and deduct the catch-up amount in 2026
   > Using an impermissible method on two or more consecutive returns adopts a method of accounting. Grizzly changes it with Form 3115 and deducts the missed depreciation as a negative §481(a) adjustment in 2026.
 
 Not depreciating an asset is an impermissible method of accounting, and a taxpayer adopts a method by using it on two or more consecutive returns. So Grizzly may not amend. It files Form 3115 with its 2026 return under the automatic consent procedures, claims the correct 2026 depreciation, and deducts the depreciation allowable for 2024 and 2025 as a negative §481(a) adjustment, all in 2026. Had the machine been missing from only the 2025 return, an amended 2025 return would have fixed it.
@@ -626,7 +626,7 @@ The 40% test measures basis after any personal-use portion. The car counts at \$
 
 <MultipleChoice id="MCQ-REG-00366">
 
-Polar Co., a calendar-year corporation, bought a warehouse in 2024 and depreciated it as 15-year property on its 2024 and 2025 returns. The correct recovery period is 39 years, and the depreciation Polar claimed for the two years exceeded the allowable amount by \$80,000. With its 2026 return, Polar files Form 3115 to change to the correct method under the automatic consent procedures. How much of the §481(a) adjustment must Polar include in its 2026 income?
+Polar Co., a calendar-year corporation, bought a warehouse in 2024 and depreciated it as 15-year property on its 2024 and 2025 returns. The correct recovery period is 39 years, and the depreciation Polar claimed for the two years exceeded the allowable amount by \$80,000. With its 2026 return, Polar files Form 3115 to change to the correct method under the automatic consent procedures. How much of the resulting adjustment for the change in method must Polar include in its 2026 income?
 
 - \$0
   > The excess depreciation is not simply left in place when the method changes. The §481(a) adjustment brings the cumulative difference into income.

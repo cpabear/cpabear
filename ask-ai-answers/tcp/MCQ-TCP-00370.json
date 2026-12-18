@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00370",
-  "hash": "0bdfae965dda",
+  "hash": "0700c6fa9cf8",
   "answers": [
     {
-      "id": "MCQ-TCP-00370.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00370.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $25,000. With a §754 election in effect, §734(b) increases the basis of Kodiak's remaining property by both of the gaps the distribution opens: Sam's recognized gain and the basis the land lost in his hands.\n\n**$0.** This is the result with no §754 election and no substantial basis reduction. Kodiak's election is in effect, so the adjustment is made.\n\n**$5,000.** This counts only Sam's recognized gain: $35,000 of cash - $30,000 of outside basis = $5,000. It leaves out the second item. Sam takes the land at $0, while Kodiak's basis in it was $20,000, and that $20,000 also increases the basis of Kodiak's remaining property.\n\n**$20,000.** This counts only the land's lost basis and leaves out Sam's $5,000 of gain. A partner's gain on excess cash is the first of the two increases under §734(b).\n\n**$25,000.** This is the answer. The cash uses up Sam's $30,000 basis and produces $5,000 of gain, so he takes the land at the lesser of Kodiak's $20,000 basis or his remaining $0. Kodiak adds the $5,000 gain and the $20,000 - $0 = $20,000 basis difference: $25,000.\n\nThe land's $25,000 FMV and Sam's 30% profit share are there to distract. Section 734(b) compares bases and recognized gain; neither value nor percentage enters the computation.",
       "followups": [
@@ -12,10 +12,10 @@
         "When would §734(b) decrease Kodiak's basis instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00370.mcq-concept.v1",
+      "id": "MCQ-TCP-00370.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §734(b) adjustment to the partnership's basis after a distribution.\n\nA distribution can open a gap between inside and outside basis. When a partner recognizes gain because cash exceeds outside basis, or takes property at less than the partnership's basis in it, the partnership's remaining assets keep their old bases. The same appreciation could then be taxed again later. With a §754 election in effect, §734(b) closes the gap by **increasing** the basis of the partnership's remaining property by:\n\n1. the gain the distributee partner recognizes, and\n2. the excess of the partnership's basis in the distributed property over the partner's basis in it.\n\n| Item | Amount |\n|---|---:|\n| Cash distributed | $35,000 |\n| Sam's outside basis | 30,000 |\n| Sam's recognized gain | $5,000 |\n| Kodiak's basis in the land | $20,000 |\n| Sam's basis in the land (nothing left after the cash) | 0 |\n| Basis the land lost | $20,000 |\n| §734(b) increase: $5,000 + $20,000 | $25,000 |\n\nThe adjustment belongs to Kodiak, so it benefits every remaining partner, unlike a §743(b) adjustment, which belongs to one buyer. Under §755, the part for Sam's recognized gain goes to capital gain property, and the part for the basis difference goes to remaining property of the same kind as the land. See [The Partnership's Basis After a Distribution (§734(b))](/tcp/entity-tax-compliance/partnerships#the-partnerships-basis-after-a-distribution-734b).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why does Sam's gain call for a basis increase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00370.mcq-steps.v1",
+      "id": "MCQ-TCP-00370.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Apply the cash to Sam's basis.** $35,000 of cash against $30,000 of outside basis: $5,000 of gain, and his outside basis falls to zero.\n2. **Find Sam's basis in the land.** The lesser of Kodiak's $20,000 basis or his remaining $0: $0.\n3. **Find the basis difference.** Kodiak's $20,000 - Sam's $0 = $20,000.\n4. **Add the two increases.** $5,000 of recognized gain + $20,000 of basis difference = $25,000.\n5. **Confirm the adjustment applies.** Kodiak has a §754 election in effect, so it is made.\n\nAnswer: $25,000.\n\nOn a §734(b) question, list both increases every time, even when one of them is zero. Two of the wrong choices here count only one.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the cash distributed were $25,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00370.mcq-explain-choices": 1,
-    "MCQ-TCP-00370.mcq-concept": 1,
-    "MCQ-TCP-00370.mcq-steps": 1
+    "MCQ-TCP-00370.mcq-explain-choices": 2,
+    "MCQ-TCP-00370.mcq-concept": 2,
+    "MCQ-TCP-00370.mcq-steps": 2
   }
 }

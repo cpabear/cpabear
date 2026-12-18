@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00627",
-  "hash": "257c11fae809",
+  "hash": "cee50fb22000",
   "answers": [
     {
-      "id": "MCQ-TCP-00627.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00627.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $230,000. Alex's outside basis starts at his $50,000 basis in the land and rises by every dollar of gain allocated to him, and §704(c) gives him the built-in gain plus half of the later appreciation.\n\n**$50,000.** This leaves Alex's basis where it started. A partner's outside basis increases by his distributive share of partnership income and gain, and that includes the §704(c) built-in gain allocated to him on the sale.\n\n**$80,000.** This adds only Alex's half of the appreciation after the contribution: $50,000 + 50% × ($260,000 - $200,000) = $80,000. The $150,000 built-in gain is also allocated to Alex under §704(c), and it increases his basis too.\n\n**$155,000.** This splits Sun Bear's whole gain equally: $50,000 + 50% × ($260,000 - $50,000) = $155,000. Section 704(c) allocates the $200,000 - $50,000 = $150,000 built-in gain to Alex first, and only the later $60,000 is shared.\n\n**$230,000.** This is the answer. Sun Bear's gain is $260,000 - $50,000 = $210,000. Alex is allocated the $150,000 built-in gain plus half of the $60,000 later appreciation, $30,000, for $180,000. His basis becomes $50,000 + $180,000 = $230,000.\n\nThe two-year gap does not matter here. The 7-year rules apply to distributions, and Sun Bear sold the land to an outsider and distributed nothing.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the land had sold for $180,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00627.mcq-concept.v1",
+      "id": "MCQ-TCP-00627.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question combines two rules: §704(c), which decides who is taxed on a built-in gain, and the basis rules, which carry each partner's taxed income into outside basis.\n\nIn plain English, Alex's low outside basis at contribution is the mirror of the gain he did not pay tax on. Pat paid $200,000 cash and has a $200,000 basis; Alex put in property worth the same but carrying only $50,000 of basis. When the partnership sells the land and §704(c) taxes Alex on the deferred gain, that gain flows into his outside basis and closes the gap.\n\n| | Alex | Pat |\n|---|---:|---:|\n| Outside basis after contribution | $50,000 | $200,000 |\n| Built-in gain ($200,000 - $50,000) | 150,000 | 0 |\n| Later appreciation ($260,000 - $200,000), split 50/50 | 30,000 | 30,000 |\n| Outside basis after the sale | $230,000 | $230,000 |\n\nThe traditional method allocates the full $150,000 to Alex because Sun Bear's $210,000 tax gain is large enough; the ceiling rule does not bind. Both partners end with $230,000 of basis, matching their equal shares of the partnership's $460,000 of cash ($200,000 from Pat plus $260,000 from the sale). The built-in gain was deferred at contribution, taxed to Alex at the sale, and now his basis matches Pat's. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
       "followups": [
@@ -24,10 +24,10 @@
         "When would the ceiling rule bind on this land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00627.mcq-steps.v1",
+      "id": "MCQ-TCP-00627.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Set Alex's starting basis.** A §721 contribution gives him his $50,000 basis in the land.\n2. **Compute Sun Bear's gain.** $260,000 - $50,000 = $210,000.\n3. **Allocate the built-in gain.** $200,000 - $50,000 = $150,000 to Alex under §704(c).\n4. **Share the later appreciation.** $210,000 - $150,000 = $60,000, split 50/50: $30,000 each.\n5. **Total Alex's gain.** $150,000 + $30,000 = $180,000.\n6. **Increase his basis.** $50,000 + $180,000 = $230,000.\n\nAnswer: $230,000.\n\nA quick check: when partners contributed equal value and the ceiling rule does not bind, a sale of the contributed property leaves them with equal outside bases. Pat's is $200,000 + $30,000 = $230,000, which matches.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a $100,000 cash distribution to Alex now be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00627.mcq-explain-choices": 1,
-    "MCQ-TCP-00627.mcq-concept": 1,
-    "MCQ-TCP-00627.mcq-steps": 1
+    "MCQ-TCP-00627.mcq-explain-choices": 2,
+    "MCQ-TCP-00627.mcq-concept": 2,
+    "MCQ-TCP-00627.mcq-steps": 2
   }
 }

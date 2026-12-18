@@ -65,7 +65,7 @@ Three explanations are legitimate. First, a partner who bought or inherited the 
 
 <MultipleChoice id="MCQ-TCP-00393">
 
-On January 1, 2026, Kim buys Sam's entire interest in Kodiak Partners for \$70,000 of cash. On that date, Sam's tax-basis capital account is \$40,000 and his share of Kodiak's liabilities is \$20,000. Kodiak has no §754 election in effect. Kim's 2026 Schedule K-1 shows \$10,000 of ordinary business income, \$5,000 of cash distributions, ending capital in item L of \$45,000, and an ending share of liabilities in item K1 of \$20,000. What is Kim's outside basis at December 31, 2026?
+On January 1, 2026, Kim buys Sam's entire interest in Kodiak Partners for \$70,000 of cash. On that date, Sam's tax-basis capital account is \$40,000 and his share of Kodiak's liabilities is \$20,000. Kodiak has no Section 754 election in effect. Kim's 2026 Schedule K-1 shows \$10,000 of ordinary business income, \$5,000 of cash distributions, ending capital in item L of \$45,000, and an ending share of liabilities in item K1 of \$20,000. What is Kim's outside basis at December 31, 2026?
 
 - \$45,000
   > This takes the capital account in item L as basis. Tax capital leaves out the partner's share of liabilities, and for a purchased interest it carries over from the seller.
@@ -243,7 +243,7 @@ Applying the adjustments at year-end matters for two kinds of cash. An advance o
 
 <MultipleChoice id="MCQ-TCP-00400">
 
-Kim is a partner in Kodiak Partners, a calendar-year partnership. Her outside basis at January 1, 2026, is \$12,000. In June 2026 she withdraws \$30,000 of cash as an advance against her share of the year's income. Her 2026 Schedule K-1 shows \$15,000 of ordinary business income, \$1,000 of tax-exempt interest, and a \$6,000 short-term capital loss, and her share of Kodiak's liabilities does not change during the year. What amount of gain must Kim recognize under §731 for 2026?
+Kim is a partner in Kodiak Partners, a calendar-year partnership. Her outside basis at January 1, 2026, is \$12,000. In June 2026 she withdraws \$30,000 of cash as an advance against her share of the year's income. Her 2026 Schedule K-1 shows \$15,000 of ordinary business income, \$1,000 of tax-exempt interest, and a \$6,000 short-term capital loss, and her share of Kodiak's liabilities does not change during the year. What amount of gain must Kim recognize on the withdrawal for 2026?
 
 - [o] \$2,000
   > The draw is tested at year-end, after the income items raise basis to \$28,000, so \$2,000 of the \$30,000 is gain.
@@ -285,7 +285,7 @@ A liquidating distribution ends the interest, so it must use up the partner's ba
 
 <MultipleChoice id="MCQ-TCP-00402">
 
-Kim's outside basis in Kodiak Partners is \$25,000 immediately before a nonliquidating distribution of \$5,000 of cash, inventory (Kodiak's basis \$12,000, FMV \$15,000), and a parcel of land Kodiak holds as an investment (Kodiak's basis \$18,000, FMV \$20,000). Section 751(b) does not apply, and the distribution is not part of a disguised sale. What is Kim's basis in the land?
+Kim's outside basis in Kodiak Partners is \$25,000 immediately before a nonliquidating distribution of \$5,000 of cash, inventory (Kodiak's basis \$12,000, FMV \$15,000), and a parcel of land Kodiak holds as an investment (Kodiak's basis \$18,000, FMV \$20,000). The disproportionate distribution rules for hot assets do not apply, and the distribution is not part of a disguised sale. What is Kim's basis in the land?
 
 - [o] \$8,000
   > After the cash, \$20,000 of basis is left. The inventory takes Kodiak's \$12,000 basis first, and the land gets the remaining \$8,000.
@@ -327,7 +327,7 @@ The basis of an inherited interest is therefore its FMV at death, plus the succe
 
 <MultipleChoice id="MCQ-TCP-00404">
 
-Alex's mother, a partner in Kodiak Partners, dies on June 30, 2026, and leaves her interest to Alex. The interest is worth \$100,000 at her death, and her outside basis was \$45,000. Her share of Kodiak's liabilities, which becomes Alex's, is \$20,000. Kodiak uses the cash method, and \$10,000 of the interest's value comes from its uncollected receivables, which are income in respect of a decedent. Kodiak has no §754 election in effect. What is Alex's outside basis in the interest immediately after he receives it?
+Alex's mother, a partner in Kodiak Partners, dies on June 30, 2026, and leaves her interest to Alex. The interest is worth \$100,000 at her death, and her outside basis was \$45,000. Her share of Kodiak's liabilities, which becomes Alex's, is \$20,000. Kodiak uses the cash method, and \$10,000 of the interest's value comes from its uncollected receivables, which are income in respect of a decedent. Kodiak has no Section 754 election in effect. What is Alex's outside basis in the interest immediately after he receives it?
 
 - \$45,000
   > This carries over his mother's basis, the rule for a gift. An interest acquired from a decedent takes a basis drawn from its value at death.
@@ -413,7 +413,7 @@ A reviewer who sees a partner's loan disappear from item K1 should therefore loo
 
 <MultipleChoice id="MCQ-TCP-00408">
 
-Sarah is a limited partner in Grizzly Partners LP. At the start of 2027, her outside basis is \$10,000, which includes the \$30,000 she lent Grizzly on a note on which no other partner is liable. On December 31, 2027, Grizzly repays the loan in full, along with \$2,400 of interest for the year. Sarah's share of Grizzly's 2027 ordinary business income is \$6,000, she receives no distributions, and her share of Grizzly's other liabilities does not change. What amount of gain must Sarah recognize under §731 for 2027?
+Sarah is a limited partner in Grizzly Partners LP. At the start of 2027, her outside basis is \$10,000, which includes the \$30,000 she lent Grizzly on a note on which no other partner is liable. On December 31, 2027, Grizzly repays the loan in full, along with \$2,400 of interest for the year. Sarah's share of Grizzly's 2027 ordinary business income is \$6,000, she receives no distributions, and her share of Grizzly's other liabilities does not change. What amount of gain must Sarah recognize from her interest in Grizzly for 2027?
 
 - \$0
   > This treats the repayment only as the return of a loan. Sarah does get her \$30,000 back tax-free as a lender, but the loan also leaves her share of liabilities, and that decrease is a deemed distribution of money.
@@ -525,7 +525,7 @@ A sale treats these carryforwards very differently. A loss suspended under §136
 
 <MultipleChoice id="MCQ-TCP-00413">
 
-Sam owns 40% of the stock of Grizzly Inc., an S corporation in which he does not materially participate. He enters 2027 with a stock basis of zero, \$8,000 of Grizzly losses suspended under the basis limit (§1366(d)), and \$12,000 of Grizzly losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, he sells all of his Grizzly stock to an unrelated buyer for \$5,000, and Grizzly has no items of income or loss for 2027. What amount of the carried-forward losses does Sam lose permanently?
+Sam owns 40% of the stock of Grizzly Inc., an S corporation in which he does not materially participate. He enters 2027 with a stock basis of zero, \$8,000 of Grizzly losses suspended under the basis limit, and \$12,000 of Grizzly losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, he sells all of his Grizzly stock to an unrelated buyer for \$5,000, and Grizzly has no items of income or loss for 2027. What amount of the carried-forward losses does Sam lose permanently?
 
 - \$0
   > This assumes the sale frees both carryforwards. It frees the passive losses, but losses suspended for lack of basis can be used only while Sam holds stock whose basis can be restored.
@@ -542,7 +542,7 @@ Each carryforward follows its own limit. Losses suspended under §469 are releas
 
 <MultipleChoice id="MCQ-TCP-00414">
 
-At the start of 2027, Pat's outside basis in Kodiak Partners is zero, and she carries forward a \$24,000 ordinary loss suspended under §704(d). Her 2027 Schedule K-1 shows \$10,000 of ordinary business income, \$1,000 of tax-exempt interest, and \$4,000 of cash distributions, and item K1 shows her share of Kodiak's liabilities rising from \$30,000 to \$38,000. Kodiak allocates her no loss for 2027. What amount of the suspended loss can Pat deduct in 2027?
+At the start of 2027, Pat's outside basis in Kodiak Partners is zero, and she carries forward a \$24,000 ordinary loss suspended under the basis limit. Her 2027 Schedule K-1 shows \$10,000 of ordinary business income, \$1,000 of tax-exempt interest, and \$4,000 of cash distributions, and item K1 shows her share of Kodiak's liabilities rising from \$30,000 to \$38,000. Kodiak allocates her no loss for 2027. What amount of the suspended loss can Pat deduct in 2027?
 
 - \$7,000
   > This leaves out the \$8,000 increase in Pat's share of liabilities, which is treated as a contribution of money and increases her basis.
@@ -567,7 +567,7 @@ Passive losses that cleared the basis and at-risk limits are not simply lost, bu
 
 <MultipleChoice id="MCQ-TCP-00415">
 
-Jordan owns 30% of the stock of Bear Co., an S corporation in which he does not materially participate. At the start of 2027, his stock basis is zero, and he carries forward \$5,000 of Bear Co. losses suspended under the basis limit (§1366(d)) and \$18,000 of Bear Co. losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, when the stock is worth \$40,000, Jordan gives all of it to his daughter. Bear Co. has no items of income or loss for 2027. What is the daughter's basis in the stock?
+Jordan owns 30% of the stock of Bear Co., an S corporation in which he does not materially participate. At the start of 2027, his stock basis is zero, and he carries forward \$5,000 of Bear Co. losses suspended under the basis limit and \$18,000 of Bear Co. losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. On January 2, 2027, when the stock is worth \$40,000, Jordan gives all of it to his daughter. Bear Co. has no items of income or loss for 2027. What is the daughter's basis in the stock?
 
 - \$0
   > This carries over Jordan's zero basis without adjustment. On a gift, the suspended passive losses are added to the basis of the interest just before the transfer.
@@ -584,7 +584,7 @@ On a gift of an interest in a passive activity, the suspended passive losses are
 
 <MultipleChoice id="MCQ-TCP-00416">
 
-Alex owns 25% of the stock of Polar Inc., an S corporation in which he does not materially participate. At his death on March 1, 2027, his stock basis is zero, and he carries forward \$9,000 of Polar losses suspended under the basis limit (§1366(d)) and \$14,000 of Polar losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. The stock is worth \$11,000 at his death and passes to his son. Polar has no items of income or loss for 2027 before his death. What amount of the carried-forward losses is deductible on Alex's final return?
+Alex owns 25% of the stock of Polar Inc., an S corporation in which he does not materially participate. At his death on March 1, 2027, his stock basis is zero, and he carries forward \$9,000 of Polar losses suspended under the basis limit and \$14,000 of Polar losses that cleared the basis and at-risk limits but are suspended under the passive activity rules. The stock is worth \$11,000 at his death and passes to his son. Polar has no items of income or loss for 2027 before his death. What amount of the carried-forward losses is deductible on Alex's final return?
 
 - [o] \$3,000
   > The passive losses are deductible only to the extent they exceed the \$11,000 step-up his son receives, and the basis-limited losses are lost.

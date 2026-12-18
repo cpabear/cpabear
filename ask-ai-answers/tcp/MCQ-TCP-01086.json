@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01086",
-  "hash": "e04182990cbc",
+  "hash": "ed1eadd4365b",
   "answers": [
     {
-      "id": "MCQ-TCP-01086.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01086.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is 30%. An ownership change occurs when 5% shareholders' ownership rises by more than 50 percentage points over a 3-year testing period, so Grizzly can add only what is left of the 50 points after earlier increases within the period.\n\n**20%.** This subtracts both earlier purchases: 50 - 20 - 10 = 20. Panda bought its 10% in March 2021, more than 3 years before December 2026, and its stake has not changed since, so it adds no increase within the testing period.\n\n**30%.** This is the answer. Bear's 20% purchase in June 2024 falls within the testing period, so 50 - 20 = 30 points remain. A 30% purchase brings the total increase to exactly 50 points, which is not more than 50, so there is no ownership change.\n\n**50%.** This looks at Grizzly alone. Increases by all 5% shareholders add up over the testing period, so Bear's 20 points count, and a 50% purchase would make the increase 70 points.\n\n**60%.** This uses 80% as the threshold, the control test for a §351 transfer. For §382 the threshold is an increase of more than 50 percentage points.\n\nA closing note: if Grizzly bought more than 30%, Polar's use of its $3,000,000 of NOLs would be limited each year to the value of its stock times the long-term tax-exempt rate.",
       "followups": [
@@ -12,10 +12,10 @@
         "How should a buyer value Polar's NOLs after a change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01086.mcq-concept.v1",
+      "id": "MCQ-TCP-01086.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how to avoid an ownership change under §382. An ownership change is what triggers the annual limit on pre-change NOLs, so a loss corporation whose NOLs matter plans its stock sales around the test.\n\nThe rule: an ownership change occurs when the percentage of stock owned by 5% shareholders increases by more than 50 percentage points over a 3-year testing period. Keeping the total increase at 50 points or less avoids the change and the limitation.\n\nApplied to Polar: the testing period runs back 3 years from December 2026, to December 2023. Bear's 20% purchase in June 2024 falls inside it. Panda's 10% purchase in March 2021 falls outside, and Panda's stake has not changed since, so it adds nothing. That leaves 30 points of room for Grizzly. At 30% the increase is exactly 50 points, which is allowed; anything more is an ownership change.\n\nIf a change did occur, the annual limit would be Polar's $8,000,000 stock value times the long-term tax-exempt rate, and its $3,000,000 of NOLs could take years to use. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
       "followups": [
@@ -24,10 +24,10 @@
         "What happens to built-in losses after an ownership change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01086.mcq-steps.v1",
+      "id": "MCQ-TCP-01086.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Set the testing period.** It is the 3 years ending with Grizzly's December 2026 purchase, so it starts in December 2023.\n2. **Find the increases already in the period.** Bear bought 20% in June 2024: an increase of 20 points. Panda bought 10% in March 2021, before the period, and has held steady, so it adds 0 points.\n3. **Find the room left.** The total increase may not exceed 50 points: 50 - 20 = 30 points.\n4. **Check the answer.** At 30%, the increase is 20 + 30 = 50 points, which is not more than 50, so there is no ownership change. At 31%, it would be 51 points.\n\nThe answer is 30%. On the exam, list each 5% shareholder's increase within the 3-year window before comparing the total with 50 points.",
       "followups": [
@@ -36,12 +36,12 @@
         "Why does a 50-point increase not count as a change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01086.mcq-explain-choices": 1,
-    "MCQ-TCP-01086.mcq-concept": 1,
-    "MCQ-TCP-01086.mcq-steps": 1
+    "MCQ-TCP-01086.mcq-explain-choices": 2,
+    "MCQ-TCP-01086.mcq-concept": 2,
+    "MCQ-TCP-01086.mcq-steps": 2
   }
 }

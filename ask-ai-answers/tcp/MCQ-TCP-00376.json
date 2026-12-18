@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00376",
-  "hash": "019433ffa535",
+  "hash": "375f2ff49fde",
   "answers": [
     {
-      "id": "MCQ-TCP-00376.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00376.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is as a sale of part of the land to Kodiak, because the transfers are presumed to be a sale. A contribution and a related distribution within 2 years of each other are presumed to be a disguised sale unless the facts clearly show otherwise.\n\n**As a contribution and a distribution, because the distribution came more than a year later.** The presumption window is 2 years, not 1. From March 1, 2025, to November 1, 2026, is 20 months, inside the window.\n\n**As a sale of part of the land to Kodiak, because the transfers are presumed to be a sale.** This is the answer. Jordan contributed the land and, 20 months later, took $90,000 of cash that the other partners did not share. The transfers are within 2 years, and nothing in the facts rebuts the presumption, so Jordan is treated as selling part of the land to Kodiak for $90,000 and contributing the rest. He recognizes gain on the part sold, instead of taking the cash tax-free against his outside basis.\n\n**As a contribution and a distribution, because §721 makes every contribution tax-free.** Section 721 covers a true contribution. A contribution followed by a related distribution to the same partner can be a sale in substance, and §707(a)(2)(B) treats it as one.\n\n**As a sale of part of the land, but only if the IRS proves that the transfers are related.** This puts the burden on the wrong side. Within 2 years, the transfers are presumed to be a sale, and it is Jordan who would need facts clearly showing otherwise. Only transfers more than 2 years apart are presumed not to be a sale.\n\nJordan's 30% interest is there to distract; it does not change the result.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the facts clearly showed the transfers were unrelated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00376.mcq-concept.v1",
+      "id": "MCQ-TCP-00376.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the disguised sale rule of §707(a)(2)(B).\n\nA partner who wants to sell appreciated property to a partnership could try to do it tax-free: contribute the property under §721, then take cash out as a distribution, which only reduces outside basis. Economically that is a sale, so the Code looks through the form. When a partner contributes property and receives a related distribution, the two can be treated as a sale of the property, in whole or in part, to the partnership.\n\nTiming sets the presumption:\n\n| Time between the transfers | Presumption |\n|---|---|\n| Within 2 years | A sale, unless the facts clearly show otherwise |\n| More than 2 years | Not a sale, unless the facts clearly show one |\n\nJordan contributed the land on March 1, 2025, and received a special distribution of $90,000 on November 1, 2026, 20 months later. That is within 2 years, and nothing in the facts shows the two are unrelated. So the transfers are treated as a sale of part of the land to Kodiak for $90,000, with the rest of the land contributed. Jordan recognizes gain on the part sold rather than receiving the cash tax-free. See [Disguised Sales (§707(a)(2)(B))](/tcp/entity-tax-compliance/partnerships#disguised-sales-707a2b).",
       "followups": [
@@ -24,12 +24,12 @@
         "What did OBBBA change about disguised payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00376.mcq-explain-choices": 1,
-    "MCQ-TCP-00376.mcq-concept": 1,
+    "MCQ-TCP-00376.mcq-explain-choices": 2,
+    "MCQ-TCP-00376.mcq-concept": 2,
     "MCQ-TCP-00376.mcq-remember": 1
   }
 }

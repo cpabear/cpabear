@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00818",
-  "hash": "cf4d7117f270",
+  "hash": "5d1ed58c25aa",
   "answers": [
     {
-      "id": "MCQ-TCP-00818.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00818.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is charging interest at least equal to the AFR. A loan that charges at least the AFR for its term is not a below-market loan, so §7872 does not apply.\n\n**Making it a demand loan instead of a term loan.** Demand loans are recast too. Their forgone interest is computed each year at the short-term AFR.\n\n**Making the loan payable within 3 years.** A shorter term only changes which AFR applies, from the mid-term rate to the short-term rate. Interest is still imputed if the loan charges less than that rate.\n\n**Keeping the loan at $250,000 or less.** This confuses the $250,000 line between §483 and §1274 for seller financing with §7872. Only loans of $10,000 or less escape §7872 under its de minimis rule.\n\n**Charging interest at least equal to the AFR.** This is the answer. Section 7872 reaches only below-market loans: demand loans with interest below the AFR, and term loans whose payments have a present value, at the AFR, below the amount loaned. A 5-year loan to Jordan at the mid-term AFR or higher is not below-market.\n\nAs planning, Bear should also put the terms in writing, with a promissory note, a repayment schedule, and actual payments.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would a $9,000 loan to Jordan avoid §7872?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00818.mcq-concept.v1",
+      "id": "MCQ-TCP-00818.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what makes a loan subject to §7872 in the first place, as a planning matter.\n\nIn plain English, §7872 does not tax loans between related parties as such. It taxes the gap between the interest charged and the market rate the AFR stands for. Close the gap, and there is nothing to recast.\n\nThe rule: §7872 applies to below-market loans, which are:\n\n- **Demand loans** with interest below the AFR, and\n- **Term loans** whose payments have a present value, discounted at the AFR, below the amount loaned.\n\n| Planning idea | Avoids §7872? | Why |\n|---|---|---|\n| Make it a demand loan | No | Demand loans are recast each year at the short-term AFR |\n| Shorten the term to 3 years | No | It only changes the AFR to the short-term rate |\n| Keep it at $250,000 or less | No | That line is for §483 and §1274; §7872's de minimis limit is $10,000 |\n| Charge at least the AFR | Yes | The loan is not below-market |\n\nBear's loan runs 5 years, more than 3 and up to 9, so the benchmark is the mid-term AFR. Charging at least that rate, with the terms in a written note and real payments, keeps §7872 out of the picture. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
       "followups": [
@@ -24,12 +24,12 @@
         "Why put the loan terms in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00818.mcq-explain-choices": 1,
-    "MCQ-TCP-00818.mcq-concept": 1,
+    "MCQ-TCP-00818.mcq-explain-choices": 2,
+    "MCQ-TCP-00818.mcq-concept": 2,
     "MCQ-TCP-00818.mcq-remember": 1
   }
 }

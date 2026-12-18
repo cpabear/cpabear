@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-01304",
-  "hash": "ac9e92e63172",
+  "hash": "3955f7836fdb",
   "answers": [
     {
-      "id": "MCQ-REG-01304.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01304.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $15,000. A limited partner's net earnings from self-employment are only the guaranteed payments he receives for services; his distributive share of ordinary business income is left out.\n\n**$15,000.** Ben is a limited partner, so the general partner formula does not apply to him. His K-1 reports only the $15,000 guaranteed payment for the consulting services he performed. His 30% share of ordinary business income, the recapture inside it, and the interest are all outside his self-employment earnings.\n\n**$57,600.** This turns the limited partner rule upside down. It takes Ben's share of ordinary business income after removing the recapture, 30% × ($200,000 - $8,000) = $57,600, and drops the guaranteed payment. For a limited partner it is the other way around: the guaranteed payment for services counts, and the distributive share does not.\n\n**$72,600.** This is what Ben would report if he were a general partner: 30% × ($200,000 - $8,000) + $15,000 = $72,600. The recapture is correctly removed, but a limited partner does not include his share of ordinary business income at all.\n\n**$75,000.** This makes two mistakes. It applies the general partner rule and also leaves the $8,000 of §1245 recapture in the base: 30% × $200,000 + $15,000 = $75,000. Gain from Form 4797 is not self-employment income for any partner, and a limited partner's distributive share is excluded anyway.\n\n| Partner | Share of ordinary business income | Guaranteed payments for services |\n|---|---|---|\n| General partner | Included, less Form 4797 gain | Included |\n| Limited partner | Excluded | Included |",
       "followups": [
@@ -12,10 +12,10 @@
         "Why is §1245 recapture left out of self-employment earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01304.mcq-concept.v1",
+      "id": "MCQ-REG-01304.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how a partnership figures each partner's net earnings from self-employment on Schedule K, line 14a, and how the answer depends on whether the partner is general or limited.\n\nThe idea: self-employment tax falls on what a partner earns from working in a business. A general partner is treated as running the business, so his share of its operating income counts, plus any guaranteed payments for his services. A limited partner is treated as an investor, so his share of the business's income is not self-employment income; only payments for services he actually performs are.\n\nThe rule: a general partner's net earnings from self-employment are his share of ordinary business income, after taking out any Form 4797 gain such as §1245 recapture, plus guaranteed payments for services. A limited partner reports only guaranteed payments for services. Interest, §1231 gains, and other investment items are never included.\n\nApplied here: Ben is a limited partner with a 30% share. His share of ordinary business income, whether figured as $60,000 or as $57,600 after removing the recapture, is excluded. The $15,000 guaranteed payment for his consulting services is included in full, because it is paid to him alone for his work. His K-1 reports $15,000 on line 14a.\n\nThe chapter covers this in [Partners' pay and self-employment earnings](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-pay-and-self-employment-earnings).",
       "followups": [
@@ -24,10 +24,10 @@
         "How is §1245 recapture reported on Form 1065?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01304.mcq-steps.v1",
+      "id": "MCQ-REG-01304.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Identify the partner type.** Ben is a limited partner, so only guaranteed payments for services count.\n2. **Set aside his distributive share.** His 30% share of ordinary business income, 30% × $200,000 = $60,000, is excluded. The $8,000 of recapture inside it does not matter here, since the whole share is left out.\n3. **Set aside the investment items.** The $4,000 of interest is not self-employment income for any partner.\n4. **Add the guaranteed payment for services.** The $15,000 for consulting goes to Ben alone and is included in full.\n5. **Total.** $0 + $15,000 = $15,000.\n\nBen's K-1 reports $15,000 of net earnings from self-employment. On the exam, check whether a partner is general or limited before you compute line 14a.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does Ben pay self-employment tax on the interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-01304.mcq-explain-choices": 1,
-    "MCQ-REG-01304.mcq-concept": 1,
-    "MCQ-REG-01304.mcq-steps": 1
+    "MCQ-REG-01304.mcq-explain-choices": 2,
+    "MCQ-REG-01304.mcq-concept": 2,
+    "MCQ-REG-01304.mcq-steps": 2
   }
 }

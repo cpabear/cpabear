@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00777",
-  "hash": "2d2959cc53e7",
+  "hash": "40e2a4f7505f",
   "answers": [
     {
-      "id": "MCQ-TCP-00777.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00777.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $100,000. The part of the building's gain that reflects depreciation is taxed at up to 25%, and the current year's stock loss reduces the lower-rate gain, not that layer.\n\n**$20,000.** This is the gain left at 0%, 15%, or 20% after the stock loss: $50,000 - $30,000. The 25% layer is the other part of the building's gain.\n\n**$50,000.** This is the building's gain above its depreciation, $150,000 - $100,000, before the stock loss. That slice is taxed at the lower rates, not at 25%.\n\n**$70,000.** This subtracts the stock loss from the 25% layer: $100,000 - $30,000. A long-term loss on stock belongs with the gain taxed at 0%, 15%, or 20%, and it offsets that gain first.\n\n**$100,000.** This is the answer. The building was depreciated straight-line, so there is no §1250 recapture, and the whole $150,000 is §1231 gain. With no other §1231 items and no lookback, it is long-term capital gain. Unrecaptured §1250 gain is the lesser of the gain or the $100,000 of depreciation, $100,000. Pat's $30,000 loss reduces the net capital gain to $120,000, but it comes out of the $50,000 taxed at the lower rates, leaving $100,000 at up to 25% and $20,000 at 0%, 15%, or 20%.\n\nThe leased land keeps the sale simple: there is no land to split out, so the whole $150,000 is the building's gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would a corporation selling this building have a §291 amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00777.mcq-concept.v1",
+      "id": "MCQ-TCP-00777.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how a capital loss nets against a gain that is taxed in layers.\n\nIn plain English, a net long-term capital gain is not taxed at one rate. The part of a building's gain that reflects depreciation is taxed at up to 25%, and other long-term gain, such as gain on stock or land, is taxed at 0%, 15%, or 20%. When there is also a capital loss, the question is which layer it reduces. A long-term loss on stock sits with the lower-rate gain, so it reduces that layer first and reaches the higher-rate layers only if it is larger than the lower-rate gain.\n\nThe rules:\n\n1. A straight-line building has no §1250 recapture, so its gain is §1231 gain; a net §1231 gain with no lookback is long-term capital gain.\n2. **Unrecaptured §1250 gain** is the lesser of the building's gain or its depreciation, taxed at up to 25%.\n3. A current-year long-term capital loss on stock nets first against the gain taxed at 0%, 15%, or 20%.\n\n| Pat's gains and losses | Up to 25% | 0%, 15%, or 20% |\n|---|---:|---:|\n| Building, $150,000 §1231 gain | $100,000 | $50,000 |\n| Stock, long-term loss | | (30,000) |\n| Net | $100,000 | $20,000 |\n\nThe net capital gain is $120,000, of which $100,000 is taxed at up to 25%, the answer. Logan's exercise works the same way in its [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution): his $20,000 capital loss offsets his lower-rate gain and leaves his 25% layer at $162,500.",
       "followups": [
@@ -24,10 +24,10 @@
         "Why does a long-term stock loss skip the 25% layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00777.mcq-steps.v1",
+      "id": "MCQ-TCP-00777.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify the building's gain.** Straight-line depreciation, so no §1250 recapture: all $150,000 is §1231 gain.\n2. **Net §1231 items and check the lookback.** It is the only §1231 item, and Pat had no §1231 losses in 2021 through 2025, so the $150,000 is long-term capital gain.\n3. **Find the 25% layer.** Lesser of the $150,000 gain or the $100,000 of depreciation = $100,000 of unrecaptured §1250 gain.\n4. **Find the lower-rate layer.** $150,000 - $100,000 = $50,000.\n5. **Place the stock loss.** Held three years, it is a $30,000 long-term capital loss that sits with the gain taxed at 0%, 15%, or 20%.\n6. **Net within that layer.** $50,000 - $30,000 = $20,000 still taxed at 0%, 15%, or 20%.\n7. **Check whether any loss is left over.** None is, so the 25% layer stays at $100,000.\n8. **Check the total.** $100,000 + $20,000 = $120,000, which is $150,000 - $30,000, the net capital gain.\n\nAnswer: $100,000.\n\nSort each gain and loss into its rate group before netting. A loss shrinks its own group first, and only a net loss left over reaches the 25% layer.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does Pat's single filing status change the 25% amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00777.mcq-explain-choices": 1,
-    "MCQ-TCP-00777.mcq-concept": 1,
-    "MCQ-TCP-00777.mcq-steps": 1
+    "MCQ-TCP-00777.mcq-explain-choices": 2,
+    "MCQ-TCP-00777.mcq-concept": 2,
+    "MCQ-TCP-00777.mcq-steps": 2
   }
 }

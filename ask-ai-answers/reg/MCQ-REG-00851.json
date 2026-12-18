@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00851",
-  "hash": "34aa98620ed8",
+  "hash": "a35db0592189",
   "answers": [
     {
-      "id": "MCQ-REG-00851.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00851.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a foundation that owns and runs a public art museum with its own staff. A private operating foundation spends its income directly on charitable programs it runs itself, and the museum foundation does exactly that.\n\n**A foundation that owns and runs a public art museum with its own staff.** This is the answer. The museum is the foundation's own program, run by its own staff, so its spending goes to the active conduct of its charitable activity. To qualify, an operating foundation must spend substantially all (85%) of its adjusted net income, or of its minimum investment return if that is less, directly on such programs, and meet one of three tests based on its assets, endowment, or support.\n\n**A foundation that makes grants each year to local food banks and shelters.** Making grants to other charities is the typical activity of a nonoperating foundation. The food banks and shelters run the programs; the foundation only funds them.\n\n**A foundation that funds scholarships through grants to a state university.** The university runs the scholarship program, and the foundation only pays for it. Funding someone else's program, however educational, is still grant-making.\n\n**A foundation that invests its endowment and pays 5% of it to other charities.** Paying out about 5% of investment assets is the minimum distribution of a nonoperating foundation. An operating foundation is not subject to that rule, because its 85% spending test takes its place.\n\nAll four are funded and controlled by one family, so that fact cannot tell them apart: every private foundation is funded and controlled by a small group. Only what the foundation does with its money separates operating from nonoperating.",
       "followups": [
@@ -12,10 +12,10 @@
         "Could a research center qualify as an operating foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00851.mcq-concept.v1",
+      "id": "MCQ-REG-00851.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the line between a private operating foundation and a nonoperating foundation.\n\nIn plain English, both are private foundations, funded and controlled by a small group. The difference is what they do with their money. A nonoperating foundation writes checks to other charities. An operating foundation runs its own charitable program, such as a museum, library, research center, or historic site.\n\nThe rule: a private operating foundation must spend substantially all (85%) of its adjusted net income, or of its minimum investment return if that is less, directly on the active conduct of its own programs, and must meet one of three tests based on its assets, endowment, or support.\n\n| | Operating foundation | Nonoperating foundation |\n|---|---|---|\n| Main activity | Runs its own programs | Makes grants to others |\n| Spending rule | 85% spending test | Minimum distribution of about 5% of investment assets |\n| Donor's limit for cash | 60% of AGI | 30% of AGI |\n| Donor's long-term capital gain property | Fair market value, up to 30% of AGI | Basis unless publicly traded stock, up to 20% of AGI |\n\nBoth remain private foundations, so rules such as self-dealing still apply to each.\n\nApply it to the four foundations. Grants to food banks, scholarship grants to a university, and a 5% payout to other charities all fund other organizations' work. Only the museum foundation spends directly on a program it runs, with its own staff, so it is the operating foundation. See [Private operating foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-operating-foundations).",
       "followups": [
@@ -24,12 +24,12 @@
         "How is a gift of land to the museum deducted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00851.mcq-explain-choices": 1,
-    "MCQ-REG-00851.mcq-concept": 1,
+    "MCQ-REG-00851.mcq-explain-choices": 2,
+    "MCQ-REG-00851.mcq-concept": 2,
     "MCQ-REG-00851.mcq-remember": 1
   }
 }

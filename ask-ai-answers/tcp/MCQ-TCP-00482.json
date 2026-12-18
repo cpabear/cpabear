@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00482",
-  "hash": "3a5b0c585ac5",
+  "hash": "55afaccd75a9",
   "answers": [
     {
-      "id": "MCQ-TCP-00482.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00482.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $50,000: the $30,000 of interest from the controlled subsidiary plus the $20,000 of S corporation income. The dividends and the royalties are excluded.\n\n**$20,000.** This counts the S corporation income but leaves out the subsidiary's interest, treating it as ordinary excluded interest. Interest from a controlled entity, one Panda owns more than 50%, is unrelated business income to the extent it reduces that entity's taxable income. Panda owns 80% of Panda Holdings, and the subsidiary deducts all $30,000.\n\n**$30,000.** This counts the interest but leaves out the S corporation income, treating it like dividends. All income from S corporation stock that an exempt organization owns is unrelated business income, including gain on selling the stock.\n\n**$50,000.** This is the answer: $30,000 + $20,000 = $50,000.\n\n**$65,000.** This adds the $15,000 of royalties. Royalties are excluded passive income unless they come from a controlled entity, and the publisher is unrelated to Panda.\n\nThe $50,000 of dividends on publicly traded stock is excluded too. Panda has no debt, so the stock is not debt-financed, and dividends are passive investment income.",
       "followups": [
@@ -12,10 +12,10 @@
         "Are royalties from a controlled entity taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00482.mcq-concept.v1",
+      "id": "MCQ-TCP-00482.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the passive income exclusions from UBTI and the exceptions that pull some investment income back in.\n\nDividends, interest, royalties, and rent from real property are generally excluded from UBTI, because earning them does not mean competing with taxable businesses. But some income that looks passive is taxed anyway, including payments from a controlled entity and all income from S corporation stock.\n\n| Panda's income | Rule | Gross unrelated business income |\n|---|---|---:|\n| Dividends on publicly traded stock | Excluded passive income (no debt) | $0 |\n| Interest from 80%-owned Panda Holdings | From a controlled entity (more than 50% owned), taxed to the extent it reduces that entity's taxable income | 30,000 |\n| Share of Kodiak Corp.'s S corporation income | All income from S corporation stock is taxed | 20,000 |\n| Royalties from an unrelated publisher | Excluded passive income | 0 |\n| Total | | $50,000 |\n\nThe controlled-entity rule looks at the payer. Panda Holdings deducts all $30,000 of the interest, so if Panda excluded it, the income would escape tax on both sides. The S corporation rule is categorical: an exempt shareholder's income from the stock, including gain on selling it, is unrelated business income whatever the S corporation does. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
@@ -24,10 +24,10 @@
         "Would rent from Panda Holdings be taxed the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00482.mcq-steps.v1",
+      "id": "MCQ-TCP-00482.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Dividends, $50,000.** Passive income on publicly traded stock bought with no debt: excluded.\n2. **Interest from Panda Holdings, $30,000.** Panda owns 80%, more than 50%, so Panda Holdings is a controlled entity. It deducts all of the interest, so all $30,000 is unrelated business income.\n3. **S corporation income, $20,000.** All income from S corporation stock is unrelated business income: $20,000.\n4. **Royalties, $15,000.** Passive income from an unrelated publisher: excluded.\n5. **Add the taxable items.** $30,000 + $20,000 = $50,000.\n\nAnswer: $50,000 of gross unrelated business income.\n\nOn the exam, check the exceptions every time a list of investment income appears: debt-financed property; interest, rents, royalties, and annuities from a controlled entity; and any income from S corporation stock.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Panda owned exactly 50% of Panda Holdings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00482.mcq-explain-choices": 1,
-    "MCQ-TCP-00482.mcq-concept": 1,
-    "MCQ-TCP-00482.mcq-steps": 1
+    "MCQ-TCP-00482.mcq-explain-choices": 2,
+    "MCQ-TCP-00482.mcq-concept": 2,
+    "MCQ-TCP-00482.mcq-steps": 2
   }
 }

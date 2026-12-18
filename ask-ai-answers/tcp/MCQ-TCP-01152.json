@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01152",
-  "hash": "2957253c80a8",
+  "hash": "f09b906bd4d3",
   "answers": [
     {
-      "id": "MCQ-TCP-01152.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01152.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is the purchase agreement for the replacement warehouse. Section 1033 turns on two facts about the replacement, its cost and its date, and that agreement shows both.\n\n**A written notice identifying the replacement within 45 days.** The 45-day identification rule is part of a deferred like-kind exchange under §1031. Section 1033 has no identification step. The owner only has to buy qualifying property within the replacement period, which for Ursa runs to December 31, 2028.\n\n**An agreement with a qualified intermediary.** A qualified intermediary keeps the taxpayer from receiving the cash in a deferred §1031 exchange. Under §1033, the owner may receive the insurance money and use it for anything; what matters is that the replacement costs at least as much as the proceeds. A QI agreement is neither required nor useful here.\n\n**The purchase agreement for the replacement warehouse.** This is the answer. It shows what Ursa paid and when. Compared with the insurance claim, which shows the proceeds, it tells the reviewer whether the cost reached the proceeds and whether the purchase fell within the replacement period.\n\n**An appraisal of the replacement warehouse's fair market value.** Section 1033 compares the proceeds with the cost of the replacement, not its value. A bargain purchase worth more than Ursa paid would not defer more gain. Appraisals matter most in related party exchanges, where the values of the properties swapped need support.\n\n| Question the reviewer asks | Document |\n|---|---|\n| What were the event and the proceeds? | Insurance claim or condemnation award |\n| What did the replacement cost, and when was it bought? | Replacement purchase agreement |",
       "followups": [
@@ -12,10 +12,10 @@
         "Which documents matter most in a deferred §1031 exchange?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01152.mcq-concept.v1",
+      "id": "MCQ-TCP-01152.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests which documents prove that a §1033 deferral holds up, and how they differ from the documents for a §1031 exchange.\n\nThe idea: a reviewer checks a claimed deferral against the rule's requirements, and each requirement has a document that proves it. For an involuntary conversion with proceeds, the requirements are an involuntary event, an election, a qualifying replacement bought within the replacement period, and a replacement cost at least equal to the proceeds.\n\nThe rule, from the chapter's list: the insurance claim or condemnation award shows the conversion event and the proceeds, and the replacement purchase agreement shows the cost and date of the replacement, to test the replacement period. The exchange and QI agreements, the 45-day identification notice, and appraisals belong mainly to like-kind exchanges, because §1031 has requirements §1033 does not: no receipt of the cash, timely identification, and values that hold up in related party deals.\n\nApplied to Ursa: the claim shows the fire and the 2026 insurance payment. The open questions are whether the 2027 purchase came within the replacement period, which ends December 31, 2028, and whether it cost at least as much as the proceeds. The replacement purchase agreement answers both. An identification notice or QI agreement would be irrelevant, and an appraisal shows value, not cost.\n\nThe documents are listed in [Documentation to Review](/tcp/property-transactions/nontaxable-disposition-of-assets#documentation-to-review).",
       "followups": [
@@ -24,11 +24,11 @@
         "Do use and holding records matter for §1033?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01152.mcq-explain-choices": 1,
-    "MCQ-TCP-01152.mcq-concept": 1
+    "MCQ-TCP-01152.mcq-explain-choices": 2,
+    "MCQ-TCP-01152.mcq-concept": 2
   }
 }

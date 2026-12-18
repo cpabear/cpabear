@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00415",
-  "hash": "8231e29cd1c2",
+  "hash": "180b438cd4f7",
   "answers": [
     {
-      "id": "MCQ-TCP-00415.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00415.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $18,000. On a gift of an interest in a passive activity, the suspended passive losses are added to the basis of the interest immediately before the transfer, and the daughter takes that basis. The losses suspended under the basis limit are lost.\n\n**$0.** This carries over Jordan's zero basis without adjustment. A donee does take the donor's basis, but first the $18,000 of suspended passive losses is added to it immediately before the transfer.\n\n**$5,000.** This adds the losses suspended under the basis limit instead. A loss suspended under §1366(d) is personal to Jordan, and a gift to a child is not a transfer to a spouse or former spouse, so the $5,000 is simply lost. The passive losses are the ones added to basis.\n\n**$18,000.** This is the answer. Jordan's zero basis plus the $18,000 of suspended passive losses = $18,000, and his daughter takes it as her basis. Because the stock's $40,000 FMV exceeds $18,000, the same $18,000 applies for figuring both gain and loss.\n\n**$40,000.** This steps the basis up to FMV, the rule for property acquired from a decedent. A donee takes the donor's basis, adjusted for the passive losses.\n\nNobody ever deducts the $18,000. Instead of a deduction for Jordan, it becomes basis for his daughter, which will reduce her gain when she sells.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Jordan had sold the stock to an unrelated buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00415.mcq-concept.v1",
+      "id": "MCQ-TCP-00415.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what a gift does to the two kinds of suspended losses an S corporation shareholder can carry.\n\nA gift ends the donor's interest, and each carryforward follows its own limit:\n\n| Carryforward | On a gift |\n|---|---|\n| Suspended under the basis limit (§1366(d)) | Lost, unless the donee is a spouse or a former spouse incident to a divorce |\n| Suspended under the passive rules (§469) | Added to the basis of the interest immediately before the transfer; never deducted (§469(j)(6)) |\n\nThe basis-limited loss is personal to the shareholder. It cannot follow the stock to a donee, so Jordan's $5,000 disappears.\n\nThe passive losses are not simply lost, but a gift does not release them the way a fully taxable sale to an unrelated party would. Instead, they increase the basis of the stock just before the gift. Jordan's basis becomes $0 + $18,000 = $18,000, and the daughter takes that basis under §1015. When the FMV at the time of the gift is lower than that adjusted basis, the basis for figuring a loss cannot exceed the FMV. Here the stock is worth $40,000, more than $18,000, so one basis of $18,000 applies for gain and loss.\n\nSo the daughter's basis is $18,000. See [Gifts and Deaths](/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if the daughter later sells for $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00415.mcq-steps.v1",
+      "id": "MCQ-TCP-00415.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with Jordan's basis.** Stock basis is zero.\n2. **Sort the carryforwards.** $5,000 under the basis limit; $18,000 under the passive rules.\n3. **Drop the basis-limited loss.** It is personal to Jordan, and a daughter is not a spouse or former spouse. The $5,000 is lost.\n4. **Add the passive losses to basis.** Immediately before the gift: $0 + $18,000 = $18,000.\n5. **Carry the basis to the daughter.** She takes Jordan's adjusted basis of $18,000.\n6. **Check the loss rule.** FMV $40,000 exceeds $18,000, so the FMV limit for figuring a loss does not apply.\n\nAnswer: $18,000.\n\nOn the exam, line up the three ways an owner can leave, sale, gift, and death, against the passive carryforward. Each one treats it differently.",
       "followups": [
@@ -36,12 +36,12 @@
         "Why isn't the $5,000 loss added to basis too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00415.mcq-explain-choices": 1,
-    "MCQ-TCP-00415.mcq-concept": 1,
-    "MCQ-TCP-00415.mcq-steps": 1
+    "MCQ-TCP-00415.mcq-explain-choices": 2,
+    "MCQ-TCP-00415.mcq-concept": 2,
+    "MCQ-TCP-00415.mcq-steps": 2
   }
 }

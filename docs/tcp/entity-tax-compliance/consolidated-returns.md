@@ -340,7 +340,7 @@ A consolidated return has no noncontrolling interest: an 85%-owned member's taxa
 
 <MultipleChoice id="MCQ-TCP-00276">
 
-Bear Co. and its wholly owned subsidiary Cub Supply Inc. file a consolidated return for 2026. Cub Supply's 2026 items, none of which involves another member, are \$300,000 of operating income (sales less cost of goods sold and deductible operating expenses), a \$40,000 dividend from Polar Inc., a domestic corporation in which Cub Supply owns 25%, a \$15,000 §1231 gain on land it used in its business, and \$12,000 of cash contributions to public charities. In the first step of the consolidated computation, what is Cub Supply's separate taxable income?
+Bear Co. and its wholly owned subsidiary Cub Supply Inc. file a consolidated return for 2026. Cub Supply's 2026 items, none of which involves another member, are \$300,000 of operating income (sales less cost of goods sold and deductible operating expenses), a \$40,000 dividend from Polar Inc., a domestic corporation in which Cub Supply owns 25%, a \$15,000 Section 1231 gain on land it used in its business, and \$12,000 of cash contributions to public charities. In the first step of the consolidated computation, what is Cub Supply's separate taxable income?
 
 - \$300,000
   > This leaves out the dividend. Only the DRD waits for the group computation; the dividend itself is gross income and belongs in separate taxable income.
@@ -388,7 +388,7 @@ Charitable contributions are a consolidated item. The members' gifts are added t
 
 <MultipleChoice id="MCQ-TCP-00278">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Their ordinary taxable income, computed without capital and §1231 items, is \$400,000 for Bear Co., \$200,000 for Cub Supply, and \$0 for Kodiak Realty. Bear Co. has a \$30,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$10,000 long-term capital gain on another stock, and Kodiak Realty has a \$15,000 §1231 loss on business equipment. None of these items involves another member, and the group has no carryovers or other items. What is the group's 2026 CTI?
+Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Their ordinary taxable income, computed without capital and Section 1231 items, is \$400,000 for Bear Co., \$200,000 for Cub Supply, and \$0 for Kodiak Realty. Bear Co. has a \$30,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$10,000 long-term capital gain on another stock, and Kodiak Realty has a \$15,000 Section 1231 loss on business equipment. None of these items involves another member, and the group has no carryovers or other items. What is the group's 2026 CTI?
 
 - \$565,000
   > This deducts the group's \$20,000 net capital loss against ordinary income. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5.
@@ -413,7 +413,7 @@ If the limit applies, the group may deduct business interest expense up to its *
 
 <MultipleChoice id="MCQ-TCP-00279">
 
-The Bear Co. group's average annual gross receipts are far above the small business threshold, so the §163(j) limit applies. For 2026, the group's ATI is \$1,500,000. Kodiak Realty Inc. pays \$480,000 of interest on its bank mortgage and \$40,000 of interest to Bear Co. on an intercompany loan. Bear Co. earns \$10,000 of interest on customer accounts receivable, and no other member has interest income or expense. Kodiak Realty's own items account for \$200,000 of the group's ATI. What amount of business interest expense may the group deduct for 2026?
+The Bear Co. group's average annual gross receipts are far above the small business threshold, so the business interest expense limitation applies. For 2026, the group's ATI is \$1,500,000. Kodiak Realty Inc. pays \$480,000 of interest on its bank mortgage and \$40,000 of interest to Bear Co. on an intercompany loan. Bear Co. earns \$10,000 of interest on customer accounts receivable, and no other member has interest income or expense. Kodiak Realty's own items account for \$200,000 of the group's ATI. What amount of business interest expense may the group deduct for 2026?
 
 - \$60,000
   > This applies the limit to Kodiak Realty alone, 30% × \$200,000. The group computes one limit on the totals for all members.
@@ -492,7 +492,7 @@ When a group buys 80% or more of a loss corporation at once, the purchase is bot
 
 <MultipleChoice id="MCQ-TCP-00282">
 
-Panda Industries has owned 75% of Honey Supply Inc. since 2020. At the close of December 31, 2025, it buys another 10%, and Honey Supply joins the Panda group for 2026. Panda's ownership rose only 10 points within three years, so there is no ownership change under §382. Honey Supply brings a \$400,000 NOL from 2024. In 2026, the group's CTI before the NOL deduction is \$1,000,000, of which Honey Supply's items contribute \$150,000. What is the group's 2026 CTI?
+Panda Industries has owned 75% of Honey Supply Inc. since 2020. At the close of December 31, 2025, it buys another 10%, and Honey Supply joins the Panda group for 2026. Panda's ownership rose only 10 points within three years, so there is no ownership change. Honey Supply brings a \$400,000 NOL from 2024. In 2026, the group's CTI before the NOL deduction is \$1,000,000, of which Honey Supply's items contribute \$150,000. What is the group's 2026 CTI?
 
 - \$600,000
   > This deducts the whole \$400,000 NOL as if it were the group's own loss. Honey Supply's NOL arose before it joined the group, so it is a SRLY loss.
@@ -532,7 +532,7 @@ The SRLY rule also reaches a **net capital loss carryover** that a member brings
 
 <MultipleChoice id="MCQ-TCP-00284">
 
-Bear Co. has owned 70% of Den Builders Inc. since 2018. At the close of December 31, 2025, it buys another 15%, and Den Builders joins the Bear Co. consolidated group for 2026. Bear Co.'s ownership rose only 15 points within three years, so there is no ownership change under §382. Den Builders brings a \$60,000 net capital loss carryover from 2024. In 2026, Bear Co. has a \$100,000 long-term capital gain, Den Builders has a \$25,000 long-term capital gain, and Cub Supply Inc., another member, has a \$5,000 long-term capital loss. The group has no §1231 items. What is the group's 2026 capital gain net income?
+Bear Co. has owned 70% of Den Builders Inc. since 2018. At the close of December 31, 2025, it buys another 15%, and Den Builders joins the Bear Co. consolidated group for 2026. Bear Co.'s ownership rose only 15 points within three years, so there is no ownership change. Den Builders brings a \$60,000 net capital loss carryover from 2024. In 2026, Bear Co. has a \$100,000 long-term capital gain, Den Builders has a \$25,000 long-term capital gain, and Cub Supply Inc., another member, has a \$5,000 long-term capital loss. The group has no Section 1231 items. What is the group's 2026 capital gain net income?
 
 - \$60,000
   > This deducts the whole \$60,000 carryover against the group's gains. Den Builders' carryover arose in a separate return year, so only Den Builders' own gain can absorb it.
@@ -706,7 +706,7 @@ A corporation that leaves a consolidated group generally cannot be included in t
 
 <MultipleChoice id="MCQ-TCP-00291">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. have filed consolidated returns since 2018. In 2026, Bear Co. has a \$50,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$20,000 long-term capital gain on other stock, and Kodiak Realty has no capital or §1231 items. The group's ordinary income is \$600,000. Its consolidated capital gain net income was \$12,000 for 2023, \$10,000 for 2024, and \$0 for 2025, and none of it has been offset by another carryback. What amount of the 2026 consolidated net capital loss carries forward to 2027?
+Bear Co., Cub Supply Inc., and Kodiak Realty Inc. have filed consolidated returns since 2018. In 2026, Bear Co. has a \$50,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$20,000 long-term capital gain on other stock, and Kodiak Realty has no capital or Section 1231 items. The group's ordinary income is \$600,000. Its consolidated capital gain net income was \$12,000 for 2023, \$10,000 for 2024, and \$0 for 2025, and none of it has been offset by another carryback. What amount of the 2026 consolidated net capital loss carries forward to 2027?
 
 - \$0
   > This deducts what is left after the carrybacks against 2026 ordinary income. A consolidated net capital loss cannot offset ordinary income.
@@ -740,7 +740,7 @@ A member that leaves takes the part of the CNOL attributed to it that the group 
 
 <MultipleChoice id="MCQ-TCP-00293">
 
-Panda Industries has owned 72% of Sloth Security Inc. since 2017. At the close of December 31, 2025, it buys another 10%, and Sloth Security joins the Panda group for 2026. Panda's ownership rose only 10 points within three years, so there is no ownership change under §382. Sloth Security brings a \$200,000 NOL from 2024. In 2026, Sloth Security's items produce a \$50,000 loss, and the other members' items produce \$600,000 of income. What is the group's 2026 CTI?
+Panda Industries has owned 72% of Sloth Security Inc. since 2017. At the close of December 31, 2025, it buys another 10%, and Sloth Security joins the Panda group for 2026. Panda's ownership rose only 10 points within three years, so there is no ownership change. Sloth Security brings a \$200,000 NOL from 2024. In 2026, Sloth Security's items produce a \$50,000 loss, and the other members' items produce \$600,000 of income. What is the group's 2026 CTI?
 
 - \$350,000
   > This deducts the whole \$200,000 NOL as if it were the group's own loss. It arose before Sloth Security joined, so it is a SRLY loss, usable only against Sloth Security's own contribution to CTI.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01211",
-  "hash": "226e21fa09fa",
+  "hash": "3e12f5cd8d70",
   "answers": [
     {
-      "id": "MCQ-TCP-01211.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01211.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is 51.5%. Entity attribution multiplies through every link of a chain of ownership, and family attribution then adds all of a family member's shares.\n\n**31.5%.** This multiplies through the chain correctly, 70% × 60% × 75% = 31.5%, but leaves out Ellis's 20%. A spouse is family under §267, and all of a family member's shares are attributed, so Ellis's 20% is added in full.\n\n**51.5%.** This is the answer: 31.5% through the chain plus Ellis's 20%. It is more than 50%, so Avery and Sloth Security are related.\n\n**65%.** This treats Avery as owning all of Polar's holdings because she controls Polar, so it computes 60% × 75% = 45% and adds Ellis's 20%. Control does not change the math: each owner picks up only its share of the entity below, so Avery's 70% of Polar is a link like the others.\n\n**95%.** This attributes all of Cub's 75% stake to Avery because each corporation in the chain controls the next, then adds Ellis's 20%. Entity attribution is proportionate at every level, so the stake shrinks as it moves up: 75% becomes 45% at Polar and 31.5% at Avery.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Cub's stake in Sloth | Owned directly | 75% |\n| Attributed to Polar | 60% × 75% | 45% |\n| Attributed to Avery | 70% × 45% | 31.5% |\n| Add Ellis's shares | 31.5% + 20% | 51.5% |",
       "followups": [
@@ -12,10 +12,10 @@
         "Is Ellis treated as owning Avery's 31.5% too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01211.mcq-concept.v1",
+      "id": "MCQ-TCP-01211.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests constructive ownership through a chain of entities. The idea: if you own part of a company that owns part of another company, you indirectly own a slice of the second company, and the slice gets thinner at each level. Family members' shares, by contrast, are counted in full.\n\nThe rule: stock owned by a corporation is treated as owned proportionately by its shareholders, and stock attributed from an entity is treated as actually owned, so it keeps moving up the chain and on to family. Multiply through the chain for entity attribution, but add in full for family attribution.\n\nCub owns 75% of Sloth Security. Polar owns 60% of Cub, so Polar is treated as owning 60% × 75% = 45% of Sloth. Avery owns 70% of Polar, so she is treated as owning 70% × 45% = 31.5%. Her husband, Ellis, owns 20% of Sloth, and all of it is attributed to her. Her total is 31.5% + 20% = 51.5%, more than 50%, so she and Sloth Security are related, and a loss on a sale between them would be disallowed.\n\nThe chapter's example and exam tip are in [Chains of Ownership](/tcp/property-transactions/related-party-transactions#chains-of-ownership).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Avery owned only 60% of Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01211.mcq-steps.v1",
+      "id": "MCQ-TCP-01211.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start at the bottom of the chain.** Cub owns 75% of Sloth Security.\n2. **Attribute to Polar.** Polar owns 60% of Cub: 60% × 75% = 45%.\n3. **Attribute to Avery.** Avery owns 70% of Polar: 70% × 45% = 31.5%.\n4. **Add family attribution in full.** Ellis, Avery's husband, owns 20%: 31.5% + 20% = 51.5%.\n5. **Apply the test.** 51.5% is more than 50%, so Avery and Sloth Security are related.\n\nThe answer is 51.5%. On the exam, multiply down the chain for entities, then add family shares in full.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a sibling's Sloth shares change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01211.mcq-explain-choices": 1,
-    "MCQ-TCP-01211.mcq-concept": 1,
-    "MCQ-TCP-01211.mcq-steps": 1
+    "MCQ-TCP-01211.mcq-explain-choices": 2,
+    "MCQ-TCP-01211.mcq-concept": 2,
+    "MCQ-TCP-01211.mcq-steps": 2
   }
 }

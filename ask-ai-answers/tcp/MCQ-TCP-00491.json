@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00491",
-  "hash": "f3f81e1469e7",
+  "hash": "d319043bae8c",
   "answers": [
     {
-      "id": "MCQ-TCP-00491.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00491.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"It loses its exemption and must apply again to be recognized.\" Not filing a required annual return for 3 consecutive years revokes the exemption automatically.\n\n**It keeps its exemption but must file the three late returns.** Filing late does not cure the problem. Once three consecutive required returns go unfiled, the revocation is automatic, effective as of the due date of the third return.\n\n**It loses its exemption and must apply again to be recognized.** This is the answer. Honey Bear missed 2023, 2024, and 2025, three consecutive years, so its exemption is revoked as of the due date of its 2025 return. To be exempt again, it must file a new application for recognition.\n\n**It keeps its exemption because its receipts are well under $50,000.** Small size changes which return is required, not whether one is. Organizations whose gross receipts are normally $50,000 or less file the Form 990-N e-Postcard, and the revocation rule applies to them as well.\n\n**Its exemption is suspended until it files all three missing returns.** The exemption is revoked, not suspended, and filing the missing returns does not restore it. Honey Bear must apply again.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would a church lose its exemption the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00491.mcq-concept.v1",
+      "id": "MCQ-TCP-00491.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests automatic revocation for failure to file. Every exempt organization must file an annual return unless it is excused, as churches are, and the Code enforces the duty with a blunt rule: an organization that does not file a required annual return or notice for **3 consecutive years** loses its exemption automatically.\n\nThe rule has three parts:\n\n1. **Who it covers:** every organization required to file, including the smallest. An organization whose gross receipts are normally $50,000 or less files the Form 990-N e-Postcard, so it can miss three years too.\n2. **When it takes effect:** automatically, as of the due date of the third missed return.\n3. **How to come back:** the organization must apply again to be recognized. Filing the missing returns late does not restore the exemption.\n\nHoney Bear is a public charity with gross receipts of about $30,000, so its required return each year was the Form 990-N. It filed nothing for 2023, 2024, and 2025, three consecutive years, so its exemption was revoked automatically, and it must reapply. See [What Can Cost an Organization Its Exemption](/tcp/entity-tax-compliance/tax-exempt-organizations#what-can-cost-an-organization-its-exemption).",
       "followups": [
@@ -24,12 +24,12 @@
         "Can a private foundation file the Form 990-N?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00491.mcq-explain-choices": 1,
-    "MCQ-TCP-00491.mcq-concept": 1,
+    "MCQ-TCP-00491.mcq-explain-choices": 2,
+    "MCQ-TCP-00491.mcq-concept": 2,
     "MCQ-TCP-00491.mcq-remember": 1
   }
 }

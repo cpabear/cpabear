@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01328",
-  "hash": "3b4d172122d1",
+  "hash": "9034a0029f2d",
   "answers": [
     {
-      "id": "MCQ-AUD-01328.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01328.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"The firm may include suggestions for remedial action in the letter.\" AU-C 265 allows the auditor's communication to include suggestions for remedial action and to describe management's responses, but requires neither.\n\n**The firm must obtain and evaluate management's response before sending.** AU-C 265 does not require the auditor to evaluate management's response, or to wait for one. The written communication is due by its deadline, no later than 60 days after the February 28, Year 2, release date, whether or not management has answered.\n\n**The letter must describe the corrective actions management plans.** The communication may describe management's actual or proposed responses, but this is optional. Management has not written a response yet, and the letter can go without one.\n\n**The firm may include suggestions for remedial action.** This is the answer. Suggestions are allowed, so the firm can give the committee what it asked for. They are additions, not required elements.\n\n**Adding suggestions lets the firm leave out the restricted-use alert.** Optional content never replaces required content. The letter still contains the definition of a material weakness (and of a significant deficiency, where relevant), a description of the deficiency and its potential effects, context explaining the limits of the audit, and the alert restricting its use.\n\n| Element | Required? |\n|---|---|\n| Definitions | Yes |\n| Description and potential effects | Yes |\n| Context on the limits of the audit | Yes |\n| Restricted-use alert | Yes |\n| Suggestions for remedial action | No, optional |\n| Management's actual or proposed responses | No, optional |",
       "followups": [
@@ -12,10 +12,10 @@
         "Can management's promise to fix it delay the letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01328.mcq-concept.v1",
+      "id": "MCQ-AUD-01328.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how management's response, and the auditor's own suggestions, relate to the auditor's written communication of deficiencies.\n\nThe idea: the auditor's letter has a fixed core. It defines the terms, describes the problems, explains what an audit does and does not do, and limits who may use it. Around that core, the auditor and management may add helpful material, but the core never shrinks and the deadline never moves.\n\nThe rule: AU-C 265 does not require the auditor's communication to include management's response, and it does not require the auditor to evaluate one. The auditor may include suggestions for remedial action, and the communication may describe management's actual or proposed responses, but neither is a required element. If management's own written response is included in a document with the auditor's communication, the auditor may add a paragraph disclaiming an opinion on it. A promise to fix the deficiencies does not delay or replace the written communication.\n\nApplied here: Grizzly's audit committee wants suggestions for fixing the material weakness. The firm may add them. It does not need to wait for management's response, evaluate one, or describe management's plans, and it keeps the definitions, the description and potential effects, the context, and the restricted-use alert.\n\nSee [Management's Response to the Written Communication](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#managements-response-to-the-written-communication).",
       "followups": [
@@ -24,11 +24,11 @@
         "Who may use the letter under the restricted-use alert?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01328.mcq-explain-choices": 1,
-    "MCQ-AUD-01328.mcq-concept": 1
+    "MCQ-AUD-01328.mcq-explain-choices": 2,
+    "MCQ-AUD-01328.mcq-concept": 2
   }
 }

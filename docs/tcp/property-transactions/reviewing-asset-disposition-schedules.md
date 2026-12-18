@@ -96,7 +96,7 @@ The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000.
 
 <MultipleChoice id="MCQ-TCP-00768">
 
-In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent, and Riley will deduct the missing \$20,000 by filing Form 3115 with the 2026 return. Riley had no other §1231 transactions in 2026 and no §1231 losses in earlier years. What amount of the gain on the building is unrecaptured §1250 gain?
+In 2026, Riley sold a small office building to an unrelated buyer. The part of the price allocated to the building, apart from the land, is \$420,000, and there were no selling expenses. The building cost \$390,000 and is depreciated straight-line, and the depreciation allowable through the sale totals \$80,000. Riley's returns claimed only \$60,000, because none was claimed for 2021 and 2022, when the building stood vacant while listed for rent, and Riley will deduct the missing \$20,000 by filing Form 3115 with the 2026 return. Riley had no other Section 1231 transactions in 2026 and no Section 1231 losses in earlier years. What amount of the gain on the building is unrecaptured Section 1250 gain?
 
 - \$0
   > This confuses §1250 recapture, which is zero for straight-line depreciation, with unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation.
@@ -220,7 +220,7 @@ Jordan owns 30% directly and 40% through family attribution from his daughter, 7
 
 <MultipleChoice id="MCQ-TCP-00771">
 
-Cub Outfitters Inc., a C corporation, has a \$300,000 capital loss carryover from 2024. Its draft 2026 Form 4797 reports all of the year's sales, each to an unrelated buyer, in Part I, for a net §1231 gain of \$330,000: a \$150,000 gain on land, a \$100,000 gain on a machine on which Cub claimed \$140,000 of depreciation, and an \$80,000 gain on a warehouse on which it claimed \$100,000 of straight-line depreciation. Cub held each asset more than one year and had no §1231 losses from 2021 through 2025. After correcting the character of the gains, what capital loss carryover does Cub have to 2027?
+Cub Outfitters Inc., a C corporation, has a \$300,000 capital loss carryover from 2024. Its draft 2026 Form 4797 reports all of the year's sales, each to an unrelated buyer, in Part I, for a net Section 1231 gain of \$330,000: a \$150,000 gain on land, a \$100,000 gain on a machine on which Cub claimed \$140,000 of depreciation, and an \$80,000 gain on a warehouse on which it claimed \$100,000 of straight-line depreciation. Cub held each asset more than one year and had no Section 1231 losses from 2021 through 2025. After correcting the character of the gains, what capital loss carryover does Cub have to 2027?
 
 - \$0
   > This is the draft's result. Once the recapture is removed, the net §1231 gain is too small to absorb the whole carryover.
@@ -273,7 +273,7 @@ Software checks forms against each other, against information returns, and again
 
 <MultipleChoice id="MCQ-TCP-00773">
 
-Morgan, who is single, sold a rental property that he had held for 12 years and used in his rental business to an unrelated buyer in 2026 for \$900,000. The contract allocates \$250,000 of the price to the land and \$650,000 to the building. The land cost \$150,000, and the building cost \$600,000 and has \$180,000 of straight-line depreciation. The draft return reports the property on one line in Form 4797, Part I, coded as land, with a \$330,000 gain and no unrecaptured §1250 gain. Morgan had no other §1231 transactions in 2026 and none in the prior five years. What amount of unrecaptured §1250 gain should Morgan report?
+Morgan, who is single, sold a rental property that he had held for 12 years and used in his rental business to an unrelated buyer in 2026 for \$900,000. The contract allocates \$250,000 of the price to the land and \$650,000 to the building. The land cost \$150,000, and the building cost \$600,000 and has \$180,000 of straight-line depreciation. The draft return reports the property on one line in Form 4797, Part I, coded as land, with a \$330,000 gain and no unrecaptured Section 1250 gain. Morgan had no other Section 1231 transactions in 2026 and none in the prior five years. What amount of unrecaptured Section 1250 gain should Morgan report?
 
 - [o] \$180,000
   > The building's gain is \$650,000 - \$420,000 = \$230,000, and the part that reflects its \$180,000 of depreciation is taxed at up to 25%.
@@ -344,7 +344,7 @@ The gain is \$200,000 - (\$50,000 adjusted basis + \$10,000 of selling expenses)
 
 <MultipleChoice id="MCQ-TCP-00776">
 
-Jesse, who is single, paid \$80,000 in 2019 for stock issued to him directly by Sun Bear Roasters Inc., a domestic coffee roaster that raised \$500,000 in total for its stock. The stock became worthless in 2026. In 2026, Jesse also sold land used in his business, held for four years, to an unrelated buyer at a \$12,000 gain. He had no other capital or §1231 transactions in 2026, no §1231 losses in 2021 through 2025, and no capital loss carryover into 2026. What capital loss carryover should Jesse have to 2027?
+Jesse, who is single, paid \$80,000 in 2019 for stock issued to him directly by Sun Bear Roasters Inc., a domestic coffee roaster that raised \$500,000 in total for its stock. The stock became worthless in 2026. In 2026, Jesse also sold land used in his business, held for four years, to an unrelated buyer at a \$12,000 gain. He had no other capital or Section 1231 transactions in 2026, no Section 1231 losses in 2021 through 2025, and no capital loss carryover into 2026. What capital loss carryover should Jesse have to 2027?
 
 - \$0
   > This applies the \$100,000 limit for a joint return, which would make the whole loss ordinary. Jesse is single, so the limit is \$50,000.
@@ -361,7 +361,7 @@ The stock qualifies under §1244: Jesse is the original holder, the stock was is
 
 <MultipleChoice id="MCQ-TCP-00777">
 
-Pat, who is single, sold an office building on leased land to an unrelated buyer in 2026 at a \$150,000 gain. Pat had held the building for nine years and claimed \$100,000 of straight-line depreciation on it. Also in 2026, Pat sold stock held as an investment for three years at a \$30,000 loss. Pat had no other capital or §1231 transactions in 2026, no §1231 losses in 2021 through 2025, and no capital loss carryover. What amount of Pat's gain is taxed at a maximum rate of 25%?
+Pat, who is single, sold an office building on leased land to an unrelated buyer in 2026 at a \$150,000 gain. Pat had held the building for nine years and claimed \$100,000 of straight-line depreciation on it. Also in 2026, Pat sold stock held as an investment for three years at a \$30,000 loss. Pat had no other capital or Section 1231 transactions in 2026, no Section 1231 losses in 2021 through 2025, and no capital loss carryover. What amount of Pat's gain is taxed at a maximum rate of 25%?
 
 - \$20,000
   > This is the gain taxed at 0%, 15%, or 20% after the stock loss. The 25% layer is the part of the building's gain that reflects depreciation.
@@ -378,7 +378,7 @@ The building's \$150,000 gain is a net §1231 gain, so it is long-term capital g
 
 <MultipleChoice id="MCQ-TCP-00778">
 
-Skyler, a sole proprietor, had two events in 2026 involving business property held more than one year. A storm damaged a machine with an adjusted basis of \$30,000: its FMV fell from \$45,000 to \$20,000, and the insurer paid \$4,000. Skyler also sold land used in the business to an unrelated buyer at a \$50,000 gain. Skyler had no other casualty or §1231 transactions in 2026 and no §1231 losses in 2021 through 2025. What ordinary loss and what net §1231 gain should Skyler report, respectively?
+Skyler, a sole proprietor, had two events in 2026 involving business property held more than one year. A storm damaged a machine with an adjusted basis of \$30,000: its FMV fell from \$45,000 to \$20,000, and the insurer paid \$4,000. Skyler also sold land used in the business to an unrelated buyer at a \$50,000 gain. Skyler had no other casualty or Section 1231 transactions in 2026 and no Section 1231 losses in 2021 through 2025. What ordinary loss and what net Section 1231 gain should Skyler report, respectively?
 
 - \$0; \$29,000
   > This measures the loss correctly but puts it in the main §1231 netting. Casualty gains and losses are netted among themselves first, and a net casualty loss is ordinary.

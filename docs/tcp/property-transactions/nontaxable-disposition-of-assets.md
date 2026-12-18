@@ -36,7 +36,7 @@ For real property, "like kind" is very broad. Any real property held for busines
 
 <MultipleChoice id="MCQ-TCP-00636">
 
-Which of the following exchanges by Bear Co. qualifies for nonrecognition as a like-kind exchange under §1031? In each, Bear gives up the first property and receives the second.
+Which of the following exchanges by Bear Co. qualifies for nonrecognition as a like-kind exchange? In each, Bear gives up the first property and receives the second.
 
 - [o] A rental apartment building, for vacant land held for investment
   > Both are real property held for business or investment, and improved and unimproved real property are like kind to each other.
@@ -245,7 +245,7 @@ The [Related Party Transactions](/tcp/property-transactions/related-party-transa
 
 <MultipleChoice id="MCQ-TCP-00642">
 
-In June 2026, Morgan exchanges investment land (adjusted basis \$120,000, FMV \$400,000) with her brother, Drew, for his rental building (FMV \$400,000), and both report the exchange under §1031. In September 2027, Drew sells the land to an unrelated buyer for \$430,000. Morgan still owns the building, and no exception to the related party rule applies. What amount of gain does Morgan recognize in 2027?
+In June 2026, Morgan exchanges investment land (adjusted basis \$120,000, FMV \$400,000) with her brother, Drew, for his rental building (FMV \$400,000), and both report the exchange as a like-kind exchange. In September 2027, Drew sells the land to an unrelated buyer for \$430,000. Morgan still owns the building, and no exception to the related party rule applies. What amount of gain does Morgan recognize in 2027?
 
 - \$0
   > This assumes the rule turns only on whether Morgan keeps what she received. In an exchange between related parties, a disposition by either party within 2 years ends the deferral.
@@ -301,7 +301,7 @@ Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Securit
 
 <MultipleChoice id="MCQ-TCP-00643">
 
-On October 20, 2026, Bear Co., a calendar-year corporation, transfers a warehouse to a buyer, and a qualified intermediary holds the \$800,000 of proceeds. On November 20, 2026, Bear identifies a replacement office building in writing. Bear's 2026 return is due April 15, 2027, and Bear does not extend it. What is the latest date on which Bear can receive the office building for the exchange to qualify under §1031?
+On October 20, 2026, Bear Co., a calendar-year corporation, transfers a warehouse to a buyer, and a qualified intermediary holds the \$800,000 of proceeds. On November 20, 2026, Bear identifies a replacement office building in writing. Bear's 2026 return is due April 15, 2027, and Bear does not extend it. What is the latest date on which Bear can receive the office building for the exchange to qualify as a like-kind exchange?
 
 - December 4, 2026
   > This is the end of the 45-day identification period. Bear met that deadline on November 20, and receiving the property has its own, later deadline.
@@ -348,7 +348,7 @@ Typically, when the old property sells, a qualified intermediary takes the proce
 
 <MultipleChoice id="MCQ-TCP-00645">
 
-Polar Inc. plans to exchange a warehouse it uses in its business for an office building that is for sale now. Polar has not yet found a buyer for the warehouse, and the building's seller will not wait. In each arrangement below, every required agreement is signed on time, and Polar identifies the warehouse in writing within 45 days. Which arrangement lets Polar defer its gain on the warehouse under §1031?
+Polar Inc. plans to exchange a warehouse it uses in its business for an office building that is for sale now. Polar has not yet found a buyer for the warehouse, and the building's seller will not wait. In each arrangement below, every required agreement is signed on time, and Polar identifies the warehouse in writing within 45 days. Which arrangement lets Polar defer its gain on the warehouse in a like-kind exchange?
 
 - Polar buys the building itself and sells the warehouse to a buyer 3 months later
   > Polar would own both properties at once. A purchase followed by a separate sale is not an exchange, so the gain on the warehouse is taxable.
@@ -506,7 +506,7 @@ Section 1033 lets an owner defer a gain from an involuntary conversion by reinve
 
 <MultipleChoice id="MCQ-TCP-00651">
 
-The city condemns a parking garage that Polar Inc. owns and uses in its business (adjusted basis \$300,000). Instead of paying cash, the city transfers to Polar another parking garage, worth \$520,000, which Polar will use the same way. Polar makes no election under §1033. What gain does Polar recognize, and what is its basis in the new garage, respectively?
+The city condemns a parking garage that Polar Inc. owns and uses in its business (adjusted basis \$300,000). Instead of paying cash, the city transfers to Polar another parking garage, worth \$520,000, which Polar will use the same way. Polar makes no election to defer gain under the involuntary conversion rules. What gain does Polar recognize, and what is its basis in the new garage, respectively?
 
 - \$0; \$80,000
   > This subtracts the \$220,000 deferred gain from the old garage's basis. The deferred gain reduces the new garage's \$520,000 value, which leaves the old \$300,000 basis.
@@ -537,7 +537,7 @@ The replacement standard for **condemned business or investment real property** 
 
 <MultipleChoice id="MCQ-TCP-00652">
 
-On August 14, 2026, the state condemned an office building that Grizzly Inc., a calendar-year corporation, held for rental to tenants. The state paid Grizzly an award that day, and Grizzly realized a gain. Grizzly elects §1033 and plans to buy a warehouse to lease to tenants. What is the last day on which Grizzly can buy the replacement property and defer all of the gain?
+On August 14, 2026, the state condemned an office building that Grizzly Inc., a calendar-year corporation, held for rental to tenants. The state paid Grizzly an award that day, and Grizzly realized a gain. Grizzly elects to defer the gain under the involuntary conversion rules and plans to buy a warehouse to lease to tenants. What is the last day on which Grizzly can buy the replacement property and defer all of the gain?
 
 - February 10, 2027
   > This is 180 days after the condemnation, the deadline for receiving property in a deferred §1031 exchange. Section 1033 has its own, longer replacement periods.
@@ -554,7 +554,7 @@ Because the building was condemned real property held for business use, two spec
 
 <MultipleChoice id="MCQ-TCP-00653">
 
-A fire destroys a warehouse that Bear Co., a calendar-year corporation, owned and used to store its inventory. In 2026, Bear receives insurance proceeds that exceed the warehouse's adjusted basis, and it elects §1033. Which of the following purchases qualifies as replacement property?
+A fire destroys a warehouse that Bear Co., a calendar-year corporation, owned and used to store its inventory. In 2026, Bear receives insurance proceeds that exceed the warehouse's adjusted basis, and it elects to defer the gain under the involuntary conversion rules. Which of the following purchases qualifies as replacement property?
 
 - An office building bought in 2027 for use as Bear's headquarters
   > An office building is like kind to a warehouse, but the like-kind standard applies only to condemned business or investment real property. A destroyed building needs a replacement that serves the same function.
@@ -587,7 +587,7 @@ When the election is made, the holding period of the converted property tacks on
 
 <MultipleChoice id="MCQ-TCP-00654">
 
-A fire destroys a packaging machine that Polar Inc. has used in its business for four years. The machine's adjusted basis was \$80,000, and Polar receives \$200,000 of insurance proceeds. Within a year, Polar buys a replacement machine for \$230,000 and elects §1033. What is Polar's basis in the replacement machine?
+A fire destroys a packaging machine that Polar Inc. has used in its business for four years. The machine's adjusted basis was \$80,000, and Polar receives \$200,000 of insurance proceeds. Within a year, Polar buys a replacement machine for \$230,000 and elects to defer the gain under the involuntary conversion rules. What is Polar's basis in the replacement machine?
 
 - [o] \$110,000
   > Polar reinvested more than the proceeds, so the whole \$120,000 gain is deferred, and the machine's \$230,000 cost is reduced by it.
@@ -612,7 +612,7 @@ On the other side, §1033 compares the proceeds with the **cost** of the replace
 
 <MultipleChoice id="MCQ-TCP-00655">
 
-A storm destroys a rental building owned by Panda Industries (adjusted basis \$180,000), which is subject to a \$100,000 mortgage. In 2026, the insurer pays \$420,000: \$100,000 to the lender and \$320,000 to Panda. In 2027, Panda pays \$350,000 of cash for a replacement rental building, and it elects §1033. What amount of gain does Panda recognize?
+A storm destroys a rental building owned by Panda Industries (adjusted basis \$180,000), which is subject to a \$100,000 mortgage. In 2026, the insurer pays \$420,000: \$100,000 to the lender and \$320,000 to Panda. In 2027, Panda pays \$350,000 of cash for a replacement rental building, and it elects to defer the gain under the involuntary conversion rules. What amount of gain does Panda recognize?
 
 - \$0
   > This compares the replacement's cost with only the \$320,000 Panda received. The \$100,000 paid to the lender is part of the proceeds too.
@@ -629,7 +629,7 @@ Panda's proceeds are \$420,000, including the \$100,000 the insurer paid to the 
 
 <MultipleChoice id="MCQ-TCP-00656">
 
-In 2026, a fire destroys a warehouse that Kodiak Corp. used in its business (adjusted basis \$300,000). Kodiak receives \$700,000 of insurance proceeds and uses all of it to pay off a bank loan on its delivery trucks. In 2027, Kodiak buys a replacement warehouse for \$750,000, paying \$150,000 of cash and borrowing \$600,000 secured by the new warehouse. Kodiak elects §1033. What is Kodiak's basis in the replacement warehouse?
+In 2026, a fire destroys a warehouse that Kodiak Corp. used in its business (adjusted basis \$300,000). Kodiak receives \$700,000 of insurance proceeds and uses all of it to pay off a bank loan on its delivery trucks. In 2027, Kodiak buys a replacement warehouse for \$750,000, paying \$150,000 of cash and borrowing \$600,000 secured by the new warehouse. Kodiak elects to defer the gain under the involuntary conversion rules. What is Kodiak's basis in the replacement warehouse?
 
 - [o] \$350,000
   > The \$750,000 cost, borrowed money included, exceeds the proceeds, so the whole \$400,000 gain is deferred and reduces that cost.
@@ -686,7 +686,7 @@ Recognized gain can **never exceed** realized gain. Here the unreinvested procee
 
 <MultipleChoice id="MCQ-TCP-00657">
 
-A flood destroys a warehouse that Panda Industries used in its business (adjusted basis \$240,000). In 2026, Panda receives \$400,000 of insurance proceeds. In 2027, it buys a replacement warehouse for \$210,000 and uses the rest of the proceeds to pay down a bank loan. Panda elects §1033. What are Panda's recognized gain and its basis in the replacement warehouse, respectively?
+A flood destroys a warehouse that Panda Industries used in its business (adjusted basis \$240,000). In 2026, Panda receives \$400,000 of insurance proceeds. In 2027, it buys a replacement warehouse for \$210,000 and uses the rest of the proceeds to pay down a bank loan. Panda elects to defer the gain under the involuntary conversion rules. What are Panda's recognized gain and its basis in the replacement warehouse, respectively?
 
 - \$0; \$50,000
   > This defers the whole gain because the \$210,000 reinvested exceeds the \$160,000 gain, the rule for a qualified opportunity fund. Under §1033, gain is recognized to the extent the proceeds are not reinvested.
@@ -715,7 +715,7 @@ The election to defer is made on the return for the year the gain is realized, o
 
 <MultipleChoice id="MCQ-TCP-00658">
 
-On November 20, 2026, a fire destroys a warehouse that Bear Co., a calendar-year corporation, uses in its business. On February 5, 2027, the insurer pays Bear's claim, and the payment exceeds the warehouse's adjusted basis. Bear elects §1033. What is the last day on which Bear can buy a replacement warehouse and defer all of its gain?
+On November 20, 2026, a fire destroys a warehouse that Bear Co., a calendar-year corporation, uses in its business. On February 5, 2027, the insurer pays Bear's claim, and the payment exceeds the warehouse's adjusted basis. Bear elects to defer the gain under the involuntary conversion rules. What is the last day on which Bear can buy a replacement warehouse and defer all of its gain?
 
 - November 20, 2028
   > This counts 2 years from the fire. The period runs from the close of the tax year in which the gain is realized, not from the date of the casualty.
@@ -732,7 +732,7 @@ The replacement period for property destroyed by fire ends 2 years after the clo
 
 <MultipleChoice id="MCQ-TCP-00659">
 
-A flood destroys a warehouse that Grizzly Inc., a calendar-year corporation, used in its business (adjusted basis \$200,000). Grizzly receives \$500,000 of insurance proceeds in 2026 and, planning to build a replacement costing at least \$500,000, elects §1033 on its timely filed 2026 return. In 2028, Grizzly buys a replacement warehouse for \$440,000. How should Grizzly report the gain?
+A flood destroys a warehouse that Grizzly Inc., a calendar-year corporation, used in its business (adjusted basis \$200,000). Grizzly receives \$500,000 of insurance proceeds in 2026 and, planning to build a replacement costing at least \$500,000, elects on its timely filed 2026 return to defer the gain under the involuntary conversion rules. In 2028, Grizzly buys a replacement warehouse for \$440,000. How should Grizzly report the gain?
 
 - No gain, because its 2026 election stands
   > An election does not protect proceeds that are never reinvested. Gain is recognized to the extent the proceeds exceed the replacement's cost.
@@ -761,7 +761,7 @@ There is one exception: the rule does not apply to the extent the related person
 
 <MultipleChoice id="MCQ-TCP-00660">
 
-Each of the following taxpayers had property destroyed by fire in 2026 and had no other involuntary conversions that year. Each elects §1033 and, within the replacement period, buys qualifying replacement property from a related person who has owned it for many years. Which taxpayer can defer its gain?
+Each of the following taxpayers had property destroyed by fire in 2026 and had no other involuntary conversions that year. Each elects to defer its gain under the involuntary conversion rules and, within the replacement period, buys qualifying replacement property from a related person who has owned it for many years. Which taxpayer can defer its gain?
 
 - [o] Drew, an individual with a realized gain of \$80,000
   > An individual whose realized gains from involuntary conversions total \$100,000 or less may buy replacement property from a related person.
@@ -823,7 +823,7 @@ A sale of the client's **principal residence** is the other common case of untax
 
 <MultipleChoice id="MCQ-TCP-00662">
 
-Casey, who is single, had owned and lived in her home as her principal residence for six years when a fire destroyed it in 2026. Her adjusted basis in the home was \$200,000, and her insurer paid \$650,000. In 2027, she buys a replacement home for \$380,000 and elects §1033 for any gain that is not excluded. What amount of gain must Casey recognize?
+Casey, who is single, had owned and lived in her home as her principal residence for six years when a fire destroyed it in 2026. Her adjusted basis in the home was \$200,000, and her insurer paid \$650,000. In 2027, she buys a replacement home for \$380,000 and elects to defer, under the involuntary conversion rules, any gain that is not excluded. What amount of gain must Casey recognize?
 
 - [o] \$20,000
   > The \$250,000 exclusion applies first, leaving \$200,000 of gain. For §1033, the \$650,000 of proceeds is reduced by the \$250,000 excluded, and Casey reinvested all but \$20,000 of the remaining \$400,000.
@@ -840,7 +840,7 @@ Casey's realized gain is \$650,000 - \$200,000 = \$450,000. A destroyed principa
 
 <MultipleChoice id="MCQ-TCP-00663">
 
-In 2023, Jordan exchanged a rental condominium for a rental house in a valid §1031 exchange. Jordan rented out the house until 2024, then moved in and has used it as a principal residence since. Jordan, who is single, plans to sell the house at a gain and claim the §121 exclusion. Which of the following is a condition for the exclusion?
+In 2023, Jordan exchanged a rental condominium for a rental house in a valid like-kind exchange. Jordan rented out the house until 2024, then moved in and has used it as a principal residence since. Jordan, who is single, plans to sell the house at a gain and claim the exclusion of gain on the sale of a principal residence. Which of the following is a condition for the exclusion?
 
 - Jordan must reinvest the proceeds in another home within 2 years
   > This confuses §121 with §1033, which defers gain only when proceeds are reinvested. The §121 exclusion requires no reinvestment.
@@ -870,7 +870,7 @@ The §121 exclusion requires that the taxpayer owned and used the home as a prin
 
 <MultipleChoice id="MCQ-TCP-00664">
 
-Kodiak Partners reported a deferred like-kind exchange of a warehouse for an office building, using a qualified intermediary. Which of the following findings from the review of the exchange documents means that the exchange fails to qualify under §1031?
+Kodiak Partners reported a deferred like-kind exchange of a warehouse for an office building, using a qualified intermediary. Which of the following findings from the review of the exchange documents means that the exchange fails to qualify as a like-kind exchange?
 
 - The office building was identified in writing on day 44
   > Written identification within 45 days after the transfer is timely.
@@ -941,7 +941,7 @@ The threat must be real: the owner must have been notified or have reasonable gr
 
 <MultipleChoice id="MCQ-TCP-00666">
 
-Kodiak Partners receives written notice that the state will condemn its warehouse (adjusted basis \$260,000) to widen a highway. Before the condemnation, Kodiak sells the warehouse to the state for \$500,000. Eighteen months later, it buys a replacement warehouse for \$440,000 and elects §1033. What are Kodiak's recognized gain and its basis in the replacement warehouse, respectively?
+Kodiak Partners receives written notice that the state will condemn its warehouse (adjusted basis \$260,000) to widen a highway. Before the condemnation, Kodiak sells the warehouse to the state for \$500,000. Eighteen months later, it buys a replacement warehouse for \$440,000 and elects to defer the gain under the involuntary conversion rules. What are Kodiak's recognized gain and its basis in the replacement warehouse, respectively?
 
 - \$0; \$200,000
   > This defers the whole \$240,000 gain. Gain is recognized to the extent the \$500,000 of proceeds exceeds the \$440,000 reinvested.
@@ -1005,7 +1005,7 @@ Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of
 
 <MultipleChoice id="MCQ-TCP-00668">
 
-On February 1, 2026, in an exchange that qualifies under §1031, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells the truck at a gain; she still holds the building for rent. When did Morgan's holding periods for the building and for the truck begin, respectively?
+On February 1, 2026, in an exchange that qualifies as a like-kind exchange, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells the truck at a gain; she still holds the building for rent. When did Morgan's holding periods for the building and for the truck begin, respectively?
 
 - In 2019; in 2019
   > This tacks the land's holding period onto the truck too. The truck is boot, not like-kind property, and boot property received starts a new holding period.
@@ -1039,7 +1039,7 @@ Kodiak's amount realized is \$700,000 + \$100,000 - \$250,000 - \$50,000 = \$500
 
 <MultipleChoice id="MCQ-TCP-00670">
 
-In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV \$300,000) with her father for his investment land (adjusted basis \$180,000, FMV \$300,000), and both report the exchange under §1031. Her father holds the building for rent. In 2027, a fire destroys the building, and her father receives \$320,000 of insurance proceeds. Later in 2027, he buys a replacement rental building for \$290,000 and elects §1033. What gain do Casey and her father recognize because of the fire, respectively?
+In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV \$300,000) with her father for his investment land (adjusted basis \$180,000, FMV \$300,000), and both report the exchange as a like-kind exchange. Her father holds the building for rent. In 2027, a fire destroys the building, and her father receives \$320,000 of insurance proceeds. Later in 2027, he buys a replacement rental building for \$290,000 and elects to defer the gain under the involuntary conversion rules. What gain do Casey and her father recognize because of the fire, respectively?
 
 - \$0; \$0
   > This defers all of the father's gain by comparing the \$290,000 he reinvested with his \$140,000 gain. Gain is recognized to the extent the \$320,000 of proceeds exceeds the cost of the replacement.
@@ -1073,7 +1073,7 @@ Ursa's realized gain is \$820,000 + \$80,000 - \$400,000 = \$500,000. The QI use
 
 <MultipleChoice id="MCQ-TCP-00672">
 
-In 2026, a fire destroys a warehouse that Polar Inc. uses in its business (adjusted basis \$220,000), and Polar receives \$500,000 of insurance proceeds. In 2027, Polar buys a replacement warehouse for \$550,000. Polar chooses not to make the §1033 election. What gain does Polar recognize for 2026, and what is its basis in the new warehouse, respectively?
+In 2026, a fire destroys a warehouse that Polar Inc. uses in its business (adjusted basis \$220,000), and Polar receives \$500,000 of insurance proceeds. In 2027, Polar buys a replacement warehouse for \$550,000. Polar chooses not to elect to defer the gain under the involuntary conversion rules. What gain does Polar recognize for 2026, and what is its basis in the new warehouse, respectively?
 
 - \$0; \$220,000
   > This treats the event as a direct conversion, with automatic deferral and a carryover basis. Polar received cash, so deferral requires an election.
@@ -1090,7 +1090,7 @@ Polar's realized gain is \$500,000 - \$220,000 = \$280,000. Unlike §1031, which
 
 <MultipleChoice id="MCQ-TCP-00673">
 
-In 2026, the state condemns a warehouse that Kodiak Corp. uses in its business (adjusted basis \$300,000) and pays Kodiak an \$800,000 award. In 2028, Kodiak buys vacant land to hold for investment for \$700,000 and elects §1033. What are Kodiak's recognized gain and its basis in the land, respectively?
+In 2026, the state condemns a warehouse that Kodiak Corp. uses in its business (adjusted basis \$300,000) and pays Kodiak an \$800,000 award. In 2028, Kodiak buys vacant land to hold for investment for \$700,000 and elects to defer the gain under the involuntary conversion rules. What are Kodiak's recognized gain and its basis in the land, respectively?
 
 - [o] \$100,000; \$300,000
   > Investment land is like kind to the condemned warehouse. The \$100,000 not reinvested is taxed, and the \$400,000 deferred gain reduces the land's \$700,000 cost.
@@ -1124,7 +1124,7 @@ For gains invested before 2027, the deferred gain is taxed at the earlier of a s
 
 <MultipleChoice id="MCQ-TCP-00675">
 
-In 2026, Polar Inc. has two transactions. It exchanges investment land (adjusted basis \$100,000) for other investment land (FMV \$260,000) plus \$40,000 of cash. And a fire destroys its warehouse (adjusted basis \$150,000); Polar receives \$400,000 of insurance proceeds, buys a replacement warehouse for \$380,000 later in 2026, and elects §1033. What is Polar's total recognized gain for 2026?
+In 2026, Polar Inc. has two transactions. It exchanges investment land (adjusted basis \$100,000) for other investment land (FMV \$260,000) plus \$40,000 of cash. And a fire destroys its warehouse (adjusted basis \$150,000); Polar receives \$400,000 of insurance proceeds, buys a replacement warehouse for \$380,000 later in 2026, and elects to defer the gain under the involuntary conversion rules. What is Polar's total recognized gain for 2026?
 
 - \$20,000
   > This taxes only the insurance proceeds not reinvested and overlooks the \$40,000 of cash Polar received in the exchange, which is boot.
@@ -1141,7 +1141,7 @@ In the exchange, Polar realizes \$260,000 + \$40,000 - \$100,000 = \$200,000 and
 
 <MultipleChoice id="MCQ-TCP-00676">
 
-A client asks how a like-kind exchange under §1031 compares with an involuntary conversion under §1033 in which the client receives insurance proceeds and reinvests them. Which of the following is true of both?
+A client asks how a like-kind exchange compares with an involuntary conversion in which the client receives insurance proceeds and reinvests them. Which of the following is true of both?
 
 - Both defer realized losses as well as gains
   > Only §1031 defers losses. Section 1033 applies only to gains, and a loss on an involuntary conversion is handled under the ordinary loss rules.

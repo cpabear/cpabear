@@ -163,7 +163,7 @@ On January 1, 2024, Panda Industries bought equipment for \$60,000 and began dep
 
 - [o] \$6,000 of ordinary income
   > Panda Retail's depreciation exceeds what a single corporation would have deducted by \$30,000 ÷ 5 = \$6,000, and the gain that offsets it is ordinary.
-- \$6,000 of §1231 gain
+- \$6,000 of Section 1231 gain
   > The amount is right, but the gain taken into account to match Panda Retail's extra depreciation offsets an ordinary deduction, so it is ordinary income.
 - \$16,000 of ordinary income
   > This matches all of Panda Retail's \$16,000 of depreciation. Only the \$6,000 of extra depreciation from the higher basis is matched; the other \$10,000 is what a single corporation would have deducted anyway.
@@ -413,7 +413,7 @@ The DRD is a consolidated item. CTI before the DRD is \$300,000 + \$100,000 - \$
 
 <MultipleChoice id="MCQ-TCP-00311">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Bear Co. has a \$20,000 long-term capital loss on stock of an unrelated company. Cub Supply has a \$60,000 §1231 gain on a parking lot it used in its business, sold to an unrelated buyer, and an \$80,000 capital gain on investment land it sold to Kodiak Realty, which still holds the land. Kodiak Realty has a \$25,000 §1231 loss on equipment sold to an unrelated buyer. The group has no net §1231 losses in the prior five years. What is the group's consolidated capital gain net income for 2026?
+Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Bear Co. has a \$20,000 long-term capital loss on stock of an unrelated company. Cub Supply has a \$60,000 Section 1231 gain on a parking lot it used in its business, sold to an unrelated buyer, and an \$80,000 capital gain on investment land it sold to Kodiak Realty, which still holds the land. Kodiak Realty has a \$25,000 Section 1231 loss on equipment sold to an unrelated buyer. The group has no net Section 1231 losses in the prior five years. What is the group's consolidated capital gain net income for 2026?
 
 - \$0
   > This treats the net §1231 gain as ordinary income, which leaves the capital items as a net loss. A net §1231 gain is treated as long-term capital gain.

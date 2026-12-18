@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00512",
-  "hash": "8a300f19bb8d",
+  "hash": "531b3bd3a4e5",
   "answers": [
     {
-      "id": "MCQ-REG-00512.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00512.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $58,000. Pia reports her $48,000 share for Kodiak's year ended October 31, 2026, which ends within her 2026 year. Because she sold her entire interest on December 31, the partnership's year also closed for her that day, so her $10,000 share for November and December goes on the same return: $48,000 + $10,000 = $58,000.\n\n**$10,000.** This reports only the short period that ended with the sale. Pia also reports her share for Kodiak's year ended October 31, 2026, the regular partnership year that ended within her 2026 year.\n\n**$20,000.** This reports the cash Pia received. Distributions are not income; she reports her distributive share whether or not it was distributed. The $20,000 reduces her basis, which in turn affects her gain or loss on the sale.\n\n**$48,000.** This applies the ordinary timing rule and stops there. That rule would push the November and December share into Kodiak's year ending October 31, 2027, but a partnership's year closes for a partner whose entire interest ends. Pia sold all of it, so the short period ends on December 31, 2026, inside her 2026 year.\n\n**$58,000.** This is the answer. Fourteen months of partnership income, November 1, 2025, through December 31, 2026, land on one return, which can happen when a partner leaves a fiscal-year partnership.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does Quinn report any of Kodiak's 2026 income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00512.mcq-concept.v1",
+      "id": "MCQ-REG-00512.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the exception to the timing rule for a partner who leaves. Normally a partner reports partnership items in the partner's tax year in which the partnership's year ends. But a partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share for the short period ending on that date goes on the return for the year that includes the date, without waiting for the partnership's year to end.\n\n| Pia's share | Partnership period | Why it is on her 2026 return |\n|---|---|---|\n| $48,000 | Year ended October 31, 2026 | The partnership year ended within her 2026 year |\n| $10,000 | November 1 through December 31, 2026 | Her entire interest ended December 31, closing the year for her |\n| $58,000 | Total | |\n\nThe idea is that a partner who has left has nothing to wait for: her part of the partnership's year is over, so it is reported now. With a fiscal-year partnership, that can put more than 12 months of income on one return, here 14.\n\nThe rule applies only when the entire interest ends. A partner who sells or gives away part of an interest keeps reporting on the partnership's normal schedule. Pia's $20,000 of distributions is not income; it reduces her basis. See [When a Partner's Entire Interest Ends](/reg/taxation-of-individuals/pass-through-entity-reporting#when-a-partners-entire-interest-ends).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does a new partner joining close anyone's year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00512.mcq-steps.v1",
+      "id": "MCQ-REG-00512.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Apply the normal timing rule.** Kodiak's year ended October 31, 2026, falls within Pia's 2026 year, so her $48,000 share for it goes on her 2026 return.\n2. **Check whether her entire interest ended.** She sold all of it to Quinn on December 31, 2026, so Kodiak's year closed for her on that date.\n3. **Add the short period.** Her share for November 1 through December 31, 2026, is $10,000, and the short period ends in her 2026 year.\n4. **Ignore the distributions as income.** The $20,000 reduces her basis; it is not part of her distributive share.\n5. **Add.** $48,000 + $10,000 = $58,000.\n\nThe answer is $58,000.\n\nOn the exam, when a partner in a fiscal-year partnership leaves, ask whether the entire interest ended. If it did, expect more than 12 months of income on one return.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Pia had sold on January 31, 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00512.mcq-explain-choices": 1,
-    "MCQ-REG-00512.mcq-concept": 1,
-    "MCQ-REG-00512.mcq-steps": 1
+    "MCQ-REG-00512.mcq-explain-choices": 2,
+    "MCQ-REG-00512.mcq-concept": 2,
+    "MCQ-REG-00512.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00557",
-  "hash": "6dd102af06da",
+  "hash": "429b6fdd9fa6",
   "answers": [
     {
-      "id": "MCQ-TCP-00557.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00557.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $24,000. Casey's basis is $30,000 + $20,000 = $50,000, and her loss is $50,000 - $10,000 = $40,000. The $20,000 contributed without new shares raised her basis, but §1244 treats that increase as stock that is not §1244 stock, so the loss is divided by basis: $40,000 × $30,000/$50,000 = $24,000 is ordinary, and $16,000 is capital.\n\n**$0.** This treats the later contribution as disqualifying all of the stock. Only the basis increase from the contribution is treated as stock that is not §1244 stock; the original shares still qualify.\n\n**$16,000.** This is the capital loss, the share of the loss on the $20,000 contributed later: $40,000 × $20,000/$50,000. The ordinary loss is the share on the original $30,000 of basis.\n\n**$20,000.** This subtracts the whole $10,000 sale price from the original $30,000 of basis: $30,000 - $10,000. The loss is not traced that way. It is divided between the original stock and the later contribution in proportion to their bases.\n\n**$24,000.** This is the answer. It is within the $50,000 annual limit for a single taxpayer.\n\nCasey's $140,000 salary is there to distract; it does not affect the §1244 computation. Had she received new shares for the $20,000, all $40,000 could have been ordinary.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Casey were married filing jointly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00557.mcq-concept.v1",
+      "id": "MCQ-TCP-00557.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests §1244 and how adding capital without new shares affects it.\n\nIn plain English, §1244 helps people who invest in small corporations: a loss on stock bought directly from a small business corporation can be an ordinary loss, deductible against salary and other income, rather than a capital loss with limited use. But only stock issued for the investment counts. Money added later as a contribution to capital, with no new shares, raises basis without creating §1244 stock.\n\nThe rules:\n\n- An individual who acquired stock directly from a small business corporation can deduct a loss on it as ordinary, up to $50,000 a year ($100,000 on a joint return).\n- A basis increase from a later contribution to capital is treated as stock that is not §1244 stock.\n- On a sale or worthlessness, the loss is divided in proportion to basis.\n\n| Casey's basis | Amount | Share | Loss |\n|---|---:|---:|---:|\n| Original §1244 stock | $30,000 | 60% | $24,000 ordinary |\n| Later contribution | 20,000 | 40% | 16,000 capital |\n| Total | $50,000 | | $40,000 |\n\nThe $24,000 is within the $50,000 limit for a single filer. When a small corporation is still under the $1,000,000 limit, the better plan is to take newly issued shares for new money, since those shares can qualify on their own. See [Adding Capital Later](/tcp/entity-tax-planning/tax-planning-for-c-corporations#adding-capital-later).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Casey's ordinary loss exceeded $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00557.mcq-steps.v1",
+      "id": "MCQ-TCP-00557.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Total Casey's basis.** $30,000 original + $20,000 later contribution = $50,000.\n2. **Compute the loss.** $50,000 - $10,000 = $40,000.\n3. **Find the §1244 share of basis.** Only the original $30,000 is §1244 stock: $30,000 ÷ $50,000 = 60%.\n4. **Divide the loss.** Ordinary: 60% × $40,000 = $24,000. Capital: $40,000 - $24,000 = $16,000.\n5. **Check the annual limit.** $24,000 is under the $50,000 limit for a single taxpayer.\n6. **Note the rest.** The other $16,000 is a capital loss. Casey's salary changes neither figure; it only gives the ordinary loss income to offset.\n\nAnswer: $24,000.\n\nWhen stock has both §1244 and non-§1244 basis, split the loss by basis, not by the order in which the money went in.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does Casey's salary limit the ordinary loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00557.mcq-explain-choices": 1,
-    "MCQ-TCP-00557.mcq-concept": 1,
-    "MCQ-TCP-00557.mcq-steps": 1
+    "MCQ-TCP-00557.mcq-explain-choices": 2,
+    "MCQ-TCP-00557.mcq-concept": 2,
+    "MCQ-TCP-00557.mcq-steps": 2
   }
 }

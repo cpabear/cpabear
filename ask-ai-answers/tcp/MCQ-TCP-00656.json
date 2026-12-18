@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00656",
-  "hash": "c1190920a68d",
+  "hash": "f72e041d30fb",
   "answers": [
     {
-      "id": "MCQ-TCP-00656.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00656.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $350,000. The replacement's $750,000 cost, including the $600,000 Kodiak borrowed, exceeds the $700,000 of proceeds, so Kodiak defers its whole $400,000 gain.\n\n**$350,000.** This is the answer. Kodiak's realized gain is $700,000 - $300,000 = $400,000. The replacement cost $750,000, more than the proceeds, so no proceeds are left unreinvested and nothing is recognized. The basis is $750,000 - $400,000 = $350,000, which is also the old $300,000 basis plus the extra $50,000 invested.\n\n**$400,000.** This is the deferred gain, not the basis. It is subtracted from the replacement's cost.\n\n**$700,000.** This gives the warehouse a basis equal to the insurance proceeds. Basis is the replacement's cost less the deferred gain.\n\n**$750,000.** This counts only the $150,000 of cash Kodiak paid as reinvested. Then $700,000 - $150,000 = $550,000 is not reinvested, more than the gain, so the whole $400,000 is taxed and basis is cost. But §1033 compares the proceeds with the replacement's cost, which includes borrowed money, and Kodiak does not have to trace the insurance money into the new warehouse.\n\nPaying off the truck loan with the insurance money is there to distract: what Kodiak did with the proceeds does not matter.",
       "followups": [
@@ -12,10 +12,10 @@
         "When does Kodiak's replacement period end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00656.mcq-concept.v1",
+      "id": "MCQ-TCP-00656.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests two features of §1033 that make it more forgiving than it first looks: the proceeds need not be traced, and borrowed money counts toward the replacement's cost.\n\nInsurance money is just money. Section 1033 asks one question: did the replacement cost at least as much as the total proceeds? It does not ask where the owner got the money to buy it, or what the owner did with the insurance check. So an owner can use the proceeds for anything, such as paying debts or buying inventory, and still defer all of the gain, as long as the replacement's cost, including any new mortgage, reaches the proceeds.\n\nFor Kodiak:\n\n- **Proceeds:** $700,000. Using them to pay off the truck loan does not matter.\n- **Cost of the replacement:** $150,000 of cash + $600,000 borrowed = $750,000.\n- **Proceeds not reinvested:** none, because cost exceeds proceeds by $50,000.\n- **Recognized gain:** $0, so the whole $700,000 - $300,000 = $400,000 is deferred.\n- **Basis:** $750,000 - $400,000 = $350,000.\n\nThe basis also equals the old $300,000 basis plus the $50,000 Kodiak invested beyond the proceeds. The chapter's Grizzly Inc. example works the same way, with insurance money spent on inventory and a new warehouse bought mostly with a loan. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why does the basis equal $300,000 plus $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00656.mcq-steps.v1",
+      "id": "MCQ-TCP-00656.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find the realized gain.** $700,000 - $300,000 = $400,000.\n2. **Set aside the truck loan.** Kodiak used the insurance money to pay off a loan on its trucks. Section 1033 does not trace the proceeds, so this changes nothing.\n3. **Find the replacement's cost.** $150,000 cash + $600,000 borrowed = $750,000.\n4. **Find the proceeds not reinvested.** $700,000 - $750,000 is below zero, so $0.\n5. **Find the recognized gain.** $0, so all $400,000 is deferred.\n6. **Find the basis.** $750,000 - $400,000 = $350,000.\n7. **Check.** $300,000 old basis + ($750,000 - $700,000) = $350,000.\n\nAnswer: $350,000.\n\nIgnore where the insurance money went. Compare two totals: the proceeds and the replacement's full cost.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Kodiak had not elected §1033?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00656.mcq-explain-choices": 1,
-    "MCQ-TCP-00656.mcq-concept": 1,
-    "MCQ-TCP-00656.mcq-steps": 1
+    "MCQ-TCP-00656.mcq-explain-choices": 2,
+    "MCQ-TCP-00656.mcq-concept": 2,
+    "MCQ-TCP-00656.mcq-steps": 2
   }
 }

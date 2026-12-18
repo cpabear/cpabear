@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00400",
-  "hash": "3e39cd6a59e7",
+  "hash": "61fc3c83c769",
   "answers": [
     {
-      "id": "MCQ-TCP-00400.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00400.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $2,000. An advance against a partner's share of the year's income is treated as a distribution on the last day of the partnership's year, so it is tested against basis after the year's income.\n\n**$2,000.** This is the answer. At year-end, the increases come first: $12,000 + $15,000 of ordinary income + $1,000 of tax-exempt interest = $28,000. The $30,000 draw exceeds that by $30,000 - $28,000 = $2,000, which is gain under §731(a), generally capital. Kim's basis falls to zero.\n\n**$3,000.** This leaves out the $1,000 of tax-exempt interest: $30,000 - $27,000 = $3,000. Tax-exempt income increases outside basis just as taxable income does.\n\n**$8,000.** This subtracts the capital loss before the distribution: $28,000 - $6,000 = $22,000, and $30,000 - $22,000 = $8,000. Distributions reduce basis before losses, so the loss waits for whatever basis is left.\n\n**$18,000.** This tests the draw against Kim's $12,000 basis on the day the cash went out in June: $30,000 - $12,000 = $18,000. A draw against the year's income is treated as made on December 31, after the year's income has increased basis.\n\nWith no basis left after the draw, the $6,000 short-term capital loss is suspended under §704(d) and carries forward until Kim has basis again. Her share of liabilities did not change, so no deemed contribution or distribution enters the computation.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would a guaranteed payment change Kim's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00400.mcq-concept.v1",
+      "id": "MCQ-TCP-00400.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the timing of a draw against a partner's share of income, and the order of the adjustments to outside basis.\n\nIn plain English, partners often take cash during the year in anticipation of their share of profits. Testing that cash against basis on the day it goes out would tax a partner for spending income she is about to be allocated. So the regulations treat an advance or draw against the year's income as a distribution on the last day of the partnership's year, after the year's income has raised basis.\n\nThe order of the year-end adjustments is: increases first, then distributions, then nondeductible expenses and losses. Cash in excess of outside basis is gain under §731(a).\n\n| Kim's 2026 outside basis | Amount |\n|---|---:|\n| January 1 | $12,000 |\n| Ordinary business income | 15,000 |\n| Tax-exempt interest | 1,000 |\n| Basis before the draw | $28,000 |\n| Draw, treated as made December 31 | (30,000) |\n| Gain under §731(a) | $2,000 |\n\nBasis ends at zero, so the $6,000 capital loss has nothing left to absorb it and is suspended under §704(d).\n\nThe answer is $2,000. A draft that tested the draw in June would report $18,000, and one that took the loss first would report $8,000. See [Partner Outside Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partner-outside-basis).",
       "followups": [
@@ -24,10 +24,10 @@
         "How would a $10,000 rise in liabilities change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00400.mcq-steps.v1",
+      "id": "MCQ-TCP-00400.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify the draw.** It is an advance against Kim's share of the year's income, so it is treated as a distribution on December 31.\n2. **Start with beginning basis.** $12,000.\n3. **Add the year's increases.** $12,000 + $15,000 + $1,000 = $28,000. Tax-exempt interest counts.\n4. **Check liabilities.** Kim's share did not change, so there is no deemed contribution or distribution.\n5. **Apply the distribution before the loss.** $30,000 - $28,000 = $2,000 of gain under §731(a). Basis falls to zero.\n6. **Apply the loss last.** No basis is left, so the $6,000 capital loss is suspended under §704(d).\n\nAnswer: $2,000.\n\nOn the exam, the words \"advance\" or \"draw against her share of income\" are the signal to move the cash to year-end. A distribution that is not an advance against the year's income does not get this rule, and its basis may have to be figured on the date it is made.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a $40,000 draw change the gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00400.mcq-explain-choices": 1,
-    "MCQ-TCP-00400.mcq-concept": 1,
-    "MCQ-TCP-00400.mcq-steps": 1
+    "MCQ-TCP-00400.mcq-explain-choices": 2,
+    "MCQ-TCP-00400.mcq-concept": 2,
+    "MCQ-TCP-00400.mcq-steps": 2
   }
 }

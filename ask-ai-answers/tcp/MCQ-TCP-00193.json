@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00193",
-  "hash": "a3cb7e9ef516",
+  "hash": "77d2fd61befd",
   "answers": [
     {
-      "id": "MCQ-TCP-00193.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00193.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $1,500. A Trump account has one $5,000 annual limit for all contributors combined. Employer contributions under §128 count toward it; the Treasury's pilot contribution does not.\n\n**$1,500.** This is the answer. The contributions that count are Bear Co.'s $2,500 and Robin's $1,000, $3,500 in all. Robin's parents can add $5,000 - $3,500 = $1,500.\n\n**$3,000.** This reverses the rule: it counts the Treasury's $1,000 pilot contribution and leaves out the employer's $2,500, giving $5,000 - $1,000 - $1,000 = $3,000. The pilot deposit is outside the limit, and §128 employer contributions are inside it.\n\n**$4,000.** This leaves out the employer's $2,500 and counts only Robin's $1,000: $5,000 - $1,000 = $4,000. Employer contributions, up to $2,500 per employee a year, are excluded from the employee's income but still count toward the $5,000 limit.\n\n**$5,000.** This treats the $5,000 limit as applying to each contributor separately. It is a single limit for the account each year.\n\nThe Treasury's $1,000 tests the list of deposits outside the limit: rollovers, qualified general contributions from governments or charities, and the pilot deposit.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can a charity contribute beyond the $5,000 limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00193.mcq-concept.v1",
+      "id": "MCQ-TCP-00193.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the annual contribution limit on a Trump account, the new children's account that OBBBA created.\n\nIn plain English, a Trump account is a traditional IRA set up for a child under 18. Families, employers, and others can put money in, but the account has one yearly cap, $5,000 per child, shared by everyone. A few kinds of deposits sit outside the cap, mainly money from the government and from charities.\n\nThe rules from the chapter:\n\n| Contribution | Counts toward the $5,000 limit? |\n|---|---|\n| Parents, grandparents, other individuals | Yes |\n| Employer under §128 (up to $2,500 per employee, excluded from the employee's income) | Yes |\n| Treasury's $1,000 pilot deposit (U.S.-citizen children with an SSN born in 2025 through 2028) | No |\n| Qualified general contributions from governments or charities | No |\n| Rollovers | No |\n\nFor Robin's daughter in 2027:\n\n| Source | Amount | Counted |\n|---|---:|---:|\n| Treasury pilot | $1,000 | $0 |\n| Bear Co. under §128 | 2,500 | 2,500 |\n| Robin | 1,000 | 1,000 |\n| Used of the $5,000 limit | | $3,500 |\n\nThat leaves $5,000 - $3,500 = $1,500 for Robin's parents. See [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
       "followups": [
@@ -24,10 +24,10 @@
         "What investments can a Trump account hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00193.mcq-steps.v1",
+      "id": "MCQ-TCP-00193.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with the annual limit.** $5,000 per child for 2027, from all sources combined.\n2. **Leave out deposits outside the limit.** The Treasury's $1,000 pilot deposit does not count.\n3. **Count the employer contribution.** Bear Co.'s $2,500 under §128 counts.\n4. **Count Robin's contribution.** $1,000 counts.\n5. **Total what counts.** $2,500 + $1,000 = $3,500.\n6. **Find the room left.** $5,000 - $3,500 = $1,500.\n\nAnswer: $1,500.\n\nExam tip: the employer's $2,500 is excluded from Robin's income, but excluded from income is not the same as outside the limit. Keep the income question and the limit question separate.",
       "followups": [
@@ -36,12 +36,12 @@
         "Which of these contributions will be basis later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00193.mcq-explain-choices": 1,
-    "MCQ-TCP-00193.mcq-concept": 1,
-    "MCQ-TCP-00193.mcq-steps": 1
+    "MCQ-TCP-00193.mcq-explain-choices": 2,
+    "MCQ-TCP-00193.mcq-concept": 2,
+    "MCQ-TCP-00193.mcq-steps": 2
   }
 }

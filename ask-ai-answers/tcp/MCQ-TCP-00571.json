@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00571",
-  "hash": "4416d717f3dc",
+  "hash": "2ccbc70c0004",
   "answers": [
     {
-      "id": "MCQ-TCP-00571.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00571.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is in 2029, when the officer reports it as income. Bear's liability is fixed at the end of 2026, but compensation paid under a nonqualified deferred compensation plan is deductible only in the year the employee includes it in income. Under §409A, the officer is taxed when the bonus is paid in January 2029, so Bear deducts it in 2029.\n\n**In 2029, when the officer reports it as income.** This is the answer. The employer's deduction is matched to the employee's inclusion.\n\n**In 2026, when the officer performs the services.** This applies the accrual rules alone: the amount is fixed on December 31, 2026, so an ordinary accrued expense would be deducted then. Deferred compensation is the exception, and this bonus is paid far more than two and a half months after year-end.\n\n**In equal parts over 2026 through 2029.** This spreads the deduction over the deferral period, as if the bonus were a prepaid expense being amortized. Deferred compensation is deducted all at once, in the year the employee includes it.\n\n**Never, because the plan is not a qualified plan.** Nonqualified means only that the plan does not meet the qualified plan rules. The employer's deduction is deferred, not lost.\n\nThe officer owns no Bear stock, so §267 plays no part; the timing comes from the deferred compensation rule alone.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would §267 matter if the officer owned Bear stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00571.mcq-concept.v1",
+      "id": "MCQ-TCP-00571.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests when an employer deducts nonqualified deferred compensation.\n\nIn plain English, the tax law keeps the two sides of deferred pay in step. When an employee agrees to be paid years later, the employee is not taxed until then, and the employer does not get its deduction until then either. Accrual accounting does not speed up the employer's side.\n\nThe rules:\n\n- An accrual-method corporation deducts a year-end bonus in the year accrued if it is paid within two and a half months after year-end.\n- Pay later than that is deferred compensation. Under a nonqualified plan, §409A governs when the employee is taxed, and the corporation deducts the pay when the employee includes it.\n\n| Bonus fixed December 31, 2026 | Bear deducts it in |\n|---|---|\n| Paid by March 15, 2027, to an employee who is not a related person | 2026 |\n| Paid in January 2029 under the deferred compensation plan | 2029 |\n\nThe $90,000 is fixed at the end of 2026, but the officer includes it in 2029, so Bear deducts it in 2029. See [Compensation Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#compensation-planning).",
       "followups": [
@@ -24,12 +24,12 @@
         "What if the officer owned 60% of Bear's stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00571.mcq-explain-choices": 1,
-    "MCQ-TCP-00571.mcq-concept": 1,
+    "MCQ-TCP-00571.mcq-explain-choices": 2,
+    "MCQ-TCP-00571.mcq-concept": 2,
     "MCQ-TCP-00571.mcq-remember": 1
   }
 }

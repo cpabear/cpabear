@@ -1,9 +1,9 @@
 {
   "question": "MCQ-BAR-01820",
-  "hash": "3ad82c17ec5a",
+  "hash": "c7552da82400",
   "answers": [
     {
-      "id": "MCQ-BAR-01820.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01820.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is the motor pool's billing to the police department. GASB 34 calls loans and sales of services between funds reciprocal, because each side gives something and gets something, and it calls transfers and reimbursements nonreciprocal.\n\n**The motor pool's billing for vehicle use.** This is an interfund service provided and used. The police department gets the use of vehicles, and the general fund pays for it: the internal equivalent of an exchange. The motor pool reports revenue, and the general fund reports an expenditure.\n\n**The general fund's payment to the debt service fund.** This is an interfund transfer. The general fund gets nothing back and expects no repayment; it is moving resources so the debt service fund can pay bondholders. The mistake is reading \"payment\" as an exchange. Each fund reports it among its other financing sources and uses.\n\n**The transit fund's repayment of an insurance premium.** This is an interfund reimbursement. It corrects which fund bears a cost the general fund paid on the transit fund's behalf. The mistake is treating a repayment as the price of something received. The general fund reduces its expenditure, and the transit fund records the expense as its own.\n\n**The part of a loan that will never be repaid.** A loan is reciprocal only while repayment is expected. The part the council expects never to be repaid is not really a loan, so it is reported as a transfer, which is nonreciprocal.\n\n| Kind | Group | Example here |\n|---|---|---|\n| Interfund loans | Reciprocal | None (the unrepaid part became a transfer) |\n| Interfund services provided and used | Reciprocal | Motor pool billing |\n| Interfund transfers | Nonreciprocal | Debt service payment; unrepaid loan |\n| Interfund reimbursements | Nonreciprocal | Insurance premium repayment |",
       "followups": [
@@ -12,10 +12,10 @@
         "How does the transit fund record repaying the premium?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-BAR-01820.mcq-concept.v1",
+      "id": "MCQ-BAR-01820.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how GASB 34 sorts the resources that move between a government's funds. The idea: some internal flows look like deals with an outsider, where each side gives and gets something, and others are one-way.\n\nThe rule has four kinds in two groups:\n\n- **Reciprocal**, the internal equivalent of an exchange: interfund loans, which must be repaid, and interfund services provided and used, which are sales of goods or services between funds at prices equivalent to external exchange values.\n- **Nonreciprocal**, the internal equivalent of a nonexchange: interfund transfers, which move assets with nothing equivalent in return and no repayment required, and interfund reimbursements, which repay a fund for a cost that belongs to another fund.\n\nApplied here, the motor pool's billing to the police department is a sale of services, vehicle use in return for payment, so it is reciprocal. The general fund's payment to the debt service fund is a transfer. The transit fund's repayment of the premium is a reimbursement. And the part of the general fund's loan that will never be repaid stops being a loan: it is reported as a transfer.\n\nThe classification drives everything that follows, from the fund entries to the government-wide eliminations, so name the kind first. The chapter's section on [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity) sets out all four with their fund reporting.",
       "followups": [
@@ -24,11 +24,11 @@
         "How is a reimbursement different from a transfer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-BAR-01820.mcq-explain-choices": 1,
-    "MCQ-BAR-01820.mcq-concept": 1
+    "MCQ-BAR-01820.mcq-explain-choices": 2,
+    "MCQ-BAR-01820.mcq-concept": 2
   }
 }
