@@ -16,9 +16,8 @@ content/illustration-styles/requests.jsonl
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.
 /src/**/*.js
+/docusaurus.config.js
 /sidebars.js
-# docusaurus.config.js is not a compiled copy but a marker for Workers Builds,
-# and Docusaurus loads docusaurus.config.ts first (see AGENTS.md).
 
 # Misc
 .DS_Store

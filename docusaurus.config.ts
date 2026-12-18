@@ -256,10 +256,10 @@ const config: Config = {
     // for the book's pictures.
     illustrationStyles,
     // Keep Rspack's persistent cache in .docusaurus/rspack-cache instead of
-    // node_modules/.cache/rspack. Cloudflare's build cache saves both folders
-    // but restores them before `npm clean-install`, which deletes
-    // node_modules, so only this one is still there when the build runs.
-    // See "Build time and caches" in AGENTS.md.
+    // node_modules/.cache/rspack, outside node_modules, which
+    // `npm clean-install` deletes, so a CI cache restored before the install
+    // (GitHub Actions here; Cloudflare's, if it ever saves this project's
+    // build output) survives it. See "Build time and caches" in AGENTS.md.
     (context) => {
       const folder = join(context.generatedFilesDir, "rspack-cache");
       const started = Date.now();
